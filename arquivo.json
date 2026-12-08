@@ -62,7 +62,7 @@
   "data": "Sat, 05 Dec 2026 08:21:03 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Conforme divulgado, os combustíveis à base de álcool oferecem uma plataforma prática para a descarbonização do setor marítimo.",
+  "resumo": "O USGBC apontou que combustíveis à base de álcool oferecem uma plataforma prática para a descarbonização marítima.",
   "visto_em": "2026-08-04"
  },
  "funding selections inflation reduction act funding for advanced biofuels to support development of advanced biofuels": {
@@ -447,7 +447,7 @@
   "data": "Thu, 03 Dec 2026 21:24:35 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Segundo a EIA, um quinto da produção estadunidense de diesel renovável e SAF foi exportado no segundo semestre de 2025. O dado reflete o escoamento dessas produções para o mercado externo no período citado.",
+  "resumo": "A Administração de Informação de Energia dos EUA (EIA) informou que um quinto da produção estadunidense de diesel renovável e SAF foi exportada no segundo semestre de 2025 (2H25). O dado reflete o escoamento externo desses biocombustíveis no período citado.",
   "visto_em": "2026-08-21"
  },
  "usgbc ethanol policy meetings in portugal uk enhance stakeholder exposure to us biofuel": {
@@ -604,17 +604,6 @@
   "resumo": "O ministro Nitin Gadkari afirmou que veículos compatíveis com 100% de etanol chegarão às ruas em breve na Índia. O anúncio sinaliza um avanço iminente para o mercado de biocombustíveis automotivos no país.",
   "visto_em": "2026-09-02"
  },
- "news roundup augustseptember 2026": {
-  "titulo": "News Roundup August/September 2026",
-  "url": "https://www.greenairnews.com/?p=9492&utm_source=rss&utm_medium=rss&utm_campaign=news-roundup-august-september-2026",
-  "fonte": "GreenAir News",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 11:07:08 +0000",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O Ministério dos Transportes da Alemanha planeja impor penalidades de € 1.332 por tonelada de SAF caso as companhias aéreas não cumpram o mandato ReFuelEU SAF da União Europeia, aplicável a partir do início de 2025 com exigência mínima de mistura de 2% subindo para 6% em 2030. A Synhelion recebeu financiamento do programa Produktives.NRW da Renânia do Norte-Vestfália para construir uma planta de demonstração comercial de combustíveis sintéticos renováveis em Jülich. A Acelen Renewables selecionou a Alfa Laval para fornecer tecnologia de pré-tratamento para uma biorrefinaria na Bahia com expectativa de início de operações em 2029 e capacidade de 1 bilhão de litros de SAF. A Lufthansa Technik e parceiros testam tecnologias de redução de consumo em aeronaves, enquanto iniciativas em propulsão híbrida e elétrica também avançam no setor.",
-  "visto_em": "2026-09-03"
- },
  "imo netzero framework fmc oversight and shipping act implications for us maritime trade": {
   "titulo": "IMO Net-Zero Framework: FMC Oversight and Shipping Act Implications for U.S. Maritime Trade",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkxJVHhDQTlyMElHSFl2MEFjdGExa0RtSmZ3QmkzbXFGaW5Oa0xkVXZKblR2M3Y4dXV3UVp4YWJqSVFYbTA1cUU2Z1k0TERyOXVYWUpjdVdrNU52Z19JRjQ5R0RpWDI2cmVkQ1lSamVSOUZ3VnpZVTRrc0NBblBMdGk2WkJNV21fTXdVZUwxSjd4bExTWUFCMGFOU2R0QmgxeGdZSDJiSmFRempZemF1a0U4WEJZeVJtemp0MUd3a2lZQVBJS3YtUg?oc=5",
@@ -636,28 +625,6 @@
   "pais": "Global",
   "resumo": "O artigo aborda o tema 'Appointed With Purpose'.",
   "visto_em": "2026-09-03"
- },
- "e15 and us agriculture understanding its role in domestic crop demand": {
-  "titulo": "E15 and U.S. agriculture: Understanding its role in domestic crop demand",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2kzdDVhbjNmaXBGU3RGeU55cWl0NmV4ZUFQNTRYcW5GdGctM2FuWDRCX1NzVW8wS0FwajlXWFphMmI3R2Q1TGl2akZlWHRkSzRCWFNHa2dhV21lVXR4dUFqVlRpWkN2TEVZbDFCMGJsOE9aSExBd2lhbGxDMFdaUms5YUQ4TWtWYlBFMTFrcUc3aDJUZDItWXZRX0p0dnNv?oc=5",
-  "fonte": "CHS Inc",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 15:34:42 GMT",
-  "flag": "🇺🇸",
-  "pais": "EUA",
-  "resumo": "O papel da mistura E15 na demanda de cultivos domésticos e na agricultura dos Estados Unidos foi abordado.",
-  "visto_em": "2026-09-04"
- },
- "india should allow flexibility in e20 mandate push ethanol that does not use food crops icrier paper": {
-  "titulo": "India should allow flexibility in E20 mandate, push ethanol that does not use food crops: ICRIER paper",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPandYbFdNXzlGOW1GcWhLRk9GcUIzdVU2SS1EU1NkQVQtMVFaVkFyOXdiNUxrT1liUVNyRG9yMFpPemNmTVdUT3ZMVlYxbGg0WWFORG82U1VpR1JRNnZ1X1NCR29OZWFJcTBUcTRhZ2M1amVYaGYtZWZHajNieG9ROTd1QjNXUkZhMS1jOUxHeG5rV3NaanFJT2RveVdrQ3cyOWtyY01wTHhCY3p6djFoTUUyXzBZbmRPOV90Mm1LcjhxcjBVUXhPVlBfOHQyeWE3NXY5aEtLUF9KdDBhcEFvR3l4N243RWlvRkkwZjY0NlRybXVGVHhYOWJGONIBgAJBVV95cUxPZXZhVE5NT0lJNVdjLUduWWxGQzhld2xwbkZodklvd0NGdFdscDBFZVU1UjM2WjlrSFdoa2xyNWpmazlpUmJWeFZrR2ZvUXN4RDlFQ0duMDczVDhjZm5IR1otelcwLXgyOWZpNF9fZEhCN2hoWWRYa1h3NUtEX0F0d0d2SlUzcU1SamprUDdObnAwY2paRTA1MWZtZVJDQ29USXFHRWM4dnEwWkQ4ck9PYUJLZnBBZ3FmeEdhd25ENFV1MWFXNGt3Mm9kWk5GSmNXTzRVSGdyMW9jYUk0Q013aEJNd3JNSFBhakplb2EyZzdGczlNbHk3cVY0b2tmNFZn?oc=5",
-  "fonte": "Moneycontrol.com",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "Um artigo do ICRIER sugere que a Índia permita flexibilidade no mandato de mistura E20 e incentive etanol que não utilize culturas alimentares.",
-  "visto_em": "2026-09-04"
  },
  "nestes plan to power aircraft with sustainable aviation fuel from singapore": {
   "titulo": "Neste’s plan to power aircraft with sustainable aviation fuel from Singapore",
@@ -722,41 +689,8 @@
   "data": "Thu, 03 Dec 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O Net-Zero Framework da IMO caminha para dezembro enquanto os Estados continuam divididos.",
+  "resumo": "A estrutura de zero líquido da IMO encaminha-se para dezembro enquanto os Estados permanecem divididos.",
   "visto_em": "2026-09-08"
- },
- "akasa air takes a step towards greener flying with sustainable aviation fuel": {
-  "titulo": "Akasa Air takes a step towards greener flying with sustainable aviation fuel",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2JIWURxX2xaMGVKbnM2cFN5VGxZaUxucFB4UjhRUVN6Sl9Sa3Y2eVJKX2JZT1p5cHZuenl5c3BPbGR4UzdZb29RdkFPVVVMbG9Xam5rcndPX2ptN2dKT2VYSnVXWmg3LTNTZTM3dVNrTlBZNXlCcV9qUHJCYVNEMVppMEg5T29BZVpmNEZNSnQ4cVAtMG9lN3pBWkZ0S1JiYXFoZTVmT2NwWHNVVm1qR0ptUlUtVHFoaG5IVUlLNzLSAcYBQVVfeXFMTm5UbjRLaWc2UUU2c1RMMmNiZzRpR01zTThnNnRWcVhKNzBnNnBJaDBXYXhaNTNFVHVCajV3eDhjSWNBVmJWc2VLMHB0THRDRHVTenF4bnRPclBOLV91cDhPUWM4ZjlucEFZbVpmWERpZHc5QWQ0cHBPdEgxVGl2VDRDdjJNLTlyNVAxM1NFejgxTHE5M0ZLRGxObXh0YVV5REZpXzVWem10VUNBdUh2aXIxTEp4dWJZNHFYMkVjRmU3YkhlY1hn?oc=5",
-  "fonte": "Mathrubhumi English",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A companhia aérea Akasa Air deu um passo em direção a voos mais sustentáveis com o uso de combustível de aviação sustentável (SAF). A notícia foi veiculada no dia 09 de setembro.",
-  "visto_em": "2026-09-09"
- },
- "cocal conquista certificação iscc eu e amplia mercado de etanol na europa": {
-  "titulo": "Cocal conquista certificação ISCC EU e amplia mercado de etanol na Europa",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2szS1lqWEtGdmxRUEFKeGxzWlNaUjNILUQ3QTJMTUhtSjBnelRqdzdVblJBeDMyTFBZQU1tTEIyR2h3MkpoSTRUT0dxRkhnVnFvUjRybExLYWRMb0h2UUFpZ0RaU0pFeDNXQXFHM3prR3N5UEx6UDNoXzczNGJKUS1PRDR3LXpvWGJGcXcycTNEZjdjTkFOS2pxUGZ5S0hJclRMei1YcVpMTUJB?oc=5",
-  "fonte": "JornalCana",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 10:03:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Cocal conquistou a certificação ISCC EU, o que permite ampliar sua atuação no mercado de etanol na Europa.",
-  "visto_em": "2026-09-09"
- },
- "pvoil fathopes energy partner to collect used cooking oil for sustainable aviation fuel production": {
-  "titulo": "PVOIL, FatHopes Energy partner to collect used cooking oil for sustainable aviation fuel production",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQm55RjE5elBDa1dLNlBxYmJrTTdXcFZvcVA5alc1Q0ZhREtGd2JxSC13bC1NUUphTGNKT25feEJuWm5mbnZuVXFxU1ZMSzlRNDVZaTV4RWtrOVZ4S2IwT0UzeFM0Y2YwUGhnRHRWXzdJOS1IaEpRQk9LQWkyN3R0TVIwanVrSmZSeFBkNVNTUUt4bThvYkh6YWxaZi16aXh2cFhHa2tJV2FkZTZHaW5BaW9TSGNXWUtKZ3JRQm5kSHl2N2ZFN0xVaHlfblJhQQ?oc=5",
-  "fonte": "Theinvestor",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 09:39:24 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A PVOIL e a FatHopes Energy firmaram parceria para coletar óleo de cozinha usado com o objetivo de produzir combustível sustentável de aviação (SAF).",
-  "visto_em": "2026-09-09"
  },
  "bioenergy expo asia 2027 opens global exhibitor bookings to scale saf and renewable diesel production": {
   "titulo": "Bioenergy Expo Asia 2027 opens global exhibitor bookings to scale SAF and renewable diesel production",
@@ -769,72 +703,6 @@
   "resumo": "A Bioenergy Expo Asia 2027 abriu reservas para expositores globais com o objetivo de escalar a produção de SAF e diesel renovável.",
   "visto_em": "2026-09-09"
  },
- "south koreas gs caltex to supply 2000 tons of sustainable aviation fuel to dhl express": {
-  "titulo": "South Korea's GS Caltex to Supply 2,000 Tons of Sustainable Aviation Fuel to DHL Express",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91dHpfX0oxN2xzWXVkTldPQk5LRnZRYzY1ZmlwSGxGdjJ2NHI0a0JtZ2Q0WFByQ0hYaEc4UXl4RHRYOTctVUZZN0ZGd21yeE5pY0lGczBScjZGaV9vaExOb2l6U0t6TmhBTUdQbDZaTVFKM1o1OVE?oc=5",
-  "fonte": "finance.biggo.com",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇰🇷",
-  "pais": "Coreia do Sul",
-  "resumo": "A sul-coreana GS Caltex fornecerá 2.000 toneladas de combustível sustentável de aviação para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "guangzhou port sees first sts green methanol bunkering for bulk carrier": {
-  "titulo": "Guangzhou Port Sees First STS Green Methanol Bunkering for Bulk Carrier",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEFRRTRVZTJhTXlDVl84cWxjNWVlNjlfdy1BcHY2MmJHLUJhUmJoZ2FzUDBreWJ6RWpLdUpzVnl2ZVBGUUh4aEtES05zYnRMcjJVdXhLS0RZRDFlMHdPamNYM3l4SlJIcW4xNi16UlF0SWFfTGV5c2xBWkdVdC1oMTd6YWlqVUd0S04xNlhVc0pSNkVHX0FveXdPSFFUNzRaNWx5SDNKN21xR2RNS1JRemI4b18?oc=5",
-  "fonte": "shipandbunker.com",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 06:33:05 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O Porto de Guangzhou realizou o seu primeiro abastecimento (bunkering) de metanol verde por meio do sistema STS (ship-to-ship) para um navio graneleiro.",
-  "visto_em": "2026-09-09"
- },
- "akasa air and bpcl operate commercial flight using 1 sustainable aviation fuel": {
-  "titulo": "Akasa Air and BPCL operate commercial flight using 1% sustainable aviation fuel",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWEVibUZWMW9qcnE3aTZhaGVETFZHa2xfU3c3STNxUmQ4cDdqVEhWZktpMzRGQmU3eS1aTU5XVU1uUW1ZbGR4ZWpvQV9EZjh0TGM1RDNyZlJnVm1jWlhSczRURUZUeXhJeEdOSENFVVR5aWoxRmxYaC1KQkwzeFFvLUoyMHdDMEFCOURzWV8yNTF0QzROSll6eVhsMElRVmZqa1FlbFJLTVhXZGZMN3o1Z3hYWUxJV1RqX0lFRlY2YkkxUWvSAcMBQVVfeXFMT1hFYm1GVjFvanJxN2k2YWhlRExWR2tsX1N3N0kzcVJkOHA3alRIVmZLaTM0RkJlN3ktWk1OV1VNblFtWWxkeGVqb0FfRGY4dExjNUQzcmZSZ1ZtY1pYUnM0VEVGVHl4SXhHTkhDRVVUeWlqMUZsWGgtSkJMM3hRby1KMjB3QzBBQjlEc1lfMjUxdEM0TkpZenlYbDBJUVZmamtRZWxSS01YV2RmTDd6NWd4WFlMSVdUal9JRUZWNmJJMVFr?oc=5",
-  "fonte": "The Tribune",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 06:27:42 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Akasa Air e a BPCL operaram um voo comercial utilizando uma mistura de 1% de combustível sustentável de aviação (SAF), conforme divulgado em 09/09.",
-  "visto_em": "2026-09-09"
- },
- "gs caltex to supply 2000 tons of sustainable jet fuel to dhl express": {
-  "titulo": "GS Caltex to Supply 2,000 Tons of Sustainable Jet Fuel to DHL Express",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNC1Nd3FvU0drcjcteDc3X2hRaFFqSTVPT3lfd3hKaXA5eVd4bmZPYV9ZTkxYdmtsSWk0cnVGeXVJX3FJSU1VUy10Sk1mc2JtYzdZT2R3MzlmaHJSRU9YX3lQc0lua2xmbV90WnNNVEFnb3hET2tnSFE1Z0NKMXk2Y25YbHFrdnZlek8xTllpVG9BbnZJa1J5dlUyTTBxNGM?oc=5",
-  "fonte": "Seoul Economic Daily",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 06:00:29 GMT",
-  "flag": "🇰🇷",
-  "pais": "Coreia do Sul",
-  "resumo": "A GS Caltex fornecerá 2.000 toneladas de combustível de aviação sustentável para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "sugar sector icrier urges india to cut ethanol blending to 15 during supply shocks": {
-  "titulo": "Sugar Sector: ICRIER Urges India To Cut Ethanol Blending To 15% During Supply Shocks",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFRUV0FyTWwtUkc1dVh3YUtTYUhfSTE0WE1QaFAtZUZkVXRCa2hKU2FBRjJQVV9GOHI2U3JoQXg0RE9lc2pibDltYk1EN2tsdlI0ajE5Vm1ZQWtPTzVlc1hBWDZTbEVPX3VTckFVd2F6bzM4UjF0MEUwV3ZFWWlRS0xwU0ZDTWpCN0lLYVY5d1MzclJyYW1wWVlUcmJGd3doQkJ2aUFzWnpyT1dwRDBGdDFGa240cWFXTXVKSDlR?oc=5",
-  "fonte": "Sahi",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "O ICRIER instou a Índia a reduzir a mistura obrigatória de etanol para 15% durante choques de oferta no setor sucroenergético.",
-  "visto_em": "2026-09-09"
- },
- "classnk scs first saf certification issued nippon kaiji kyokai news and statistics": {
-  "titulo": "ClassNK SCS: First SAF Certification Issued | Nippon Kaiji Kyokai - News and Statistics",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUd0NDJYeWJzX240QXZJSGlteGZMUTJyRGx6M1ZsWGNTOGl2VjBDX3VIN2RsVkdUdHhZdS1hVU9meTNsUnk1OUFDLTA0Y3NIbW5tTTNQc3E5LWxOdUduUzh0RFNMVzQxek9wTFJCUGpNZU5qRzhEUlI0RTh0Y05tNXY2Y1NYMmo4?oc=5",
-  "fonte": "IndexBox",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 04:30:52 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A ClassNK SCS emitiu sua primeira certificação de SAF.",
-  "visto_em": "2026-09-09"
- },
  "asias first icaoapproved saf certification scheme classnk scs enters full operation": {
   "titulo": "Asia's First ICAO-Approved SAF Certification Scheme 'ClassNK SCS' Enters Full Operation",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREI1cGswcWZHMGtQQUJ2dmhaanNkdmd4WFJmMXZYY19VN0VhUlpPNkEwWVNWWl96ZXhiU1pzY0laSGFUUHpRMU5aRE1uUEwxVElGTUZSREdvckNac0h0OWdFNUwzc1FNaUY3V2drR2tJRWEtWG1HNWhzelgxR0RYNFFfdW5ERlg5RnV3REQtZkxFdVMwaHZxazRfRFhfMGlVUEd3MXVlaGlCY2dDNG9CdmxjSERQSDFwMmlxUmFPMmN0OU9u?oc=5",
@@ -844,61 +712,6 @@
   "flag": "🌐",
   "pais": "Global",
   "resumo": "O primeiro esquema de certificação de SAF aprovado pela OACI da Ásia, o 'ClassNK SCS', entrou em plena operação.",
-  "visto_em": "2026-09-09"
- },
- "gs caltex to supply dhl express with 2000 tons of saf": {
-  "titulo": "GS Caltex to supply DHL Express with 2,000 tons of SAF",
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HSmNDNjNNUlJtbmRKTURGbEtmaDJrQ2x0dXBDZjNUUkZ2YTNfcjh2RWNFM3hLV3lhdnIxWDM1dlEtNjFpcThZaTYxTWxFajFRMFRfb0xiMA?oc=5",
-  "fonte": "The Korea Herald",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A GS Caltex fechou acordo para fornecer 2.000 toneladas de combustível sustentável de aviação (SAF) para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "gs caltex to supply sustainable aviation fuel to dhl express": {
-  "titulo": "GS Caltex to supply sustainable aviation fuel to DHL Express",
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BZDJ4aThTd2lnOHg0LVlTSjBlZG92OU5mSU12WnRLX0U5ejVNTW0xM1VsQm5aRFpHb2VfTXBrT0FYVE91UjBxMGcwbS1aU2ZzZUZ3a05yZw?oc=5",
-  "fonte": "헤럴드경제",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 00:09:49 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A GS Caltex fornecerá combustível de aviação sustentável para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "gs caltex to supply 2000 tons of sustainable aviation fuel to dhl express": {
-  "titulo": "GS Caltex to Supply 2,000 Tons of Sustainable Aviation Fuel to DHL Express",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51S2NqdnpqdmZ2T0psclN5UVZFTVlneXk0N0Z2X0V6dlQ1QkVPR0VRM01UTmV3RjdDY0hPcHgtYXZpMURXak9wbzVoN0NSRjdsUU1teFZLNFdWc1NZZlYtRXhTMjM?oc=5",
-  "fonte": "asiae.co.kr",
-  "cat": "saf",
-  "data": "Tue, 08 Sep 2026 23:50:49 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A GS Caltex vai fornecer 2.000 toneladas de combustível sustentável de aviação (SAF) para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "gs caltex hosts family day for employees with saf supply to dhl express": {
-  "titulo": "GS Caltex Hosts Family Day for Employees with SAF Supply to DHL Express",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBneFA5OFVvbUxXdFlsUksyS0lDQm1lMkRZRER5dDNtZnRCU01sYkdKMk1YZEdHNzd6NWFrSkFXUGJIZE5WSkVBRGkwdzVVT3dwbFo5S1NqMF9SdE5MZE4wTVVNa2VrVS1MX044MWs3VQ?oc=5",
-  "fonte": "GS칼텍스 미디어허브",
-  "cat": "saf",
-  "data": "Tue, 08 Sep 2026 23:29:53 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A GS Caltex realizou um evento de dia em família para funcionários, associado ao fornecimento de SAF para a DHL Express.",
-  "visto_em": "2026-09-09"
- },
- "deutsche bank invests in sustainable aviation fuel with lufthansa group": {
-  "titulo": "Deutsche Bank Invests in Sustainable Aviation Fuel with Lufthansa Group",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SdmdjeXVMZFprOFdhZW5ScXN2MDVkQTM1eWttMVRBNXZ2ZC1yWW41V09FMVk1T2Mtb3lpN0JDNGxTZWpYMkFrbmtxNGRXUXl0YW9hMHZhd19QOHg4T2gxd1pkc29tZUlfdGc?oc=5",
-  "fonte": "safariindia.com",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 08:42:13 GMT",
-  "flag": "🇩🇪",
-  "pais": "Alemanha",
-  "resumo": "O Deutsche Bank realizou um investimento em combustível sustentável de aviação (SAF) em parceria com o Lufthansa Group.",
   "visto_em": "2026-09-09"
  },
  "sustainable aviation fuel grand challenge tracking metrics and mid2024 dashboard": {
@@ -1000,17 +813,6 @@
   "resumo": "A empresa EID Parry está em foco enquanto um Joint Secretary insta a indústria açucareira a olhar além do etanol.",
   "visto_em": "2026-09-10"
  },
- "govt eyes ethanol blending beyond e20 via flexfuel vehicles pm advisor": {
-  "titulo": "Govt eyes ethanol blending beyond E20 via flex-fuel vehicles: PM advisor",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkExMEh5dEFpd2VXc1R3VzNhVWE5bGZqS205TzMxSlNlQUZMcExyMXNmeTFSbTBZaUsxVzNtcW1Iek4xYWlRbE5jUzY5LTZ6VC1XM0RPQkJkZ3ZaVENYZlFZR3VfLTFtcmxSWHhscEdabXRIMHJvVUVlVENtYXlpU1Z4QXVoS0tGa3lWNzBGbVdmUEpFSE9mRHprNVBRc1JGdnBqV2l2ZTFLeHJhYUxBbEMzMTAwb2lLbTVpRzBPdTR6V3l2ZlN2b1NBTkNoZm1MQmc2b096cDVjd9IB3wFBVV95cUxQWlNIUExhcGI4djNyN0k3MWlZQ05ybHhlY2txNzZDbmhEMmRDSjdRT0VnZkpfeU9oakM3SnZtb2FtNWI0QkxobHBfMlRKQmZzNXBkRGdoVjk4ZWpQclh1N2xpZ2t3QWhrTEptdmdGVjRqcDhBUjd4eE9mLUdndHpCbW0ydkVnR0EwLXVDbC1YMjZzaDQ2X01PYWhVT3BHanNPajA2dzhIYmxYcS1XQnZ2MjZOOUlWNVhrVjdWankwbG1rMm1sR0lNX29EU043RHJkVkZNWGVKMzFzcmk5TlpB?oc=5",
-  "fonte": "ET Auto",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Um conselheiro do primeiro-ministro indicou que o governo estuda a mistura de combustíveis além do E20 por meio de veículos flex-fuel.",
-  "visto_em": "2026-09-10"
- },
  "govt eyes ethanol blending beyond e20 through flexfuel vehicles": {
   "titulo": "Govt eyes ethanol blending beyond E20 through flex-fuel vehicles",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3JlZVhiNWRWU2RjbmdRc2t3TEhFR1A1S3RYdGZraHZudlNyb0ZrM3pjbE41eU4yN3RmbWVNU3pjOFRGRVQ2RlJIN0xXa0V1M1N4LU5ncXVxRzJuWnFReVctNlo0TDNscE14VGRsdlREYk9GOHhVOGIxTHdFUVpKN0hqVFhvRFRVWUE1NDgyS3ZsRU11QXdVOGRSSFJkeGZHTEgyamVNYzAzdjJQOXdkVVAyS29Ubjd5alhZR0xWV3ZaY0dxUjNmV1RWMzFIbGts0gHWAUFVX3lxTFAyQlB5Vlo3RmRYd2RJQ2lYY1FhajVuNG5FMHpHcXR2bUhvZzRJVVJITkRsa1FaVmJ2X3Q1aGJWM0FHN0x2d3N1TGUxVDZBaHhnbVlyVkdZbWFpdFU3cXUzeWJLd0dOSTlyazZKQ1NmU3J1U29xX1NQSFNKMDQxeGhBanY4Z2FtRk9Tc3dTcjFZd0NQZkZWTEMzQ2hWWFgyby00VFRqX0l0WkExaUZTMk12QkJYR2FZanlsTVU3QTFRS0RPNHBQYlFfWkNhbkpTNEprNHF4ZEE?oc=5",
@@ -1086,105 +888,6 @@
   "flag": "🌐",
   "pais": "Global",
   "resumo": "O conselheiro do primeiro-ministro, Tarun Kapoor, afirmou que o governo está apoiando os veículos flex-fuel para impulsionar a mistura de etanol.",
-  "visto_em": "2026-09-10"
- },
- "after e20 what next india prepares to roll out petrol with higher ethanol blend": {
-  "titulo": "After E20, what next? India prepares to roll out petrol with higher ethanol blend",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHhLdXZYdjNNaUhlVmJTNWpFcUFEZjJoUzhITlFIcG9MVUhZQ3hFS24tRERpZ3V0UkMyTkNrSl9IVFZWdk5ra1F3OFlSNnNPekMxbmc4X19Ud0hwLUJBOTl2UzA2MnN0YXUxa3d1MFZ1Wkl5MEZuSk5IMEQtWkR6RTJRdUpPODVYdnQyY1VmcXFBc3VRX0ZyVnFiWnBFX0pfR2RNRWFVR0xaZnRnSUpqRzJCT2FRZldlNlVKQkVlMXNRa1lZcGtFX9IBzgFBVV95cUxNMktNUnN3TC1HN1RXLVc3TDVaR0VhUDcxbl80NDU4Rm5ZdkQ3TVVQZHZ3SEpoa1I2V1JlcXoyY1paZ2l3OV9WVk1GSnhyLXVOdjJxeUhqd01HN1pPV1RlM1lpTGIxeUVwVUFyb2dKVGJ6Q3BzMl9VZ0s3QzNRZWdqd2pDWC1ZYTV3MUZST2xYMi1HQmc3a1ltcmVDZUh3a0NEYWEwRFJtOFZDQnNRZUZUcUk2ZC00WlRlS2Z5RW02c1NJdXRmVElKeFM0RWU5UQ?oc=5",
-  "fonte": "Zee News",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 18:44:12 GMT",
-  "flag": "🇺🇸",
-  "pais": "EUA",
-  "resumo": "Após a implementação do E20, a Índia se prepara para lançar gasolina com uma proporção maior de mistura de etanol. A medida constitui um plano futuro para o mercado de combustíveis.",
-  "visto_em": "2026-09-10"
- },
- "irs releases 45z tax credit guidance": {
-  "titulo": "IRS Releases 45Z Tax Credit Guidance",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGdiYmVDaHBybFE5ZVJZb0RJcUF1OVk0RHBtUGphUy1KUjlGd2NYYjgySXUzVnpLYkNiVFFIRGRvTGIyRkhuQ3N4U0swVHlaU2RQdkRqLV9fSWMwbXJzMENRZk4xUjFfRmVVUlAtaXVnc0pKZ0d1VE93amM5VGpOQg?oc=5",
-  "fonte": "AgWired",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 18:29:53 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O órgão IRS divulgou diretrizes sobre o crédito fiscal 45Z.",
-  "visto_em": "2026-09-10"
- },
- "beyond e20 only flexfuel vehicles may have the option indicates adviser": {
-  "titulo": "Beyond E20? Only flex-fuel vehicles may have the option, indicates adviser",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeWRwMHRZd0x1SVphT0pYMzBqNXQ3eFNsSHI3X0FrX2lzbzBNN2FpWVNZUEs1WENtVE05N1M0bHFIVUlXVkt6bVhsQU43ZjFkUlpuU0J1a0RkbXpNTTloVEVMQVR0Und5R1ZIR1kxTzFnZGdSZld3T0I5ZkwxY19pQ2JLZmhBeENzVTRFaHJqQTR4WGlseXZ2Q0NWREZIVWNEWTBVRXNNQ1Q5WVE5UWpSM3k3OXh4c0ZuM1ZiRG1RR3V0a2ZESW8xQUh4SDlEX0x1UjRidEs4TdIB3AFBVV95cUxON29Db1pGZnJyVFByWF81X1pCTng2c2xtd1NuQXNsWTRsR0JLRmRwcXVPYkJ2aHpGS2F3R1hZcXl5QVR1WS1GV2N3cERZaXBtV3ZERTB0dWdIRkZ4UW1Ldjh1WFo0RkVhQ0stRjhoZFV2cEdBTllZOVctRUx1bGpOVmIzcEVFS3ZKN2hTclhNQWJxOGdJS3dLaTB1MU8yTXpUSHdobk1IWGR1NzlEaW5SNE9MQlg2SGtvbjJ5cVcwaFVMVm92Y21VSXZwc29aWDdZZ0hIWTU5Y3Q1WWVt?oc=5",
-  "fonte": "The Times of India",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "Um conselheiro indicou que a opção de ultrapassar o patamar de E20 poderá ficar restrita apenas aos veículos flex-fuel.",
-  "visto_em": "2026-09-10"
- },
- "govt eyes ethanol blending beyond e20 with flexfuel vehicles says pm advisor": {
-  "titulo": "Govt eyes ethanol blending beyond E20 with flex-fuel vehicles, says PM advisor",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVUdrUGdKVGhTUjl2MzBKSnJFOVhhR2VtaVBQQ0YxTjdENy1hVlhnSWEyRzZxTElabjBMX3Bsai1PTlRyZGNTdF93dWhaOGxyTTlUak5nTHM5Vk96cWhxWGdRNktGVWI2T2RzUlRycHNrQ2w0cEsxLTdkTHl2cENjdU1BdkNsbGNNaUExWjU0RDdQajRUbVlDTnVOdTFtWkR3emdfTVM2cUIwSjI2N3p5aXo4M2pnclp1M0prQzlKdzBMeVBSZW02c0VaUXN3QXBrakVxQ0xzb2VvU3FyUjJXcjJKX25mNm8yaGlCMDIzUVVGM2VNQmfSAfsBQVVfeXFMTXBhYjFaX2lZVXRpUnl3cWh6WTVwdm9ORXZVUkp2bnVtYUpGUUlXUzY5bzgxdDlDSFhfSlhuNkZSOEc3aTI1X3hpLVRwakMxUzEtUWV2ME1lbHkwWndxcjBXdnpPNWZrbmVMbmRPYVgtclBTOEYwTnBqSmRULUk0d2ExT0Zoc0RDeVNoT0w3aEFqdERFN2wwbUcyTk1OS010MzZQSzVpdFlXRURfRHRLcXZDZDBCWUV3VjUyRVlhR3p2bnNYdTZGOGxXdzJSN01lWFktTF9BSkJ5cVhoVEJ5RHBTOXViRWh3OVA1YnE3ZmV6SUtJYlA0MDRrN0k?oc=5",
-  "fonte": "timesofindia.indiatimes.com",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 15:35:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "O governo avalia misturas de etanol além do E20 utilizando veículos flex-fuel, de acordo com um conselheiro do primeiro-ministro.",
-  "visto_em": "2026-09-10"
- },
- "focus now on flexfuel vehicles increasing ethanol blend pmos tarun kapoor": {
-  "titulo": "Focus Now on Flex-Fuel Vehicles, Increasing Ethanol Blend: PMO's Tarun Kapoor",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbFlPcUk1eUFjV2hxUi1YLVg5NzdCSVJoLWZidElzbkFHT1ItTUFFdER0OHRyMmNvWEE4bXhGbGtoVHVDay1QTGU1dEdwUGNCbjl0RXpGYkxWZnNodVRPUDNlYkpJcEdhT0xOSjNhbkU3OGkzeDN1VTFIYnFYSzh6bVFaUGVBNWl1SGVBSDVCbk4zdkNSOFctajdLZXF0RG5neU55RmREdk9QbHRVTmh5T0lR0gG6AUFVX3lxTE9tQ2hRYVVHVTRhdjFoYnJrNklvTnd4NlJ1QmZMQ3hvTnFjUkE3OS1KM1pWNzlDLWdzYUhSZUVJbU9CQ1NyTURzeVo0ZkN6N1FBeUd3NENzc3BvR1JwZUhnbkpkTWJjQy1INXhtemtHbVRSSlNMemRibE4tdEpUa0xYWlNXYUJZME1tUllsR1dCT0tId0tSWTI1b0d1bEx6R1RFOW8xbmx5YjktZWhhc183M254U2ZKOXhkQQ?oc=5",
-  "fonte": "Autocar Professional",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O conselheiro do gabinete do primeiro-ministro, Tarun Kapoor, afirmou que o foco atual está em veículos flex e no aumento da mistura de etanol.",
-  "visto_em": "2026-09-10"
- },
- "isma conference 2026 sugar industry eyes green hydrogen saf and cbg to power indias energy security": {
-  "titulo": "ISMA Conference 2026: Sugar industry eyes green hydrogen, SAF and CBG to power India’s energy security",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOXEzak9yVjI4MUpfaU1uUnFLM1BkUGg2Q3Nod2JISkczRzd4aTYybU5YTVIxNVgxUzJSb1NIZ255T0tSMWpISy13dDFDOWZHQlhKOFZBTTJObXYyVS1DQ2dVMVg3enN0alBhVllkWVV0U0tKWnRtcHlDaVBNbjE1ak1kWE1qVUN1U0dzbENTekN2cTAzOUpHZEZzY19EcVBzaHA1OHdTNk1HdzdwRVJpX0tuX05mSmxUODBZblNHQ1Jub0ctaHc?oc=5",
-  "fonte": "ChiniMandi",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "A indústria sucroenergética na Conferência ISMA 2026 está de olho em hidrogênio verde, SAF e CBG para impulsionar a segurança energética da Índia.",
-  "visto_em": "2026-09-10"
- },
- "akasa air operates first commercial flight using 1 saf": {
-  "titulo": "Akasa Air Operates First Commercial Flight Using 1% SAF",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1NlM2ozMGlGeVN3My13UzAxY3lMZDlfaTQ3dW5lQ05oclNFR2drRmd0V2NYRFJ6S1VJaUREOW9QNDVNdWJiUkFBdGFyTWJNbzg3cDFwODQ5a29sYkkyQ3pXWFVuV2xqckVHU1hpNXV6Qm01dnEzNndkYk5nNXhDQUpoRG4?oc=5",
-  "fonte": "GK Today",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 09:02:32 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Akasa Air operou seu primeiro voo comercial utilizando uma mistura de 1% de SAF. O fato consumado demonstra a aplicação prática inicial de combustíveis sustentáveis de aviação pela empresa.",
-  "visto_em": "2026-09-10"
- },
- "akasa airs first saf flight marks new phase in green indian skies": {
-  "titulo": "Akasa Air’s First SAF Flight Marks New Phase in Green Indian Skies",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWExqVzBXRVdEYmwxN1pPd19IeVlQVllYdkF6ZDdVNVFmUkJQaUxqZmwyVnFSRExubkZ2dU1TVWxrelVUb2l1eTVGdG1ueTlLd1h1ejIxYlFwamw0ajcxU3hIUnQ5c0Q0TVN6RFdrX2o5YTdUUjY5WV9pOHktREJQMVg5N2xYYkN4MU93UElxZ3NSYUxfVjhXc3BR?oc=5",
-  "fonte": "thetraveler.org",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 06:36:50 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "A Akasa Air realizou seu primeiro voo com SAF, marcando uma nova fase na aviação verde indiana.",
-  "visto_em": "2026-09-10"
- },
- "akasa air operates first commercial flight with 1 saf blend from bpcl": {
-  "titulo": "Akasa Air Operates First Commercial Flight With 1% SAF Blend From BPCL",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWgxMjdzQ3gxSlNZcWhWUFhNOUpjVk0wb2tqcmlzb2dGTVBtYk9iMDNGZ29WUmJfazhfZFFUdXBveTlEOEhtNElxaXZMS1hkaFo2dkpGQ1hheDVzbU44WHk0NUVoeTFsaEV1RkRDaG1LZTFPNk5mNFExeHlnM0IxeHBCNVFkSXF3RjR2MVFMUm5xYk1teU1qZ2tuaS1PSmxlTWtlQzM3b0ZsZkQ3QXNOUURfVQ?oc=5",
-  "fonte": "BW Businessworld",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 03:30:05 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Akasa Air operou o seu primeiro voo comercial com uma mistura de 1% de SAF fornecido pela BPCL.",
   "visto_em": "2026-09-10"
  },
  "ram introduces 2027 rampage with new flexfuel turbo engine": {
@@ -1484,17 +1187,6 @@
   "resumo": "O painel de transportes da União Europeia buscará alterações nas propostas de aviação, conforme um membro do Parlamento Europeu.",
   "visto_em": "2026-09-11"
  },
- "aviation fuel market at 94 cagr to grow from usd 3244 billion in 2026 to usd 7282 billion by 2035": {
-  "titulo": "Aviation Fuel Market at 9.4% CAGR to Grow from USD 324.4 Billion in 2026 to USD 728.2 Billion by 2035",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHh6MHN3OVQ4ak5vdk1na215cklKazItRDNIQm5mY0plZmZaWC05RzdKSUlaMkNyb2pkdmwzZkdwLWNsNWpheExsZWtJV1NKYlY3b3JDODNDV3VSeTR5UkpOcGJGQ1pVb1ZiN2NwV21RMHgwdkFYYmZUeVR2MExTWlBIN19TZ1RtUW1KM3BscjhwWlQtZFFuX0ZWQWd2MXBaWFA1MjBYQnJpVFBSclp1S3NMdHlBQUNZNGVjd2QyZGVyWGM4YzBKZjd4VXF6Y3pBY0Z6T2o1Qk5MUQ?oc=5",
-  "fonte": "EIN News",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 10:16:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O mercado de combustíveis de aviação tem projeção de crescer de USD 324,4 bilhões em 2026 para USD 728,2 bilhões até 2035, registrando uma taxa anual composta de crescimento (CAGR) de 9,4%. Trata-se de uma expectativa de mercado informada em 09/09.",
-  "visto_em": "2026-09-11"
- },
  "brazil launches saf programme as production projects gather pace": {
   "titulo": "Brazil launches SAF programme as production projects gather pace",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdnJ3aHdSMzlXZnYxcGlrSnJBdlczZDRYOWVSN2ZmLXZYcm1CV2Znd0dQREg5eElrbkptaklBcS1ESFNxWEQyY1doakhjUnBjMFloWE1GVW5tSXNLeGxrRWJNQ1FSVEpCZHdqRmxtaXdiSTRnMjZZWDJDS25aZXJ4TUM5dVBHOUNkWVd4amZhLXotbmo1Xzhz?oc=5",
@@ -1605,28 +1297,6 @@
   "resumo": "Uma entidade de destaque solicitou a realização de um debate público sobre etanol versus petróleo.",
   "visto_em": "2026-09-12"
  },
- "the wait is over irs releases clean fuel credit guidance": {
-  "titulo": "‘The wait is over:’ IRS releases clean fuel credit guidance",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHotYXdBaEI3aHRxLTlNNUJDeDhFR05JZXo4LUozQW1JZE5GTTlxUU9iWUFsNGFpbW03TTliSXFCc0hZODNTZ3VYcWdTWUFXdW02V3NseE81TmtiTE9Cd01RZWxkY2tUNlVUQkpQRDZpTzhxNkhlWUJNRjNhajI2M05GQjVDckVocFdrcGNVblVla0FCWDJsY2xDRQ?oc=5",
-  "fonte": "Waste Dive",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O IRS divulgou orientações sobre o crédito de combustível limpo.",
-  "visto_em": "2026-09-12"
- },
- "e20 debate modi govt to allow ethanol blending above 20 percent pm modi advisor makes big statement rejects targeted criticism of e20 petrol": {
-  "titulo": "E20 debate: Modi govt to allow ethanol blending above 20 percent? PM Modi advisor makes big statement, rejects ‘targeted’ criticism of E20 petrol",
-  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcmgwNUFfUHNUcXRZblFIR0Jxb0VlVUw3NGZpMXJGc2FCcTFDbnpienl3dzlFdUIxNV9DY3E0Y3lYb3RpNThqY05ueVE5RFAyOXJ6NVBDOFhFUUlUMkpncGYzeDFCVExybFVYMDI1SlZIX2hhZEVLaWVHdnpSaldqMnN2MVNXRnZrMXJPLTdQTWJBNlI0bzJkbEItUWh0TFd4OGdxZGIxXzl3SEhiUHZRZ3FLbS1OTHdMejY4LWJtQlNWVFFiVW8wTzV6Sm1UZEppX01aS1VuOHhxRkJObHlnd1ZUbzVBTzVHYkNSTHJ6amFYNEJ6ZV8xQ29pazJUWFdPZFEtckpJdVZnUzjSAY8CQVVfeXFMTzJ0SEVPWVRUZDliVGtKRW9fcjZUM3lEQW9XT2VGVE5QZW53bDYwTHk1WGFCQ184R1pJZ0xTUm9xYTBoMUxHOVZMUXEtSnZPMFI4SGhZS0NDUVFrcjZiZGM1TVRlX1B6aXZiTHQ0amZRS0FucFA2amJpYUlyMHAyUXphQUIyRC1iVmtYcjJ5NWs2empmME5RdTNicVJtcUdVS25WRWdaU1NoUkNVWGRLN0hVanR0dzMzaHpSdmdwZGRTZWNOWW1zaWxOYTJuVEwwUjNNeWxST3BvNU5GZnlTMmpZejM0MUc4bHcxdmh2am9McTFmZnpHbW9GRVJjVVh5Zm1tTllRZnRfVXNjd1dUVQ?oc=5",
-  "fonte": "news24online.com",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 16:53:50 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O conselheiro do primeiro-ministro Modi, Tarun Kapoor, rejeitou críticas direcionadas à gasolina E20 e abordou o debate sobre a possibilidade de o governo permitir uma mistura de etanol acima de 20 por cento.",
-  "visto_em": "2026-09-12"
- },
  "pm aide e20 cap likely for existing vehicles": {
   "titulo": "PM aide: E20 cap likely for existing vehicles",
   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVUdrUGdKVGhTUjl2MzBKSnJFOVhhR2VtaVBQQ0YxTjdENy1hVlhnSWEyRzZxTElabjBMX3Bsai1PTlRyZGNTdF93dWhaOGxyTTlUak5nTHM5Vk96cWhxWGdRNktGVWI2T2RzUlRycHNrQ2w0cEsxLTdkTHl2cENjdU1BdkNsbGNNaUExWjU0RDdQajRUbVlDTnVOdTFtWkR3emdfTVM2cUIwSjI2N3p5aXo4M2pnclp1M0prQzlKdzBMeVBSZW02c0VaUXN3QXBrakVxQ0xzb2VvU3FyUjJXcjJKX25mNm8yaGlCMDIzUVVGM2VNQmfSAfsBQVVfeXFMTXBhYjFaX2lZVXRpUnl3cWh6WTVwdm9ORXZVUkp2bnVtYUpGUUlXUzY5bzgxdDlDSFhfSlhuNkZSOEc3aTI1X3hpLVRwakMxUzEtUWV2ME1lbHkwWndxcjBXdnpPNWZrbmVMbmRPYVgtclBTOEYwTnBqSmRULUk0d2ExT0Zoc0RDeVNoT0w3aEFqdERFN2wwbUcyTk1OS010MzZQSzVpdFlXRURfRHRLcXZDZDBCWUV3VjUyRVlhR3p2bnNYdTZGOGxXdzJSN01lWFktTF9BSkJ5cVhoVEJ5RHBTOXViRWh3OVA1YnE3ZmV6SUtJYlA0MDRrN0k?oc=5",
@@ -1636,72 +1306,6 @@
   "flag": "🇮🇳",
   "pais": "India",
   "resumo": "Um assessor do primeiro-ministro indicou que há um limite provável de E20 para os veículos já existentes. Trata-se de uma projeção sobre a mistura de etanol e gasolina.",
-  "visto_em": "2026-09-12"
- },
- "united airlines ceo wants the us to fund saf like it funded solar": {
-  "titulo": "United Airlines’ CEO Wants The U.S. To Fund SAF Like It Funded Solar",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWw2bVdUOU01dUJ3YU5uWG9VMEhoVVNoWnhRZ2lRUzNiMldqSkNYeE9UdkREbHpDOVZEQzJTbEhJMlQta2tyY2JpTWZYSHZTcmlxSktsMUVjWFdWR09pRU9tR3JCbjRNbG9GclEzVHVqcTcwRkhxd0dfaFBtMWJaSjQ3RnFrSHA2dnJfeEw3SlF2RFNkbXJJ?oc=5",
-  "fonte": "Skift",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇺🇸",
-  "pais": "EUA",
-  "resumo": "O CEO da United Airlines defendeu que os Estados Unidos financiem o SAF da mesma forma que financiaram a energia solar.",
-  "visto_em": "2026-09-12"
- },
- "saf support": {
-  "titulo": "SAF Support",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PR2tRU2RGdmJDM3FzejFhSkVzZFhPTzV1Qi1nQkZMV2J6ang4MmIzMWFSY0lnUkhFM3RhX2p1VmVhWjVLd0ZRVmxyLUUwWDZYeldDNHNjZnA0b1lwVTA5RXJYWVhKbDFBLXkxdmJtdXA?oc=5",
-  "fonte": "Canadian Biomass Magazine",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 14:33:04 GMT",
-  "flag": "🇨🇦",
-  "pais": "Canada",
-  "resumo": "Houve divulgação relacionada a suporte para SAF.",
-  "visto_em": "2026-09-12"
- },
- "cathay pacific trials googles aipowered contrail avoidance technology across its network": {
-  "titulo": "Cathay Pacific trials Google’s AI-powered contrail avoidance technology across its network",
-  "url": "https://www.greenairnews.com/?p=9505&utm_source=rss&utm_medium=rss&utm_campaign=cathay-pacific-trials-googles-ai-powered-contrail-avoidance-technology-across-its-network",
-  "fonte": "GreenAir News",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 10:39:52 +0000",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Cathay Pacific tornou-se a primeira companhia aérea comercial na região da Ásia-Pacífico a fazer parceria com o Google para pesquisar a evitação de rastros de condensação (contrails) e a primeira no mundo a testar a tecnologia em voos de ultra-longa distância. Um teste operacional começou no final de 2025, visando mais de 100 voos, sendo que mais de 80 seguiram rotas de evitação de rastros onde o Google estimou uma redução de cerca de 40% no impacto de aquecimento. A solução utiliza inteligência artificial combinando modelos preditivos, imagens de satélite e inteligência meteorológica para permitir ajustes de altitude que evitam zonas de formação de rastros. A parceria e os testes iniciais entregaram resultados encorajadores, embora sejam necessários mais testes e pesquisas para avaliar os benefícios em larga escala.",
-  "visto_em": "2026-09-12"
- },
- "icrier paper says india should consider temporarily reducing ethanol component in petrol from 20 to 15": {
-  "titulo": "ICRIER Paper Says India Should Consider Temporarily Reducing Ethanol Component in Petrol From 20% to 15%",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDdRTGpxUW5ONkU3M3E0c1NIX3BDNHIxY3daVmZGbGZhYUI4alZiTlhGRlZocFpyWGtfZlhsTDl2VS01cm5HUXg4WFREYTFQUFNNb19oLUs0NWh3T2JOTlBJbGlCaDlXSDY2ZW9JLWRpYWRIR195Zk9sWlh1U3ZYZFh1d01qc0VJbGVHUlFpVUtoZExoQnY0alZDRDJ0RTJNRTZwcEhmQ3FZSllUeXNuTXJOVdIBuwFBVV95cUxQYThkaFE2ZTliRk80X1NpQkpncGw4UTg1UjRFcXdnWjdUZ2FZNnNZWTN1ZWhwVTNVbzBGLTRSNXhvOHVnNktlUEdtajBzZER4YTRyTjNadmtJaHZnRjc3Y0llV2VmcERqWWNHY0xUQndCV21zM24wM3VBYmFDTjkxOTVlY3lVOV82enF6OGEwS3FlSC05Smc3dlEzNUtJOUpYS21oaS1SeDcxMGdleWhBMW5NdWZfRzBnTms0?oc=5",
-  "fonte": "TheWire.in",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 09:09:23 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "Um documento do ICRIER sugere que a Índia deve considerar a redução temporária do componente de etanol na gasolina de 20% para 15%.",
-  "visto_em": "2026-09-12"
- },
- "alternative fuels overtake petrol in india car retail market": {
-  "titulo": "Alternative Fuels Overtake Petrol In India Car Retail Market",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMk1uMnpmYlFhUzV2VFc4WGd2NXNvV0JlWS1UcXlhMnAzRW5TX2VTRUxmLW1pclF3Z3F0TFBTV1JfZ3RFYjVSY3NZTTJFNHlIdGptOGROUzRoZm1VNjgzcDRPc2VDbDJvSXRqbmxCdmpsSEh0d0xVT1ZLdHFlTnJKY2JxdGRPRjFBMEpwaUR2TGNDV3BvM0x6aHNsTVd3a29Ea2NxSS0tYnJuZU5QQUtaZHRQcmxDMHd4RGl1WnRJamtZQm5fUmMtcG9jODY2dw?oc=5",
-  "fonte": "Construction World",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "Os combustíveis alternativos superaram a gasolina no mercado de varejo de automóveis na Índia.",
-  "visto_em": "2026-09-12"
- },
- "saf diversification key to aviation fuel security ecoceres": {
-  "titulo": "SAF diversification key to aviation fuel security: Ecoceres",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFdjTm1teXdpWkhibjNoZzlJZW1VMFRlX1FsVmtMZVFyUTFuQVBmM3VGWjR5cG1ESC1jaXhuMGRPWGlKckNsYVJqQjVKdlpqdHJFUlpyTTJDSG40SERFbzMwbXEtWUxMdWJlVm9UNjI4VldzZmhnbzJTWXBvTHpvLXJDZTY2bTNnSWROWFRsNXpjcWRaTEdWLUpIVVBBY3ZZMFBKQVlZTnpsd1V1bkRV?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 04:59:06 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A empresa Ecoceres apontou que a diversificação de combustíveis de aviação sustentáveis (SAF) é fundamental para a segurança do combustível de aviação.",
   "visto_em": "2026-09-12"
  },
  "govt eyes higher ethanol blending through flexfuel vehicles pm advisor": {
@@ -1735,116 +1339,6 @@
   "flag": "🇮🇳",
   "pais": "India",
   "resumo": "A matéria lista todos os carros flex que foram exibidos na Índia até o momento.",
-  "visto_em": "2026-09-13"
- },
- "eia ethanol production outlook unchanged imports projection dips": {
-  "titulo": "EIA ethanol production outlook unchanged, imports projection dips",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTlBxcTFPVE5mT2dtZTIwOVQ1eVNBOWdkNmJRejJwWWh5cUo5V2FUOUlEUFhwREViTkdGZ0hiaXpqWFdaempUbFBEbk43M0xNMUVLZWRJRmZTcFhtblBCWk9HdGhLTHR1NlhlMEtUOExwejMzVmFUTnlORzN0cTVZV0dvbk5UalpUcUxoN2lQbDVXVEc5Q3d0c0djSHpwSi1IeFhVWHA5Y2JsTDNQNUZDdHctMGplc00?oc=5",
-  "fonte": "qcintel.com",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 18:27:25 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A perspectiva de produção de etanol da EIA permaneceu inalterada, enquanto a projeção de importações apresentou queda.",
-  "visto_em": "2026-09-13"
- },
- "robust biofuel certification needed to combat fraud in shipping study": {
-  "titulo": "Robust biofuel certification needed to combat fraud in shipping: study",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmdBX3IyMF83alNoelhjcmdLWVdGYzlkWVBiLUJkT2NiNzhac3dSVzRFdkI1TThyNnN6STFlMmI5ZmtaUllJc1JOYlRKMVpkUlZmWGZwMzl2Y19RUlpvWTZRNDNReE9QSUtEb3Fibmd4Z0duU1o0ZGxMaW80b0pEY1BnRDU4UVN6M1d3VmRMQWVHMy1sWU11VlI2bkxWU0hWZnJUUkxUUzdFOE5zSEp5QUtqUjU0ZVZlTmFLcjhn?oc=5",
-  "fonte": "qcintel.com",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 18:16:28 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Um estudo aponta que é necessária uma certificação robusta de biocombustíveis para combater fraudes no setor de transporte marítimo (biobunker).",
-  "visto_em": "2026-09-13"
- },
- "indian should implement flexible ethanol mandate report": {
-  "titulo": "Indian should implement flexible ethanol mandate: report",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0RlMmJicUhsTDZ0VmlUWF9nMW8tMVZBWW51NG9iN29jS1UwSjgxSUxreUZHV0ZSMmtJMXJfTExmUlB0X091OUdBc2N4R053NkVLd0Rka05sczJDcjFzRU9uUTdjYk1GQUtUNFFNbFpKMGhDU1V1dG9CVzZHaFZvTU9RMmhXUndPQmltVlRQalphcE9wWFgxaFhqUVpEaU5RWXJvenA5anQ1MnM?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 16:33:30 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "Um relatório aponta que a Índia deveria implementar um mandato flexível de etanol.",
-  "visto_em": "2026-09-13"
- },
- "government working to allow ethanol blending beyond e20 via flexifuel vehicles tarun kapoor": {
-  "titulo": "Government working to allow ethanol blending beyond E20 via flexi-fuel vehicles: Tarun Kapoor",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNelpSWGhDLTJqaDY4aHRUUjZKSHlidW1hOTJRRE50ZUdwXzBxVkNFTnVyVWx4NXFMcEsxU3ZHbzhNX1hqMGY4c2kwX0VaQk5kMTd0Q0dsX0Q2eVdNRzNyazVDUTJUdlU3a1pnSTBrVzlxcTllMGlQU2ZDQVpTYWV3MjE4cEg0eHFubXYzYU1CcHpOakoyanlEaTh5U19iRWVuS1JqeGlaWi13emIzVDYtRVpUSDh6Z1p1eHk2NE9aZXZqXzZsazNSbFllVExvbDJGeDl2aVVfbWZJell6ekpN0gHmAUFVX3lxTE40Q3dfMHVYNWthbjJVSWtkWi1fTFJQd3FZazhZMmFNcEE4ZGpVMlRxVVdLbFlQUUFJdUkxQW01dDZPa3RWa3BhbjJyM3ZnV3RMMmxXbmZoaWJfS1NuTi1IWmZLUWFmZjBjYWU4cnNkenRkdGcweEE1MzYzSFhTMW5icDEwY2UybnU2eWlkTWFaVFZtc2VWQTNRR09fY1JxUkF3TXFKaGZxTUNzZ0wxeVlvbjJzRHhCcU1nd3I4RDRCcUxpS04tM1d5bWR4bFh0bGdETHR4bS1nWmlNY0hDNGJOUktVTGR3?oc=5",
-  "fonte": "The Hindu",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 15:14:36 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Tarun Kapoor afirmou que o governo está trabalhando para permitir a mistura de etanol além do E20 por meio de veículos flex-fuel.",
-  "visto_em": "2026-09-13"
- },
- "carbon neutral fuels energy estate partner to develop saf plant in queensland": {
-  "titulo": "Carbon Neutral Fuels, Energy Estate partner to develop SAF plant in Queensland",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXVwXzdIcFhzNFI2elpaT0dFdEZiTG12N3cyLUZETnlyaGh1MEVYYzRTMG9GX0dVOFBvbjlST3FCOTdpNTNBUFNyZkc2aDhQdmtWeC1OLUdiQUl1eXNtRHlCX3FOZ3dwOXZRcjZVeHYxcnl5VmZjb2xBdkJFRmVjZ2x1dmg3ajI1by1OQjl3VGktSGxmbDdWMEs5ZTNmLWVJUHIwWWRQajBobkJCUHctSlJrUnJyUUt3UjltSk9Zai01NkpJN1p1TQ?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 13:01:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "As empresas Carbon Neutral Fuels e Energy Estate firmaram uma parceria para desenvolver uma planta de combustíveis sustentáveis de aviação (SAF) em Queensland.",
-  "visto_em": "2026-09-13"
- },
- "asia launches its first homegrown saf certification scheme": {
-  "titulo": "Asia launches its first homegrown SAF certification scheme",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGdWR21hYkc4RjdiM3lvZWpYeDVfR1Z0cFNsMk13VmJzeGpFcjFhSUpOQ1c4bUo5NVZBLUpnSklRMzhOZEx6UFJ4eXV2aDVKZFZadmhVUDM4bDN1Q2wyM3VkdHl5Tmh3bkVWR0JTVHhoRXAzODRiQUpqR3BvLWlPSXA4Vm5vbll1bVpva2g1THVCNDVwSmVETnN3?oc=5",
-  "fonte": "UkrAgroConsult",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇬🇧",
-  "pais": "Reino Unido",
-  "resumo": "A Ásia lançou o seu primeiro esquema interno de certificação de SAF.",
-  "visto_em": "2026-09-13"
- },
- "europe has a homegrown solution for defossilising road transport": {
-  "titulo": "Europe has a homegrown solution for defossilising road transport",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcy1Ya1ZQUU5sMWZmZUplVm5vZ29kM2JzdE56dWsyTzJZdjVYdVpNUVROSVA2aXd6R0s0ZHB1Y25IYnZsWDdJU1VGQ0JlVkZrNDduZ2E1dUl2QXBBT0ZWMHh6ZGxMcjE3eFJXLWFMaFg4ZFlJNUtldUpaaWpIT0NSR1dWV0hVaFFzVWVUYTF6S0dFQXRDQ1g0ZnhQREdRNm5HVXl5Z0tudEt4Uk5nU0hLY2FUbFFiV00t?oc=5",
-  "fonte": "The Parliament Magazine",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 06:55:23 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A Europa possui uma solução local voltada para a descarbonização do transporte rodoviário, conforme divulgado em 09 de setembro.",
-  "visto_em": "2026-09-13"
- },
- "brazils anp to add chemical to fuel ethanol to curb use in beverages": {
-  "titulo": "Brazil's ANP to add chemical to fuel ethanol to curb use in beverages",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG9LYTNVS3hleUxkYWQwa3o3UTdiU0h0dENPVFNFaVpiXy04MjM4OWZLQW9fZkNZWWh2ZW9HblU2UjFzbzJDVDhpTXVUb0QzckNpTE1zQllzd1l4M1dFcVZXYi1qSkdyTGpMU2xCY2E0SllINllKRlYyMURXQUZrOWZCSWVZVWpxT3ZOZFFQYklfT1dJdWU0aUh6Y214VWJhQ05TYlVqN2hoX1lKSUVJV09uNnlmaE1vOEktckNn?oc=5",
-  "fonte": "qcintel.com",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 05:36:44 GMT",
-  "flag": "🇧🇷",
-  "pais": "Brasil",
-  "resumo": "A ANP do Brasil planeja adicionar um produto químico ao etanol combustível com a finalidade de conter o seu uso em bebidas.",
-  "visto_em": "2026-09-13"
- },
- "heilongjiang advances 100000 mtyear alcoholtojet saf project": {
-  "titulo": "Heilongjiang advances 100,000 mt/year alcohol-to-jet SAF project",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObFNudHBqc19VTm9qbmlzTktGVzBudVVLek42VG1aTWtwdmhwWlo0Y1lHNGNackVpQVpqYUE1bnRSbGFWR0pQd3RWbEZULWt2ZDNJaE14bWZZemV6aFdKdWtEVzhXTDl0QzE2T3ZyM3ZWWXk2anZaWTIyZGVROThXa1ZZZ1ZNbzJxb1IwRHRFUEJtXzZzNmR4V1JqS1RjQ2ZfNVRHUGVkcFlodlZIbU1KcHRWMTQ3VU0?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 05:26:40 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A província de Heilongjiang está avançando com um projeto de SAF do tipo álcool para jato (alcohol-to-jet) com capacidade de 100.000 toneladas métricas por ano.",
-  "visto_em": "2026-09-13"
- },
- "india advocates practical and equitable pathway for shipping decarbonisation at imo iswgghg 22": {
-  "titulo": "India advocates practical and equitable pathway for shipping decarbonisation at IMO ISWG-GHG 22",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX0N6OXBIWHdrMVVhaWdIWlJkWnlFdWtuQWVXMzBlZ2ktUXktSmhyVG5yVS1xUmNlTGl5WllEQkg4c3JSVzR0MTFzVS03RG5ySk1WS3ZFNnVTU1V6cE9OTFpyUmVDN3RhTjJEbVAxOGIzNUtGd2I1cXZjeGJsYlY0dHpkU2RFVGJ3U2RoblJwdUM5Q2VzM3dRb1p1R2JSMkFFVHUtQWEwSlM0bndHN29hVHNDbVRUeEYyN29Rd0lzVGZyR2pzd3ZRaXJwYm55ZTVm?oc=5",
-  "fonte": "India Shipping News",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇮🇳",
-  "pais": "India",
-  "resumo": "A Índia defendeu um caminho prático e equitativo para a descarbonização do transporte marítimo na reunião IMO ISWG-GHG 22.",
   "visto_em": "2026-09-13"
  },
  "a new system at gevos north dakota plant will capture and store more carbon dioxide": {
@@ -2054,17 +1548,6 @@
   "flag": "🌐",
   "pais": "Global",
   "resumo": "A Uni-Fuels reportou um aumento de 158% em seu lucro bruto no primeiro semestre de 2026.",
-  "visto_em": "2026-09-14"
- },
- "titan vision lng reload underscores klaipėdas baltic bunkering role": {
-  "titulo": "“Titan Vision” LNG reload underscores Klaipėda’s Baltic bunkering role",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQklCQ2ZPbEJRbXVfLXpSWF9NYXVERU9VVVliQ3JrcE5XRjViSm1MV2NSUGdLRHFMdlNoLWo1VTZac09icGtJbEJMYldRSEhCcVNRbzJmZ05maVN0a1VuQVpHVnJvUDlQVVdKV2J6NDZ1MVNkZllSS2lNQmlfcVhfbll3TW93SXVKbXIwYmZVN1pqTTV0am05Mml5aF96eld5aG9way13?oc=5",
-  "fonte": "Manifold Times",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 04:47:45 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "A recarga de GNL da embarcação “Titan Vision” destacou o papel de Klaipėda no abastecimento búnquer no Báltico.",
   "visto_em": "2026-09-14"
  },
  "from frier to flyer used cooking oil fuels luxury antarctic tours": {
@@ -2628,50 +2111,6 @@
   "resumo": "Um navio graneleiro recebeu abastecimento de biobunker VLSFO coprocessado com líquido da casca de castanha de caju.",
   "visto_em": "2026-09-16"
  },
- "totalenergies seeks partners for mozambique coconut biodiesel plant reports": {
-  "titulo": "TotalEnergies seeks partners for Mozambique coconut biodiesel plant: reports",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcldzUDdlSnV5SnV1TnpJR254TkJWWWtCRnFPLUVsSnZtaEtZem5VRmRmczAwRF9NVGUtMGlTN0VjenowRGhTRmpNT2NfUkdfcENTdDA5WTkxWi0zVXFFdkptaWJ6Zzc4Z2F6eWRvUi1DMGpoenAyZkozMVFyVHlXclpoelQtbUdLV1c0N3JPNk9PazBUelVCLU43WFJUQkZJYlVRVmY1OG44R0pXLWZ2UzR2eWlYNVNoNVVlcDE2ckhISFFsRWc?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 16:28:53 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Relatórios indicam que a TotalEnergies está em busca de parceiros para uma planta de biodiesel de coco em Moçambique.",
-  "visto_em": "2026-09-16"
- },
- "moeve arcelormittal launch platform for renewable fuels in steelmaking": {
-  "titulo": "Moeve, ArcelorMittal launch platform for renewable fuels in steelmaking",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOGk1R3VxNTEwYkE5dVNCYXhxdUdyeklrbGNpYk1KWHplT2ZZbzU1NHU3MzNmYngyNFc0dzJReGkzSm5LQWkxelEzbTY2cHpMcFBRYlVYQU5CZWtvUmd5R2dadjF4VlhWeVNRTzgwSWpiQ1VMSXZMQVhDZjBnSzdqZEp0aWZfa3Bha3RidFRBemVQd0dnazExZ29vX3RYWUs1S3FZZ3NWRWJjcVl0WlEyTEtwVncwTllaOFpGN0xKcw?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 15:31:14 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Moeve e ArcelorMittal lançaram uma plataforma voltada para combustíveis renováveis na produção de aço.",
-  "visto_em": "2026-09-16"
- },
- "shipping groups launch uk alternative maritime fuels coalition": {
-  "titulo": "Shipping groups launch UK Alternative Maritime Fuels Coalition",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpSOFZNYzkxTjVmbE9SaWl4MkNjb0RMc3VESmFLQjNuMFRQelhBYVhMU2hEZExqSHV1N0RvZURqQ2ZwRnZhRDdpRy1PNnhmOWJxaEtXLUVYWUZuWFRidGRycXB4MDNpQ1ljeWlvcjlFd05RUVByLUE0MkV4TEdtaE11UVJJQVM2MXp5Q2FVbFdrdEd1ZnRrWVdCZm04RWNUTGRLa09fVl9icmQwVWppWVpjOTY?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 14:49:38 GMT",
-  "flag": "🇬🇧",
-  "pais": "Reino Unido",
-  "resumo": "Grupos do setor de transporte marítimo lançaram a Coalizão de Combustíveis Marítimos Alternativos do Reino Unido.",
-  "visto_em": "2026-09-16"
- },
- "ethanol market companies size trends 20262035": {
-  "titulo": "Ethanol Market Companies, Size & Trends 2026-2035",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rZ19CVDlRQldsOEN5ME5aNUthNThQVWk2YkdkdExNWW1hUFl2TVdCdkRURkFKeXZzTHE5TUl2Z3dYTEpISGdUeGJXb3AxbnZNZmdrNXZhNHV0dFl2Z2c?oc=5",
-  "fonte": "Precedence Research",
-  "cat": "saf",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Um estudo projeta as empresas, o tamanho e as tendências do mercado de etanol para o período entre 2026 e 2035.",
-  "visto_em": "2026-09-16"
- },
  "praj gevo sign india deal to scale up bioisobutanol": {
   "titulo": "Praj, Gevo Sign India Deal to Scale Up Bio-Isobutanol",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWmQ2QW1NQV9jWnVpQnZkVzQ3SFVyckQ5MExYeXhHYmJnYXV3ZUlBd0JWMUE2MFVfSjRrMkkyRmdqQkJ1elR1b3d0OVNZUDJmTEI0QzZhZXJ1MW9zTzhLcElGUExVVlVEREhrN0tHNHRiS1pCdnBZMUNNTU1mb3oxLUtmdGwwSnNBZ2lNSVAwZHljMTYyX3hVRndkUmlEVEgyaFNaSlhjWFpyT3ZFLWkwVg?oc=5",
@@ -3222,39 +2661,6 @@
   "resumo": "A Mitsui Kinzoku realizará testes de biomethanol para SAF em parceria com uma empresa australiana.",
   "visto_em": "2026-09-17"
  },
- "bankinter plenium secure 76 million funding for italian biomethane plants": {
-  "titulo": "Bankinter, Plenium secure €76 million funding for Italian biomethane plants",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE1RanljTG56Y3FFb2t0VDdnZThjLWZZUEtaVzZnYVVTdExKYkgtUmtUQ0ppd184eGMzSUw0Mlhaa3J2ZVRDUF9DdUV2M2FHd0RhNDFKOC1XcmlYQVBxZ283cW5UbVJtSVIxRUdTcmFqOEdNLXp6VjVYX2Zac0dMbWdXUnVSMlZQLWg1bVczeTBYbGFpOXdGWVQ4ZHkzS1dZNDhXX21LMkZMR1RYZEdZdWR4VkUxTFVUVE9sUjJkUXgxRXM?oc=5",
-  "fonte": "Quantum Commodity Intelligence",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 15:30:32 GMT",
-  "flag": "🇮🇹",
-  "pais": "Italia",
-  "resumo": "Bankinter e Plenium garantiram um financiamento de 76 milhões de euros para plantas de biometano na Itália.",
-  "visto_em": "2026-09-17"
- },
- "ammonia shipping fuel could spike ocean nitrogen 185 percent imo framework doesnt cover it": {
-  "titulo": "Ammonia Shipping Fuel Could Spike Ocean Nitrogen 185 Percent; IMO Framework Doesn't Cover It",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGdSZms2YlRYOWtnbGRUaDNMbzZsaEdCWmd6NWx5dVBWNkFvZmd2QWVvc0NLY1J2Z2ZOTHNyYnBGNE9XOV9haE1mX1lnc1R4TTVXbG04Y283bU1idE5FRW1UMU1mUUV1ZnNjcGpKU1ZaekxkZi03N09ZRWVOSjBDWHk3NUUxdlRVTkp2ODV1T0luaFE0Si1DTGJaTjZ0MzR2bGlmMEhsRk02b2liaFc4NFdhd1JPSFRLQ1A1aS1LZmY5MVpUZ1VRa0gwZ0NUSF85T1BOWi05cGpiY0ZtTHc?oc=5",
-  "fonte": "Tech Times",
-  "cat": "bio",
-  "data": "Wed, 09 Sep 2026 15:08:16 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O uso de amônia como combustível marítimo pode elevar o nitrogênio oceânico em 185 por cento, e a estrutura da OMI (IMO) não cobre essa questão.",
-  "visto_em": "2026-09-17"
- },
- "fuel blending beyond e20 only via flexfuel vehicles says tarun kapoor": {
-  "titulo": "Fuel blending beyond E20 only via flex-fuel vehicles, says Tarun Kapoor",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbDdJay1UWkFydHh1Z1FpaFJNV0JnMW1STXZtV012T2VtdjlBLXNhN3ZLUEt1c0txUEZFYnRBMjdablVYZEJ3Qk1meXE1R0pFdGNyZElZczNsOHgwNUtuT25CdHU2ZUZnY21VTndhZWhodTdwRzdyT0tGSzBtWlFDWDBXUW5aLTRhZFJaTGlkUVNhcXNoTjlQMlNQR3FuUmQ3bFo3ZzFjM3d2TkprZDdtYnl0d2xBSWFESm83Q1p2aTJjZm93bDdWWnNndlR2aFdyS0FPWNIB2gFBVV95cUxNM0RDNy1helE0TVUtVXFGUGZfRkY2RHlOOXJHVHd2MGhoS3BfMWdUV2hDMVhqTFUtMFBZT3BUSjBBZXdqeGZOUkNVMUEtc2R0cXhYMjdRQ09sUTBjZWx1ZG1tUHMtSGNwRGxZY0tqUUhJRDF0ZFc3Zlg4WWlINWFYbzJmUlpiQXBKOXVSRUtBamM3ZEFBVEZmZi1nTTl3YnlRZlhjN3V6R1RLYTJEaUdvRE5xNWlMbUlOaDQwNVBEeDEtOUdadmpBaUlicmJfbEhKa21DTF9UYmxZdw?oc=5",
-  "fonte": "Business Standard",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "Tarun Kapoor declarou que a mistura de combustíveis acima do padrão E20 ocorrerá exclusivamente por meio de veículos flex-fuel.",
-  "visto_em": "2026-09-17"
- },
  "eu saf supply officially exceeds 2025 refueleu aviation target airport industrynews": {
   "titulo": "EU SAF Supply Officially Exceeds 2025 ReFuelEU Aviation Target - Airport Industry-News",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXluT0tqRU51dVVFVWNjVzZPTzc4aXZLQllwZlRmWHp5Tk9tSjRRRE83cWo0eHFXSzZpS2JCZmFPRXRHWWFiQXI5QTBYbWU5MFNjbFZyZkxZd3dfR3A1OUhseWpicExIVVdORWVrLTBQak0zTHJLWWViQkpuS0o5bVRCS01qdGRubFhGcHpPYkkzWlRVaURZY3R2SFY?oc=5",
@@ -3615,7 +3021,7 @@
   "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🇪🇺",
   "pais": "Uniao Europeia",
-  "resumo": "A avaliação aponta que o primeiro ano do ReFuelEU demonstra o funcionamento do mandato.",
+  "resumo": "O primeiro ano do ReFuelEU demonstra que o mandato está funcionando, de acordo com a avaliação divulgada.",
   "visto_em": "2026-09-18"
  },
  "americas credits rins down to start the week ca lcfs unchanged": {
@@ -3748,28 +3154,6 @@
   "flag": "🌐",
   "pais": "Global",
   "resumo": "Nos créditos das Américas, o padrão LCFS da Califórnia (CA LCFS) registrou uma leve alta.",
-  "visto_em": "2026-09-18"
- },
- "projeto quer liberar gasolina sem etanol nos postos do brasil": {
-  "titulo": "Projeto quer liberar gasolina sem etanol nos postos do Brasil",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGQ0VllxOWpKNGNnZXZDaTFCeXk1LTZXYnBNTXVINUZ5ZU5wdGx1Q1M5ZUtnWGY2a1ZVZ2hCNTNzd3owbzh1UWxaNWI0eUxoNC0wbWNQaWJlc2d0RmRSZ254aE45NFZWejdMZ05naVl0VGhnOGJJekcwQms3NFRyR2ZxcGR6SXZVcFd1bU1DRXZWem9zMmdWODVzN3hTRGJ4SUR6aG1aTmnSAa4BQVVfeXFMUDNHNzN4VGUtM3hTcWtWYUFubW1qejFxYWZucHlHcm1FemZpTjQ5MTZaQjM5bzZEMXRWMWpLSlJSVDRFMDd0V0tmZDVIY0JYcDJBQUdwVGJDRXdVVG9SNGNPMzVCUFVEZU1ldVRxUHdpb1V1M3FVZHNqYkk2SmpidUIxaVlUNERIelAwWG1ub2trTlUwWGdIeWY5Y0RRZWdtckVlOEg5NlVwVG1zRnJn?oc=5",
-  "fonte": "Estadão",
-  "cat": "blend",
-  "data": "Wed, 09 Sep 2026 07:00:00 GMT",
-  "flag": "🇧🇷",
-  "pais": "Brasil",
-  "resumo": "Um projeto tramita no Brasil com o objetivo de liberar a venda de gasolina sem etanol nos postos de combustíveis.",
-  "visto_em": "2026-09-18"
- },
- "americas ethanol argo opens the week lower": {
-  "titulo": "Americas ethanol: Argo opens the week lower",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUl0cVIwdlBIR2VoSnhINHgyUWFTbGVqY2hyaHdPMHFUNE0wS0VkeGRmWjJrMGdyOUxVczlCcTdzdXNnclcteXp2ZFpfbFlqY3BqdU1ubkRodExqMkcwU0NITm00YmFSNlROUDF2czRCX0ZBbGUyczQxZFJSLVJhQ1dSS3NNakE1Rk16eFd4SGYwaWFuRHU2blFR?oc=5",
-  "fonte": "qcintel.com",
-  "cat": "saf",
-  "data": "Tue, 08 Sep 2026 22:16:33 GMT",
-  "flag": "🌐",
-  "pais": "Global",
-  "resumo": "O mercado de etanol nas Américas registrou abertura em baixa na bolsa Argo.",
   "visto_em": "2026-09-18"
  },
  "fedex secures 20 million gallons of saf aeronewsnet": {
@@ -7583,10 +6967,10 @@
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFc2lmZ1ZmRS1BRE1qbWlDWHVSY215OGpnQUtNenYwcEdxTERnb3o0a3dEejg0MnlqNzZzeE9TaVZwRDVNTkNoc0RZYng1d2dkamZhR084WDdTblRWTElQUk9KdjFVWDJZenF4YkZQZw?oc=5",
   "fonte": "Ethanol Producer Magazine",
   "cat": "blend",
-  "data": "Fri, 16 Oct 2026 22:56:20 GMT",
+  "data": "Tue, 08 Dec 2026 00:11:57 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O mercado avalia oportunidades de âmbito internacional para o setor de biocombustíveis.",
+  "resumo": "A fonte traz uma oportunidade internacional para o mercado de etanol.",
   "visto_em": "2026-09-28"
  },
  "first trustees seeks sustainable financing models for agriculture": {
@@ -23665,10 +23049,10 @@
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeDdKSFZoLUFTX01RWER6TXRzR2xmYkw4Uy1sVldBbXdkWUVQeEZiWjZOeF91aWdUdUdRdUc1ZEJSQXdhRUhmNkdBMFVlTDMtVGFSRHhlNVRNNzY3b1FyTzBGQ2ZxaEVQUnJjelRTZ24zWVV5b2pVNjhrOGpnbEh3SGNvV2VfME9TSGpySkl3M0h0WmExR0xjT0FHODdEVjR2SGRqWFRYTjJUajVuTXZhSlJ6LTFKcF9udjJvR1VFNWQ0UkpmY3dOVVJwY3NObnk4b2ZUOFdkTC1PQWpLUUs0?oc=5",
   "fonte": "www.transportenvironment.org",
   "cat": "saf",
-  "data": "Fri, 06 Nov 2026 17:07:11 GMT",
+  "data": "Wed, 25 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Organizações apontam que companhias aéreas estariam alarmando sobre o impacto das políticas de descarbonização nos preços das passagens.",
+  "resumo": "Um estudo aponta que as companhias aéreas estariam alarmando o público sobre o impacto das políticas de descarbonização nos preços das passagens.",
   "visto_em": "2026-11-08"
  },
  "is your e20 petrol actually e30 karnataka minister flags excess ethanol in fuel samples": {
@@ -26308,7 +25692,7 @@
   "data": "Tue, 24 Nov 2026 21:01:48 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A Topsoe e a Sasol fecharam um acordo tecnológico para uma planta de e-SAF de 66.000 toneladas na Suécia.",
+  "resumo": "Topsoe e Sasol fecharam um acordo tecnológico para uma planta de e-SAF com capacidade de 66.000 toneladas na Suécia.",
   "visto_em": "2026-11-13"
  },
  "aapa adopts four aviation resolutions urges government support amid rising fuel costs": {
@@ -28783,7 +28167,7 @@
   "data": "Tue, 01 Dec 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "Foi realizado um webinar da Argus Media para debater o mercado indiano de SAF, incluindo mandatos e UCO.",
+  "resumo": "Foi anunciado para 01/12 um webinar organizado para debater o mercado de SAF na Índia, abordando mandatos e óleo de cozinha usado (UCO).",
   "visto_em": "2026-11-19"
  },
  "ngos urge imo member states including nigeria to adopt shipping netzero framework in december": {
@@ -29674,7 +29058,7 @@
   "data": "Tue, 17 Nov 2026 08:35:38 GMT",
   "flag": "🇨🇦",
   "pais": "Canada",
-  "resumo": "A Seaspan demonstrou interesse em um projeto canadense de gás renovável voltado para combustíveis marinhos, conforme divulgado em 17/11. A iniciativa envolve o uso de gás renovável no setor de biocombustíveis e combustíveis para o transporte marítimo.",
+  "resumo": "A Seaspan demonstrou interesse em um projeto de gás renovável no Canadá com foco em combustíveis marinhos.",
   "visto_em": "2026-11-20"
  },
  "uk opens consultation on new maritime fuel regulation": {
@@ -29806,7 +29190,7 @@
   "data": "Sun, 29 Nov 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A AIDA aponta que a indústria de etanol da Índia tem potencial para acelerar a produção de SAF, embora a certeza nas políticas públicas continue sendo um fator essencial.",
+  "resumo": "A indústria de etanol da Índia tem potencial para acelerar a produção de SAF, embora a certeza regulatória permaneça um fator essencial.",
   "visto_em": "2026-11-21"
  },
  "imo netzero framework faces compromise test at mepc news and statistics": {
@@ -31610,7 +30994,7 @@
   "data": "Wed, 25 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Toyota substituiu o modelo híbrido convencional Innova Hycross por uma versão flex-fuel, com preços iniciais estabelecidos em Rs 19,99 lakh.",
+  "resumo": "A Toyota substituiu a versão híbrida forte do Innova Hycross por uma versão flex-fuel, com preços iniciais fixados em Rs 19,99 lakh. O lançamento e os preços foram divulgados em 25/11.",
   "visto_em": "2026-11-25"
  },
  "alby ptx advances proposed 66000tpy swedish esaf plant": {
@@ -31621,7 +31005,7 @@
   "data": "Wed, 25 Nov 2026 17:18:57 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Alby PtX avança com a proposta de construção de uma planta sueca de e-SAF com capacidade de 66.000 toneladas por ano.",
+  "resumo": "A Alby PtX avança com a proposta de uma planta de e-SAF na Suécia com capacidade prevista de 66.000 toneladas por ano. O avanço do projeto foi noticiado em 25/11.",
   "visto_em": "2026-11-25"
  },
  "ethanol biodiesel credit prices fall on epa proposal": {
@@ -31643,7 +31027,7 @@
   "data": "Wed, 25 Nov 2026 15:57:47 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de SAF de base biológica de 100.000 toneladas na China.",
+  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de SAF biobaseado de 100.000 toneladas na China. A parceria foi formalizada até 25/11.",
   "visto_em": "2026-11-25"
  },
  "morocco secures 200000 tpa saf plant with axens vegan technology": {
@@ -31742,7 +31126,7 @@
   "data": "Wed, 25 Nov 2026 10:19:18 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Transpetro realizou a primeira operação de abastecimento de B30 no Porto de Suape.",
+  "resumo": "A Transpetro realizou a primeira operação de bunkering com B30 no Porto de Suape. O marco operacional foi divulgado em 25/11.",
   "visto_em": "2026-11-25"
  },
  "iea projeta que combustível sustentável chegará a quase 5 da aviação mundial até 2035": {
@@ -31764,7 +31148,7 @@
   "data": "Wed, 25 Nov 2026 08:00:00 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A Petrobras retornou ao mercado de etanol por meio de um acordo de R$ 2,8 bilhões envolvendo a Neomille.",
+  "resumo": "A Petrobras retornou ao mercado de etanol ao fechar um acordo de R$ 2,8 bilhões envolvendo a Neomille. A transação foi reportada em 25/11.",
   "visto_em": "2026-11-25"
  },
  "toyota innova flexfuel launch today nitin gadkari to unveil indias first 100 ethanolready vehicle": {
@@ -31797,7 +31181,7 @@
   "data": "Wed, 25 Nov 2026 01:19:25 GMT",
   "flag": "🇪🇺",
   "pais": "Uniao Europeia",
-  "resumo": "O guia aborda o mandato, o abastecimento e as regras de relatório para o SAF na Áustria no âmbito do ReFuelEU Aviation para o ano de 2026.",
+  "resumo": "O guia aborda o mandato, o uplift e os requisitos de relatórios para o SAF no âmbito do ReFuelEU Aviation na Áustria previstos para 2026.",
   "visto_em": "2026-11-25"
  },
  "petrobras volta ao etanol de milho e mira produção de combustível sustentável para aviões": {
@@ -32226,7 +31610,7 @@
   "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Empresas como POET, Valero, ADM, Raízen e Green Plains lideram o mercado de bioetanol, projetado para crescer até USD 192,57 bilhões até 2035.",
+  "resumo": "Empresas como POET, Valero, ADM, Raízen e Green Plains lideram o mercado de bioetanol, que tem projeção de crescimento para USD 192,57 bilhões até 2035.",
   "visto_em": "2026-11-26"
  },
  "indias corsia compliance timeline and sustainable aviation fuel goals": {
@@ -32267,10 +31651,10 @@
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ205UHVrNDIzdTR5MkdiV0c0MkJuUGV0UG40YW5EeElKQlZfa1d0d29va3BKZkNwU2hfVjFUanItQmtiTkNVcGF6Z3gxak5mMlVxa3pRQmRHcXg3a3B2cGhiZmZrc2VPV0x1M0ljdzJEQzdPT0hZdWRhakFtN2dPM3dtRGJlN1FSN3hVdnlvQUt3bXpHRUxGby1aZXl5YXpYb2ZscXhyTkdqM3l4OTd2LUczNUNoYlFYa2pTM2JnQ0VFRWlSaUVrUWdZYV8?oc=5",
   "fonte": "Energy Connects",
   "cat": "saf",
-  "data": "Thu, 26 Nov 2026 10:33:54 GMT",
+  "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🇸🇬",
   "pais": "Singapura",
-  "resumo": "Um artigo discute por que Singapura, Japão e Emirados Árabes Unidos deveriam construir um corredor de SAF.",
+  "resumo": "Há uma discussão sobre o motivo pelo qual Singapura, Japão e Emirados Árabes Unidos deveriam construir um corredor de SAF.",
   "visto_em": "2026-11-26"
  },
  "public asked for views on lanzatech proposed saf facility in the humber": {
@@ -32281,7 +31665,7 @@
   "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O público foi convidado a apresentar opiniões sobre a proposta de instalação de SAF da LanzaTech no Humber.",
+  "resumo": "O público foi convidado a apresentar opiniões sobre uma proposta de instalação de SAF da LanzaTech na região de Humber.",
   "visto_em": "2026-11-26"
  },
  "japanese chinese automakers back thailands promotion of e20 and b20 fuels": {
@@ -32303,7 +31687,7 @@
   "data": "Thu, 26 Nov 2026 06:09:01 GMT",
   "flag": "🇫🇷",
   "pais": "Franca",
-  "resumo": "A CMA CGM está explorando testes de abastecimento (bunkering) com etanol e biometano liquefeito em Singapura.",
+  "resumo": "A CMA CGM está explorando testes de bunker com etanol e biometano liquefeito em Singapura.",
   "visto_em": "2026-11-26"
  },
  "transpetro completes first b30 bunkering operation in port of suape": {
@@ -32418,13 +31802,13 @@
  },
  "dsv collaborates with google cloud on saf to deliver 25000 metric tons of co₂e emissions reductions in air freight": {
   "titulo": "DSV collaborates with Google Cloud on SAF to deliver 25,000 metric tons of CO₂e emissions reductions in air freight",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcExxbVB0OGJ0cTNkbU9pbXJSVzVvbGg2NjVISnY4OUZEZVFKWkJSTUswYi1NZVY1UGJzZlFBY2pZVHBxQzNfcGtyVnZseS1yVE9ETkR0NHJ5Mm1RYkVQalNJRFB5UTBXWm01OTBZMHd0ZVlibHMyRk56OGdIMmE3MXkwTnctNFhOVDJjZVpYcDZ6eC1ZTEdBS0dFX3IzdkVhQWF0MHFibGUzSm56TlVqUVpvcUxySEkwalVZd0hGRF9rZ1N0dk13Zm9Xemc3ck52Z2RZSTQtMzFPYVp2T1NNNm1pT1I?oc=5",
-  "fonte": "Biomass Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTl4eV84OUFYUWh0eU1LeE1xY2ZibHI2UW4xM0RjZ1pMTWNVcE5KRjQzUm42RlY3LUVMaEszSWZ0M0pmQnoyaTRHb0IyNUc1eWZfS1JNWG1xeDRJTVA1NGFFVmgxVjNwT2ltcUxnUkZKZVFIdk9FOUZKMGViX3NnNTFxSGpJVUNha0JidGxHTUhacXRzcUlXdVF0WE12SVZ1M0cxU1N4b1Jnem1SdnAtbGZkREt2SER1QTBFT0x2bWR0M2xXU1g2WDIxTTl6Z1ZuekFSckJSd2ZfN1VNTDEwaDhJRVVxM00?oc=5",
+  "fonte": "Biodiesel Magazine",
   "cat": "saf",
-  "data": "Wed, 25 Nov 2026 18:34:32 GMT",
+  "data": "Wed, 25 Nov 2026 20:26:43 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A DSV colabora com o Google Cloud utilizando SAF para entregar 25.000 toneladas métricas de reduções de emissões de CO₂e no transporte aéreo de carga.",
+  "resumo": "A DSV colabora com o Google Cloud no uso de SAF para entregar 25.000 toneladas métricas de reduções de emissões de CO₂e no transporte aéreo de carga.",
   "visto_em": "2026-11-26"
  },
  "sustainable aviation fuel state of play and outlook": {
@@ -32468,7 +31852,7 @@
   "data": "Wed, 25 Nov 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A Toyota nutre a expectativa de que o modelo flex-fuel Innova Hycross ajude a amenizar preocupações relacionadas ao etanol.",
+  "resumo": "A Toyota nutre a expectativa de que o modelo flex-fuel Innova Hycross atenue as preocupações em torno do etanol. A manifestação da montadora ocorreu em 25/11.",
   "visto_em": "2026-11-26"
  },
  "toyota bets on flexfuel hybrid to address consumer concerns over ethanol blending": {
@@ -32674,10 +32058,10 @@
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX3VtTFdSWW1mdU1fMzhEdXFrNkkwNUtrWG9jUmhPeXA4X25BOURkbEVsejlibHB6QmdDLXI1bVJtU0xCZ0dCZGFlSy1paGtHanJrMFN6NTR2dUxrcjBISHRWUWcxakxlaXlCSXZZcmZjWXJMV3JPR2dQWnQ5M196cEFGai1WVXVzMjEzckFjNC0zbWwwTmlTOUhUeDBMM2kwcmxiVmdqUmtBRG5nbTZINlJpQ0dWaXg5a1NONzU4UzNOb0NQNXIxbmd4STl5V3pRVTJHSWlGSnJCMDlr0gHiAUFVX3lxTE5YMmZBc0tYcGo0b1I4Yk01MHlrZjlGWDlfZFdXQ0o1R3JULTl5MkhqS2lXc01obi02ZjBuWUFwdHJLREhZOTItXzMtWGVIZ1VSTGRMVzNrRFRDVWYtVHhqU3RRYk5mbDhQemJ6YS1Wb3pGSGR4cWpQNHEzNk45dnVtay00LXdLalRaTEZqVlo4aU1UcUJCV3pfQnBXVzRIY1BOMUpZQ3lnZFYzSXEzb01yNXhJS2t0VGM5X0dBQng0dVZHRlJEcFNmT0xGM25HTVpURmQ3OUZLYzBRamViak5GVGc?oc=5",
   "fonte": "ET TravelWorld",
   "cat": "saf",
-  "data": "Fri, 27 Nov 2026 08:00:00 GMT",
+  "data": "Sat, 28 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Um grupo de companhias aéreas alertou que o combustível sustentável de aviação é excessivamente custoso e escasso.",
+  "resumo": "Um grupo de companhias aéreas emitiu um alerta informando que o combustível sustentável de aviação (SAF) continua excessivamente caro e escasso.",
   "visto_em": "2026-11-27"
  },
  "us biofuel compliance credit prices double in 2026 amid higher blending targets": {
@@ -32710,7 +32094,7 @@
   "data": "Fri, 27 Nov 2026 05:58:50 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A PIL e o Porto de Qingdao concluíram o primeiro abastecimento de bio-GNL para um navio internacional na China.",
+  "resumo": "A PIL e o Porto de Qingdao concluíram o primeiro abastecimento de bio-GNL (bio-bunker marítimo) da China para um navio internacional.",
   "visto_em": "2026-11-27"
  },
  "engine americas bunker fuel availability outlook 26 nov 2026": {
@@ -32798,7 +32182,7 @@
   "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🇳🇱",
   "pais": "Paises Baixos",
-  "resumo": "Uma planta de combustível sustentável de aviação (SAF) no Marrocos, orçada em 239 milhões de dólares, garantiu um contrato de compra (offtake) com a Shell. Além disso, o EBRD avalia conceder um empréstimo de 135 milhões de dólares para o projeto.",
+  "resumo": "Uma planta de combustível sustentável de aviação no Marrocos, orçada em $239 milhões, garantiu um acordo de off-take com a Shell, enquanto o EBRD avalia um empréstimo de $135 milhões.",
   "visto_em": "2026-11-27"
  },
  "what is holding ethanol near 170 a gallon and how exposed are rex american adm and bp lsebp": {
@@ -32831,7 +32215,7 @@
   "data": "Thu, 26 Nov 2026 05:32:38 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Foi divulgado o panorama de disponibilidade de combustível de bunker para Europa e África em 25 de novembro de 2026.",
+  "resumo": "Foi divulgada uma perspectiva sobre a disponibilidade de combustível de bunker na Europa e na África em 25 de novembro de 2026.",
   "visto_em": "2026-11-27"
  },
  "hong kong marine biofuel a bridge towards imo 2030 not a destination states cpn": {
@@ -32842,7 +32226,7 @@
   "data": "Thu, 26 Nov 2026 03:20:55 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A CPN declarou que o biocombustível marítimo em Hong Kong atua como uma transição para as metas da IMO 2030, não sendo o destino final.",
+  "resumo": "A CPN afirmou em Hong Kong que o biocombustível marinho é considerado uma ponte para a meta da IMO 2030, e não o destino final.",
   "visto_em": "2026-11-27"
  },
  "atag waypoint 2050 sees hydrogen as a supporting role in aviation netzero with saf still central avigo": {
@@ -32875,7 +32259,7 @@
   "data": "Wed, 25 Nov 2026 16:21:00 GMT",
   "flag": "🇺🇸",
   "pais": "EUA",
-  "resumo": "A PortXchange alerta que um mosaico global de regras de descarbonização marítima pode surgir após o colapso da COP31.",
+  "resumo": "A PortXchange alertou que um mosaico global de regras de descarbonização marítima se avizinha após o colapso da COP31. O aviso foi emitido em 25/11.",
   "visto_em": "2026-11-27"
  },
  "update german b100 bunkering surges as marine fuel loophole stays open": {
@@ -32908,7 +32292,7 @@
   "data": "Wed, 25 Nov 2026 13:20:08 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A Petrobras está mirando o setor do agronegócio por meio de aquisições voltadas à produção e à logística de etanol.",
+  "resumo": "A Petrobras está mirando o setor do agronegócio por meio de aquisições na produção e na logística de etanol. A estratégia da estatal foi destacada em 25/11.",
   "visto_em": "2026-11-27"
  },
  "shipping faces patchwork of decarbonisation rules": {
@@ -32941,7 +32325,7 @@
   "data": "Wed, 25 Nov 2026 06:12:53 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A WSC instou a que haja um acordo global e vinculativo sobre emissões no transporte marítimo sem mais atrasos.",
+  "resumo": "O WSC instou pela criação de um acordo global obrigatório sobre emissões no transporte marítimo sem mais atrasos.",
   "visto_em": "2026-11-27"
  },
  "petrobras compra participação em produtora de etanol de milho": {
@@ -33169,7 +32553,7 @@
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWnZwUWdaZ0VOSU9mVnE4ellkZlkwb2JIU3JfRnBvYndiWEtRNm9pVkVuaE9tX2ZhZlB5OVh0UWcwRFduVFhOMmxjWktoWm1Wczl2VkY2VEJVc2F3YnhRejl4VmRYUG16cDFNdEU2a1d5WXVOcFJ4bUZ6ZDFJYTYyWHQwR2N1b2lGMUVnVzFyMVZIMnFrRGI3aElOSkxya2NUa3hPSURIZ1lQeVVQVTBYMlNvRFR5bnBuUW5lOWJrQ1ZnMW4xM0cyYk1MNnhUaUlnd3J6LVVQRW5sRHlqdGIxTTBtOG5aSkE3ZElJMNIB8gFBVV95cUxQb2lvM0lxUm9UT1ZvYjlZU21FWVVfLU5fOENQU0YyUFdLQUZodnlRMktOLUdvRGFwVDFnaGEwcVgzdDB5bzdUMDlMRjgtdFF2WG9uWm42ekF2VlNFVzdtTUdkY1Y1UFVudnhXLWZBVmkzZUtNZVJ6UTF5S3JZbVlzWFZRanp6bEVHR2xtczlrZ2ZpOUM0ZkF5NzEyd2dWMnozZjZiOHV4cFUtSnpsTXk4TXpkTDBHOTdQZ3NiSjlHeE9QdkFoUTkzaXBvWktuSUplWEZBOEJJVzhaNHo1aDlxWm01Y0o3RU5CdXVYMWhWWnA1dw?oc=5",
   "fonte": "The Economic Times",
   "cat": "blend",
-  "data": "Sat, 28 Nov 2026 09:21:10 GMT",
+  "data": "Sat, 28 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
   "resumo": "A Toyota está apostando na localização para tornar o modelo híbrido flex-fuel Innova Hycross mais acessível.",
@@ -33249,7 +32633,7 @@
   "data": "Fri, 27 Nov 2026 08:00:00 GMT",
   "flag": "🇪🇺",
   "pais": "Uniao Europeia",
-  "resumo": "O Comitê de Transportes aprovou a lei ReFuelEU Aviation e outras emendas de transporte.",
+  "resumo": "O Comitê de Transportes aprovou o ReFuelEU Aviation Act e outras emendas relacionadas ao setor de transportes.",
   "visto_em": "2026-11-28"
  },
  "eu to probe china and singapore sustainable aviation fuel imports": {
@@ -33257,10 +32641,10 @@
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWG0xejd4bU5IcEdlbzJSZWFmb0llc2U4VUU0djFfRFU5SlJGcG0yd0FKcEhUMVZJU2Rvdi1neU5SczdTRWx0S3pXTDhLN2hnbEdkcXNmVlF2OUluNjYzS29yaFNUUWdnaGQ4cW9SUWg3M3ZlWkctSEFiLVhCbFpIemF0RGF3SUhja0FFN08wNGUwOEk1X3ZKd0lic3lyR0k1TnJXZl9uNW84ZEFDYTRlTkdMYXE2UUtldU9oMTh3?oc=5",
   "fonte": "Bloomberg.com",
   "cat": "saf",
-  "data": "Fri, 27 Nov 2026 15:41:00 GMT",
+  "data": "Fri, 27 Nov 2026 08:00:00 GMT",
   "flag": "🇸🇬",
   "pais": "Singapura",
-  "resumo": "A União Europeia vai investigar as importações de Combustível Sustentável de Aviação (SAF) provenientes da China e de Singapura.",
+  "resumo": "A União Europeia investigará as importações de combustível sustentável de aviação (SAF) oriundas da China e de Singapura.",
   "visto_em": "2026-11-28"
  },
  "ethanol slips again as green plains nasdaqgpre and rex american resources nyserex watch margins": {
@@ -33499,10 +32883,10 @@
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHhKZUhtTTNGbFg4V3ZPOGpzTko5N2NTY3VJYzd4Ql81YTMtclV2NkZGV2tJZ2J1RU1nX3RwYzZtMHRaYVNPQ2s3d08zXzRaUkhlNDhWNzRjRmU2QnhHemMxTU90NVk0d29GSnA0UjB0ZkNESUpZUTZWemo5ZnE1SUQtal9oMWV1S0FpME1HZTdhUlQ3R29uYnZveWNUN1RTZmlaQldTeFdzbGhNM1FHTFFPZ3RXX29mWXdzNEp6RHBHUnFXUlE0Skln?oc=5",
   "fonte": "The Australian",
   "cat": "saf",
-  "data": "Mon, 30 Nov 2026 00:07:00 GMT",
+  "data": "Mon, 30 Nov 2026 08:00:00 GMT",
   "flag": "🇦🇺",
   "pais": "Australia",
-  "resumo": "A empresa Ampol decidiu pausar seu projeto de refinaria verde, avaliado em 3 bilhões de dólares, o que representa um revés para o Partido Trabalhista.",
+  "resumo": "A Ampol pausou um projeto de refinaria verde de 3 bilhões de dólares, representando um revés para o governo trabalhista.",
   "visto_em": "2026-11-29"
  },
  "chile produces its first 300000 litres of saf made by enap from used cooking oil": {
@@ -33678,7 +33062,7 @@
   "data": "Mon, 30 Nov 2026 17:35:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Os membros da IMO retomaram as negociações a respeito do marco de emissão zero para o setor de transporte marítimo.",
+  "resumo": "Membros da IMO retomaram as negociações sobre a estrutura de emissões líquidas zero para o setor de transporte marítimo.",
   "visto_em": "2026-11-30"
  },
  "feedstock constraints could limit sustainable aviation fuel growth report suggests": {
@@ -33711,7 +33095,7 @@
   "data": "Mon, 30 Nov 2026 14:39:19 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A corrida por biocombustíveis está acelerando o processo de inovação no Brasil, conforme apontado pelo setor. O movimento abrange o desenvolvimento tecnológico voltado para a matriz energética nacional.",
+  "resumo": "A corrida por biocombustíveis está acelerando a inovação no Brasil, conforme apontado pelo setor.",
   "visto_em": "2026-11-30"
  },
  "us grains bioproducts council reports record grain and ethanol exports amid global diversification": {
@@ -33733,7 +33117,7 @@
   "data": "Mon, 30 Nov 2026 21:31:14 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "Um estudo abordou o uso de etanol de cana-de-açúcar do Brasil para a produção de SAF, avaliando o potencial da matéria-prima no mercado de combustíveis de aviação sustentáveis.",
+  "resumo": "Foi abordado o uso do etanol de cana-de-açúcar do Brasil para a produção de SAF, conforme publicação datada de 30/11.",
   "visto_em": "2026-11-30"
  },
  "etanol de canadeaçúcar brasileiro para a produção de saf": {
@@ -33744,7 +33128,7 @@
   "data": "Mon, 30 Nov 2026 13:45:34 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "O uso de etanol de cana-de-açúcar brasileiro para a produção de SAF foi tema de análise técnica sobre rotas sustentáveis. A discussão aborda a inserção do biocombustível na cadeia de aviação.",
+  "resumo": "O Conselho Internacional de Transporte Limpo abordou o uso de etanol de cana-de-açúcar brasileiro para a produção de SAF.",
   "visto_em": "2026-11-30"
  },
  "imo netzero framework remains unresolved as mepc 85 gets underway": {
@@ -33766,7 +33150,7 @@
   "data": "Mon, 30 Nov 2026 11:38:31 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O Itaú BBA reduziu a projeção de moagem de cana no Centro-Sul e apontou o menor estoque de etanol em dez anos. A avaliação reflete o cenário atual de oferta e estoques do biocombustível na região.",
+  "resumo": "O Itaú BBA reduziu a projeção de moagem de cana no Centro-Sul e apontou o menor estoque de etanol em dez anos.",
   "visto_em": "2026-11-30"
  },
  "graindriven growth corn ethanol investments accelerate across s": {
@@ -33799,7 +33183,7 @@
   "data": "Mon, 30 Nov 2026 09:01:21 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A investigação anti-dumping da União Europeia sobre o combustível de aviação sustentável (SAF) levanta dúvidas sobre os impactos para a China. O processo analisa as correntes de comércio internacional do produto.",
+  "resumo": "A investigação anti-dumping da União Europeia sobre o combustível sustentável de aviação (SAF) levanta dúvidas sobre os impactos para a China.",
   "visto_em": "2026-11-30"
  },
  "kenya to turn to sugarcane to reduce fuel prices under new ruto plan": {
@@ -33931,7 +33315,7 @@
   "data": "Fri, 27 Nov 2026 22:37:54 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IATA projeta que a produção de SAF alcance 2,4 milhões de toneladas em 2026, o que representará cerca de 0,8% do consumo total de combustível pelas companhias aéreas.",
+  "resumo": "A IATA projeta que a produção de SAF alcance 2,4 milhões de toneladas em 2026, o que representa cerca de 0,8% do uso total de combustível pelas companhias aéreas.",
   "visto_em": "2026-11-30"
  },
  "toyota innova hycross facelift launched country head shares top reasons to buy": {
@@ -34173,7 +33557,7 @@
   "data": "Tue, 01 Dec 2026 22:47:03 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de 100.000 toneladas por ano de SAF em Heilongjiang, na China.",
+  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo em 01/12 para um projeto de SAF com capacidade de 100.000 toneladas por ano em Heilongjiang, na China.",
   "visto_em": "2026-12-02"
  },
  "5 billion moorhead sustainable aviation fuel plant on hold": {
@@ -34184,7 +33568,7 @@
   "data": "Wed, 02 Dec 2026 14:51:13 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Um projeto de fábrica de combustível sustentável de aviação (SAF) avaliado em 5 bilhões de dólares em Moorhead foi colocado em espera.",
+  "resumo": "Um projeto de planta de combustível sustentável de aviação (SAF) avaliado em US$ 5 bilhões em Moorhead foi colocado em pausa.",
   "visto_em": "2026-12-02"
  },
  "brazil expected to import more ethanol during offseason": {
@@ -34228,7 +33612,7 @@
   "data": "Tue, 01 Dec 2026 14:07:00 GMT",
   "flag": "🇩🇪",
   "pais": "Alemanha",
-  "resumo": "Alemanha e Itália apoiam os carros a biocombustível como de emissão zero nas regras da União Europeia.",
+  "resumo": "Alemanha e Itália apoiaram que carros movidos a biocombustíveis sejam considerados de zero emissão nas regras da União Europeia, de acordo com notícia de 01/12.",
   "visto_em": "2026-12-02"
  },
  "jiaze new energy and axens partner on 100000tonne saf project in china": {
@@ -34239,7 +33623,7 @@
   "data": "Tue, 01 Dec 2026 09:21:37 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "As empresas Jiaze New Energy e Axens firmaram uma parceria para um projeto de 100.000 toneladas de SAF na China.",
+  "resumo": "Em 01/12, foi divulgado que a Jiaze New Energy e a Axens firmaram parceria para um projeto de SAF de 100.000 toneladas na China.",
   "visto_em": "2026-12-02"
  },
  "frances axens jiaze partner on 100kt biosaf plant in china": {
@@ -34316,7 +33700,7 @@
   "data": "Mon, 30 Nov 2026 22:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Produtores de milho defendem uma maior presença de etanol na gasolina, enquanto refinarias argumentam que os consumidores pagarão por essa mudança. A discussão envolve os percentuais de mistura do biocombustível.",
+  "resumo": "Em 30/11, foi reportado que produtores de milho querem mais etanol na gasolina, enquanto refinarias argumentam que os consumidores pagarão por isso.",
   "visto_em": "2026-12-02"
  },
  "no netzero framework vote this week as imo extends mepc 85 into friday": {
@@ -34335,10 +33719,10 @@
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUFlanE4bkpsVmNCcExOWkJyR0pKRkFGOWRfalp4NEdXd3dmYVM0REdpX2s5T2hGVnF3SmVNSDNreGhBZmhiNi1La0VFalpmNk1Ca3J5S3EtS3B3RzF3VDFEbHJTSmZhaVh5a0hLYVR1ZlVadnpPcl8zaDVDSVVMMHoxWkVSVWVObHFGVW9rUlFPSDBqV2djVERMQl9tOFZUNnFxa1hTQVl5YjBuTDFXMjRrbGMtNnhnbWpFMkxn0gHDAUFVX3lxTE9RQnZDSjJISjdlaXhZRzJIVDkyN1BJLUdIeUpodHF2dVZUWjFEMEZkN1hVeDZ6UW16Y3NETFNIVXNLN1dacGFQM2loTXBVNkFBNThlNHJ4Z0VKYjE1dGM1dmRRSHZMYlNtaHNkQThYQk5mOW1RTzhNazBiQk5tSGZkbVZCbDlKc1V6RU5rRzY3OXRhdW5jV2dxdjlGTEgxZDNBcnd6bEtUd29lRVFQUUl6QVRmSTdQWDRIdWZLMVUwczM0VQ?oc=5",
   "fonte": "Autocar India",
   "cat": "blend",
-  "data": "Mon, 30 Nov 2026 13:13:36 GMT",
+  "data": "Mon, 30 Nov 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "Os carros flexíveis enfrentam dificuldades para encontrar compradores, registrando apenas 23 emplacamentos desde junho.",
+  "resumo": "Carros flex-fuel enfrentam dificuldades de aceitação, registrando apenas 23 emplacamentos desde junho na Índia.",
   "visto_em": "2026-12-02"
  },
  "ue abre investigação antidumping sobre importações de combustível sustentável de aviação": {
@@ -34415,7 +33799,7 @@
   "data": "Thu, 26 Nov 2026 08:00:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Toyota informou que o modelo Innova Hycross Facelift pode rodar com misturas de etanol que vão de E20 até E85.",
+  "resumo": "O veículo Toyota Innova Hycross Facelift foi apresentado com a capacidade de rodar com misturas de gasolina de E20 a E85.",
   "visto_em": "2026-12-02"
  },
  "2026 toyota innova hycross officially launched supports bioethanol and claims 2258 km per liter": {
@@ -34470,7 +33854,7 @@
   "data": "Wed, 25 Nov 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "O modelo Toyota Innova Hycross reestilizado (facelift) foi lançado com preços a partir de Rs 19,59 lakh.",
+  "resumo": "A Toyota lançou a reestilização do Innova Hycross pelo preço de Rs 19,59 lakh.",
   "visto_em": "2026-12-02"
  },
  "americas ethanol spot physical prices inch up to end short week": {
@@ -34525,7 +33909,7 @@
   "data": "Tue, 24 Nov 2026 20:14:53 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A Petrobras está preparando uma nova ofensiva voltada ao mercado de etanol de milho.",
+  "resumo": "A Petrobras está preparando uma nova ofensiva voltada para o mercado de etanol de milho.",
   "visto_em": "2026-12-02"
  },
  "petrobras aprova plano de us 122 bi e aposta no etanol": {
@@ -34624,7 +34008,7 @@
   "data": "Thu, 03 Dec 2026 02:30:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "O modelo Innova da Toyota, presente há duas décadas, levanta a questão de saber se pode ajudar a impulsionar a aposta da Índia em híbridos flex.",
+  "resumo": "O modelo Innova, fabricado pela Toyota por duas décadas, levanta expectativas sobre sua capacidade de ajudar a impulsionar a aposta da Índia em híbridos flex.",
   "visto_em": "2026-12-03"
  },
  "exploring ethanols potential in the growing marine fuel market": {
@@ -34635,7 +34019,7 @@
   "data": "Thu, 03 Dec 2026 00:40:01 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Estudos e análises exploram o potencial do uso do etanol no mercado de combustíveis marítimos em expansão.",
+  "resumo": "Especialistas estão explorando o potencial do etanol no crescente mercado de combustíveis marinhos.",
   "visto_em": "2026-12-03"
  },
  "lei do combustível do futuro o que muda na gasolina no diesel no gás e na aviação e quem decide": {
@@ -34657,7 +34041,7 @@
   "data": "Wed, 02 Dec 2026 22:04:00 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A Agência Internacional de Energia (IEA) projetou que o Brasil será responsável por 40% do crescimento global do etanol até o ano de 2031.",
+  "resumo": "De acordo com projeções divulgadas, o Brasil será responsável por 40% de todo o crescimento da produção de etanol no mundo até o ano de 2031. A estimativa foi apontada pela IEA em dados publicados em 02/12.",
   "visto_em": "2026-12-03"
  },
  "sustainable aviation fuel incentive program needs michigan house and governor approval": {
@@ -34668,7 +34052,7 @@
   "data": "Wed, 02 Dec 2026 20:17:07 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O programa de incentivo a combustíveis sustentáveis de aviação (SAF) ainda necessita de aprovação na Câmara do Michigan e do governador do estado.",
+  "resumo": "O programa de incentivo ao combustível sustentável de aviação (SAF) ainda depende de aprovação na Câmara do Michigan e da sanção do governador.",
   "visto_em": "2026-12-03"
  },
  "end sugar reliance industry calls for biofuel funding for smallscale growers": {
@@ -34679,7 +34063,7 @@
   "data": "Wed, 02 Dec 2026 14:52:25 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O setor industrial está solicitando financiamento para biocombustíveis voltado a pequenos produtores, com o objetivo de encerrar a dependência do açúcar.",
+  "resumo": "Representantes da indústria pedem financiamento para biocombustíveis voltado a pequenos produtores, como forma de reduzir a dependência exclusiva do açúcar.",
   "visto_em": "2026-12-03"
  },
  "deutsche aircraft twelve target esaf powered flight": {
@@ -34712,7 +34096,7 @@
   "data": "Wed, 02 Dec 2026 11:02:44 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "A Petrobras fechou um acordo para comprar uma participação de 42% na Neomille por R$ 2,8 bilhões, marcando seu retorno ao mercado de etanol e sinalizando foco na matéria-prima para SAF.",
+  "resumo": "A Petrobras fechou acordo para comprar uma participação de 42% na Neomille por R$ 2,8 bilhões, marcando seu retorno ao setor de etanol e mirando a matéria-prima para SAF.",
   "visto_em": "2026-12-03"
  },
  "jiaze new energy axens sign agreement for 100000tonne saf project in china": {
@@ -34723,7 +34107,7 @@
   "data": "Wed, 02 Dec 2026 09:32:50 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de SAF de 100.000 toneladas na China.",
+  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de SAF com capacidade de 100.000 toneladas na China.",
   "visto_em": "2026-12-03"
  },
  "china launches zhoushan b24 highsulfur biofuel oil bonded bunker sellers quote to boost green shipping": {
@@ -34745,7 +34129,7 @@
   "data": "Wed, 02 Dec 2026 07:52:10 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "As empresas DSV e Cathay Cargo assinaram um acordo de longo prazo envolvendo SAF com o objetivo de acelerar a descarbonização da aviação na Ásia.",
+  "resumo": "A DSV e a Cathay Cargo assinaram um acordo de longo prazo envolvendo SAF (combustível sustentável de aviação) para acelerar a descarbonização da aviação na Ásia, conforme divulgado em 02/12.",
   "visto_em": "2026-12-03"
  },
  "eia ethanol biodiesel and renewable diesel capacity all increase in september": {
@@ -34954,7 +34338,7 @@
   "data": "Wed, 25 Nov 2026 06:14:40 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Equinor prevê dar continuidade ao fornecimento de combustível biobunker de biometanol para a NCL em 2027. O plano estabelece a manutenção da parceria para o abastecimento marítimo sustentável.",
+  "resumo": "A Equinor continuará fornecendo combustível de bunker de bio-metanol para a NCL no ano de 2027.",
   "visto_em": "2026-12-03"
  },
  "hopes for cheaper fuel in qld fade as tougher biofuel mandate rejected": {
@@ -35119,7 +34503,7 @@
   "data": "Fri, 04 Dec 2026 13:41:56 GMT",
   "flag": "🇪🇺",
   "pais": "Uniao Europeia",
-  "resumo": "A Comissão Europeia aprovou uma ajuda estatal de 2,1 bilhões de euros destinada à produção de combustível sintético sustentável para aviação (eSAF).",
+  "resumo": "A Comissão Europeia aprovou um auxílio estatal de 2,1 bilhões de euros para a produção de combustível de aviação sustentável (SAF) sintético. A medida visa apoiar o setor na Europa.",
   "visto_em": "2026-12-04"
  },
  "vietnam and keppel to build feedstock pretreatment facility for saf production": {
@@ -35130,7 +34514,7 @@
   "data": "Fri, 04 Dec 2026 12:22:13 GMT",
   "flag": "🇻🇳",
   "pais": "Vietna",
-  "resumo": "O Vietnã e a Keppel planejam construir uma instalação de pré-tratamento de matéria-prima destinada à produção de SAF. A iniciativa envolve o processamento de insumos para o mercado de combustíveis de aviação sustentáveis.",
+  "resumo": "O Vietnã e a Keppel vão construir uma instalação de pré-tratamento de matéria-prima para a produção de SAF.",
   "visto_em": "2026-12-04"
  },
  "gevo nasdaqgevo turns a record profit as its carbon business takes off": {
@@ -35185,7 +34569,7 @@
   "data": "Fri, 04 Dec 2026 09:37:44 GMT",
   "flag": "🇻🇳",
   "pais": "Vietna",
-  "resumo": "O Vietnã estuda a utilização de palha de arroz para a produção de etanol e combustível sustentável de aviação. A proposta busca aproveitar resíduos agrícolas como matéria-prima doméstica.",
+  "resumo": "O Vietnã está avaliando o uso de palha de arroz para a produção de etanol e de combustível de aviação sustentável.",
   "visto_em": "2026-12-04"
  },
  "sasol topsoe power swedish esaf plant": {
@@ -35196,7 +34580,7 @@
   "data": "Fri, 04 Dec 2026 08:55:49 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Sasol e a Topsoe estão alimentando uma planta de E-SAF na Suécia. O projeto conjunto envolve tecnologias para a fabricação de combustíveis sintéticos de aviação.",
+  "resumo": "A Sasol e a Topsoe estão impulsionando uma planta sueca de E-SAF (combustível sintético sustentável para aviação).",
   "visto_em": "2026-12-04"
  },
  "airasia to impose carbon surcharge on international fights": {
@@ -35229,7 +34613,7 @@
   "data": "Fri, 04 Dec 2026 06:29:25 GMT",
   "flag": "🇻🇳",
   "pais": "Vietna",
-  "resumo": "O Vietnã explora a palha de arroz como uma matéria-prima doméstica viável para a produção de etanol e combustível sustentável de aviação. A medida está em fase de estudo no país.",
+  "resumo": "O Vietnã explora a palha de arroz como matéria-prima doméstica para a produção de etanol e de combustível de aviação sustentável.",
   "visto_em": "2026-12-04"
  },
  "bevs may account for just 8 of pv sales by fy32 under cafe 3 icct": {
@@ -35251,7 +34635,7 @@
   "data": "Fri, 04 Dec 2026 06:03:36 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O combustível sustentável de aviação funciona atualmente, mas ainda responde por menos de 1% do total de combustível de jato utilizado. O dado reflete os desafios de escala enfrentados pelo setor.",
+  "resumo": "O combustível de aviação sustentável funciona atualmente, mas ainda responde por menos de 1% do total de combustível de jato utilizado.",
   "visto_em": "2026-12-04"
  },
  "ecoceres inaugurates the first sustainable aviation fuel plant in malaysia": {
@@ -35262,7 +34646,7 @@
   "data": "Fri, 04 Dec 2026 06:02:14 GMT",
   "flag": "🇲🇾",
   "pais": "Malasia",
-  "resumo": "A EcoCeres inaugurou a primeira planta de combustível sustentável de aviação na Malásia. O marco representa um avanço na capacidade produtiva de SAF na região.",
+  "resumo": "A EcoCeres inaugurou a primeira planta de combustível sustentável de aviação (SAF) na Malásia. O fato ocorreu conforme divulgado em 04/12. A empresa envolvida é a EcoCeres.",
   "visto_em": "2026-12-04"
  },
  "airasia to enforce up to 460 carbon surcharge on international flights from jan 15 2027": {
@@ -35361,7 +34745,7 @@
   "data": "Fri, 04 Dec 2026 01:20:00 GMT",
   "flag": "🇺🇸",
   "pais": "EUA",
-  "resumo": "Produtores de milho dos Estados Unidos pressionam o Congresso para a liberação de vendas o ano todo de E15. A medida consiste em uma demanda junto ao legislativo.",
+  "resumo": "Produtores de milho dos Estados Unidos estão pressionando o Congresso por vendas o ano todo de E15. Trata-se de uma demanda e articulação em andamento junto aos legisladores norte-americanos.",
   "visto_em": "2026-12-04"
  },
  "renewable fuels group pushes ethanol blends in europe": {
@@ -35405,7 +34789,7 @@
   "data": "Thu, 03 Dec 2026 17:17:56 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A USGBC realizou um workshop intitulado 'Etanol como Combustível Marítimo' na conferência da International Bunker Industry Association. O evento debateu o uso do etanol no setor de biocombustíveis marítimos.",
+  "resumo": "O USGBC realizou o workshop \"Etanol como Combustível Marítimo\" durante a conferência da International Bunker Industry Association. O evento abordou o uso de etanol no contexto de combustíveis marítimos.",
   "visto_em": "2026-12-04"
  },
  "honda developing new localised strong hybrid flex fuel powertrain for india": {
@@ -35416,7 +34800,7 @@
   "data": "Thu, 03 Dec 2026 17:08:46 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A Honda está desenvolvendo um novo trem de força híbrido flex fuel forte, localizado e voltado para a Índia. O projeto envolve a tecnologia flex para o mercado indiano.",
+  "resumo": "A Honda está desenvolvendo um novo trem de força híbrido flex-fuel localizado e forte para a Índia. A iniciativa envolve a montadora e tem como foco o mercado indiano.",
   "visto_em": "2026-12-04"
  },
  "aviation debate shifts toward greenhouse gas removals as uk weighs possible mandate for airlines avigo": {
@@ -35427,7 +34811,7 @@
   "data": "Thu, 03 Dec 2026 16:49:40 GMT",
   "flag": "🇬🇧",
   "pais": "Reino Unido",
-  "resumo": "O debate na aviação mudou para remoções de gases de efeito estufa enquanto o Reino Unido avalia um possível mandato para companhias aéreas. Trata-se de uma análise em andamento pelo governo britânico.",
+  "resumo": "O debate sobre aviação na aviação britânica mudou em direção a remoções de gases de efeito estufa, enquanto o Reino Unido avalia um possível mandato para companhias aéreas. Trata-se de uma discussão e avaliação em curso pelo governo britânico.",
   "visto_em": "2026-12-04"
  },
  "imo deadlock raises risk of fragmented global shipping emissions rules": {
@@ -35449,7 +34833,7 @@
   "data": "Thu, 03 Dec 2026 16:04:40 GMT",
   "flag": "🇩🇪",
   "pais": "Alemanha",
-  "resumo": "A Comissão Europeia aprovou um esquema de leilão de e-SAF liderado pela Alemanha no valor de 2,1 bilhões de euros. A medida representa um incentivo financeiro aprovado para o mercado de combustíveis sustentáveis de aviação.",
+  "resumo": "A Comissão Europeia aprovou um esquema de leilão de e-SAF liderado pela Alemanha, no valor de 2,1 bilhões de euros. A medida conta com a aprovação regulatória europeia e o direcionamento alemão.",
   "visto_em": "2026-12-04"
  },
  "easing into port": {
@@ -35471,7 +34855,7 @@
   "data": "Thu, 03 Dec 2026 15:24:38 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O IMO Net-Zero Framework enfrenta uma grande revisão após o travamento das negociações climáticas.",
+  "resumo": "A estrutura líquida zero da IMO enfrenta uma grande reformulação após as conversas sobre o clima estagnarem novamente. O processo regulamentar internacional passa por impasses e revisões.",
   "visto_em": "2026-12-04"
  },
  "why some farmers are cautious about 45z and sustainable aviation fuel": {
@@ -35493,7 +34877,7 @@
   "data": "Thu, 03 Dec 2026 12:40:23 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "A indústria chinesa de combustíveis sustentáveis para aviação está sob pressão devido ao lançamento de uma investigação antidumping pela União Europeia.",
+  "resumo": "A indústria chinesa de combustível sustentável de aviação (SAF) está sob pressão após o lançamento de uma investigação anti-dumping pela União Europeia.",
   "visto_em": "2026-12-04"
  },
  "how aviations sustainability debate is shifting from avoiding carbon to removing it": {
@@ -35515,7 +34899,7 @@
   "data": "Thu, 03 Dec 2026 11:50:03 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A União Europeia aprovou 2,12 bilhões de euros em auxílio estatal para leilões de combustível de aviação sintético.",
+  "resumo": "A União Europeia aprovou um auxílio estatal de 2,12 bilhões de euros para leilões de combustível de aviação sintético.",
   "visto_em": "2026-12-04"
  },
  "valero energy nysevlo reports sharp earnings jump as refining margins surge": {
@@ -35647,7 +35031,7 @@
   "data": "Wed, 02 Dec 2026 13:14:07 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O chefe da IMO alertou sobre um novo atraso de seis meses, o que pode fazer com que as regras de transporte marítimo sejam empurradas para 2029.",
+  "resumo": "O chefe da IMO alertou para um possível novo atraso de seis meses, o que pode fazer com que as regras de transporte marítimo sejam empurradas para 2029.",
   "visto_em": "2026-12-04"
  },
  "mepc 85 imo climate talks stall as shipping faces prolonged investment uncertainty": {
@@ -35658,7 +35042,7 @@
   "data": "Wed, 02 Dec 2026 10:43:07 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "As negociações climáticas da IMO no MEPC 85 estagnaram, deixando o setor de transporte marítimo diante de uma incerteza prolongada de investimentos.",
+  "resumo": "As negociações climáticas da IMO no MEPC 85 estagnaram, deixando o setor de transporte marítimo diante de uma incerteza prolongada para investimentos.",
   "visto_em": "2026-12-04"
  },
  "why did gevo nasdaqgevo raise its profit outlook once again": {
@@ -35680,7 +35064,7 @@
   "data": "Wed, 02 Dec 2026 09:12:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O presidente da Siamig defendeu a ampliação do uso do etanol na navegação, na aviação e no campo.",
+  "resumo": "O presidente da Siamig defendeu a ampliação do uso do etanol em setores como navegação, aviação e no campo. A declaração ocorreu em 02/12.",
   "visto_em": "2026-12-04"
  },
  "clean fuels seeks removal of tariff exemption for imported renewable diesel in the us": {
@@ -35721,10 +35105,10 @@
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUJnMkVMeTlsX2Q1TzFBOGhOdkgwVElkTkxXNXptaEVXU05jb3gwb25mMlVnWGt2VlluSEtRcG9aZjJqTzJTcVRIYlBEUFFZaS1mWEdCMS1GUkVPR05kN04xQk5xeEhTYjRVTm10dVBkZlpMTzY1WTJZQVJuWldKV3J5YllrLVdsN24xXzdaQWtSQXp0XzlyS21lNlluYk5HN2llb1VUY3pKTzM4bV90Rm5mekFNMW1QYzRfcEtOYjA0QQ?oc=5",
   "fonte": "Argus Media",
   "cat": "bio",
-  "data": "Mon, 30 Nov 2026 18:45:40 GMT",
+  "data": "Mon, 30 Nov 2026 18:46:35 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O secretário-geral afirmou que um consenso sobre a meta de emissão zero da IMO é improvável para esta semana.",
+  "resumo": "O secretário-geral declarou que é improvável a obtenção de um consenso sobre a meta de emissões líquidas zero na IMO durante esta semana.",
   "visto_em": "2026-12-04"
  },
  "uttar pradesh bets on saf with 1000crore incentive package": {
@@ -35801,7 +35185,7 @@
   "data": "Sat, 28 Nov 2026 01:33:14 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O grupo de trabalho da IMO encerrou suas atividades sem um texto acordado sobre a estrutura de emissões líquidas zero, que agora segue para a reunião do MEPC 85.",
+  "resumo": "O grupo de trabalho da IMO encerrou suas atividades sem um texto acordado, enquanto a estrutura de emissões líquidas zero segue para a MEPC 85.",
   "visto_em": "2026-12-04"
  },
  "exolum to invest over 20 million euros in shannon airport fuel infrastructure": {
@@ -35900,7 +35284,7 @@
   "data": "Sat, 05 Dec 2026 08:10:51 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A União Europeia aprovou um esquema de 2,1 bilhões de euros para impulsionar a produção de combustível de aviação sintético.",
+  "resumo": "A União Europeia aprovou um esquema de 2,1 bilhões de euros para impulsionar a produção de combustíveis sintéticos de aviação.",
   "visto_em": "2026-12-05"
  },
  "imo net zero delay raises fears of fragmented shipping regulations": {
@@ -35911,7 +35295,7 @@
   "data": "Sat, 05 Dec 2026 02:00:47 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "O atraso na meta de emissão líquida zero da IMO levanta temores de regulamentações de transporte marítimo fragmentadas.",
+  "resumo": "O atraso da meta de emissão líquida zero da IMO gera temores de regulamentações de transporte marítimo fragmentadas.",
   "visto_em": "2026-12-05"
  },
  "biofuel stakeholders urge epa to quickly finalize sre reallocation rule": {
@@ -35933,7 +35317,7 @@
   "data": "Fri, 04 Dec 2026 22:19:36 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou o acordo de descarbonização de navios, ficando a cobrança prevista para 2030.",
+  "resumo": "A IMO adiou um acordo de descarbonização de navios e a cobrança ficou para 2030.",
   "visto_em": "2026-12-05"
  },
  "vertimass to join eu mix2fuel project for bioethanol emethanol saf": {
@@ -36065,7 +35449,7 @@
   "data": "Thu, 03 Dec 2026 14:41:44 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O setor de carga aérea enfrenta custos relacionados ao eSAF.",
+  "resumo": "O setor de carga aérea enfrenta uma conta de eSAF. A situação reflete os custos associados ao uso de combustíveis sintéticos de aviação na aviação de carga.",
   "visto_em": "2026-12-05"
  },
  "ebara elliott energy secures compressor order for brazil renewable fuels project": {
@@ -36109,7 +35493,7 @@
   "data": "Wed, 02 Dec 2026 11:45:15 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Foi feita uma análise de notícias questionando se a Estrutura Net Zero foi abandonada ou se está em suspenso.",
+  "resumo": "Uma análise de notícias debate a situação atual do Net Zero Framework, avaliando se a estrutura foi abandonada ou se está apenas suspensa.",
   "visto_em": "2026-12-05"
  },
  "shippings netzero rules shelved again as countries fail to agree": {
@@ -36131,7 +35515,7 @@
   "data": "Wed, 02 Dec 2026 02:30:33 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "O governo enfrenta uma grande crise sobre onde e como será consumido um volume de 700 crore litros de etanol no país.",
+  "resumo": "Em 02/12, foi apontada uma crise para o governo relacionada a 700 crore litros de etanol no país, gerando dúvidas sobre onde e como o volume será consumido.",
   "visto_em": "2026-12-05"
  },
  "vehicles will run on 100 ethanol but where will the fuel come from the supreme court questioned the government": {
@@ -36142,7 +35526,7 @@
   "data": "Wed, 02 Dec 2026 02:30:33 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Suprema Corte questionou o governo sobre a origem do combustível caso os veículos passem a rodar com 100% de etanol.",
+  "resumo": "O Supremo Tribunal questionou o governo em 02/12 sobre a origem do combustível caso os veículos passem a rodar com 100% de etanol.",
   "visto_em": "2026-12-05"
  },
  "toyota innova hycross facelift set for november 26 launch with expected flexfuel hybrid technology": {
@@ -36205,10 +35589,10 @@
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWc2dlhYdVBFeldCY3RhSDFwOGlqdlg1MHJxTmtaWGtCdWNZazRhbjFMcGNZRWdmal9ab0JydjVDUEdJdlk1akpvcHIwRkl2Q09vMURNUl9JdTZ0SEVOMGcyaFExVm9NSHprY29SQzhZdUNFR0E5eEF2YlJmVWJVdmRBbjQ1clBqdUJzSV8xSXFVYTJ4WV9uX0swa2lqbFd0alppYzExVnNTLUs3WHI1QWpqSzdBRklDOG8xMVVmU3ZkVE02eUstcUF4UGVnWjNxNTV4eVVjb2ZCVlI5dnNqVXRrc9IB6AFBVV95cUxPUVlPZktBanEwQTdzdlREVllmdnNIOFlCN1JEVnAxdGNZaEpRVVlJdU9iVjZxVko0R25kNUJ4cS02M3FpWUdxeDEtc2w2OXpBTmtraG9LdUdRTGV2S2oyMlZSV0ZXYThuTHlwRGVwTEdqWEhyNE12ZFgtbjJNRzBiVkdmRkUybGxnVjdjVVBzeEtOMXRJeWhSWWZpN0VaMy1lTlQ1ZWVQSWVPdldyUkZVV28wQnc5R0s3c2FlaFRJS0pjdGxGaXJWVnk0SDZNTkI1eVRoVjg2dmRVX1RiQ1BKdlRzVlVzV3Zt?oc=5",
   "fonte": "The Times of India",
   "cat": "blend",
-  "data": "Mon, 30 Nov 2026 09:11:00 GMT",
+  "data": "Mon, 30 Nov 2026 08:00:00 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "Usinas de açúcar do oeste de Uttar Pradesh estão transformando o cinturão canavieiro em um polo de combustível verde. A iniciativa impulsiona a produção local voltada para fontes renováveis.",
+  "resumo": "Usinas de açúcar do oeste de Uttar Pradesh estão transformando o cinturão canavieiro em um polo de combustível verde.",
   "visto_em": "2026-12-05"
  },
  "broker outlines facts on private jet co2 european emissions up 31 since 2005 saf output reached 1 million tonnes in 2024 avigo": {
@@ -36230,7 +35614,7 @@
   "data": "Fri, 27 Nov 2026 16:07:00 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "Os Estados Unidos estão preparando uma nova tarifa que pode superar 200% sobre o açúcar brasileiro, ameaçando as exportações das usinas do país.",
+  "resumo": "Os Estados Unidos estão preparando uma nova tarifa que pode superar 200% sobre o açúcar brasileiro, o que ameaça as exportações das usinas do país.",
   "visto_em": "2026-12-05"
  },
  "joining hands at the waters edge why domestic marine biofuels are ready to sail": {
@@ -36263,7 +35647,7 @@
   "data": "Wed, 25 Nov 2026 18:56:15 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Há um registro sobre a expansão da demanda global por combustíveis sustentáveis de aviação (SAF).",
+  "resumo": "Há uma crescente demanda global por combustíveis sustentáveis de aviação (SAF). O assunto foi abordado em análise divulgada na data de 25/11.",
   "visto_em": "2026-12-05"
  },
  "petrobras eyes corn ethanol expansion can it unlock new value": {
@@ -36274,7 +35658,7 @@
   "data": "Wed, 25 Nov 2026 17:51:00 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "Analistas discutem se a movimentação da Petrobras de olho na expansão do etanol de milho pode destravar novo valor.",
+  "resumo": "A Petrobras avalia uma expansão para o setor de etanol de milho para destravar novos valores. A discussão sobre essa movimentação ocorreu em 25/11.",
   "visto_em": "2026-12-05"
  },
  "praj industries and gevo partner to commercialize bioiba technology for diesel blending in india": {
@@ -36329,7 +35713,7 @@
   "data": "Sun, 06 Dec 2026 08:44:58 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A Honda India explora veículos híbridos flex-fuel e a expansão de veículos elétricos (EV).",
+  "resumo": "A Honda Índia está explorando veículos híbridos flex e a expansão de veículos elétricos.",
   "visto_em": "2026-12-06"
  },
  "imo puts off global shipping emissions rules and sets april talks": {
@@ -36340,7 +35724,7 @@
   "data": "Sun, 06 Dec 2026 00:07:10 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou as regras globais de emissões para o transporte marítimo e marcou conversas para abril.",
+  "resumo": "A IMO adiou regras globais de emissões para o transporte marítimo e marcou novas conversas para abril.",
   "visto_em": "2026-12-06"
  },
  "honda developing flexfuel mid size hybrid suv could it take on the maruti grand vitara and hyundai creta": {
@@ -36351,7 +35735,7 @@
   "data": "Sat, 05 Dec 2026 13:35:12 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Honda está desenvolvendo um SUV híbrido de médio porte flex-fuel que poderá concorrer com a Maruti Grand Vitara e a Hyundai Creta.",
+  "resumo": "A Honda está desenvolvendo um SUV híbrido de médio porte flex.",
   "visto_em": "2026-12-06"
  },
  "ics expresses disappointment over lack of deal on netzero framework": {
@@ -36532,13 +35916,13 @@
  },
  "fg pilots cheaper petrol variant at n1083 per litre": {
   "titulo": "FG pilots cheaper petrol variant at N1,083 per litre",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UYWk0TkV6cnFpeE4zM0hOZDJrSUVyS2Iyc2Q4d0xvc1BvaENqMzhadUw4U3pab3BqZkQ5S1hTY0UzU2hhd1QxMkVVQW1vSFFpVEtWU2NXWUFBeGEyLXdxR3RXMlg2NzBBSERzLU1hcC11U3ZETWZtX1UwNVQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPald0U1hFY00tWExpRklSYUNEMlZvSVIzVjFaZjdkZUZ4dTNhSVBKNzNrbUhqN0RLRUVUWmxDbzdseTRsT3lPcm43bGpnMUJFT194ZHdaZnJHM1ZnekZ2Vnk4RjZFN3VDRmZFWXRQZ3o2a09tMVVOOTA0N0RMZDB3S1R3?oc=5",
   "fonte": "Punch Newspapers",
   "cat": "blend",
-  "data": "Mon, 07 Dec 2026 20:00:27 GMT",
+  "data": "Mon, 07 Dec 2026 20:02:42 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "O governo federal iniciou um projeto-piloto de uma variante mais barata de gasolina a N1,083 por litro.",
   "visto_em": "2026-12-07"
  },
  "mexico updates aviation policy through 2040": {
@@ -36549,7 +35933,7 @@
   "data": "Mon, 07 Dec 2026 19:51:56 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "O México atualizou sua política de aviação com projeções e diretrizes válidas até o ano de 2040.",
   "visto_em": "2026-12-07"
  },
  "africas oil giant joins us india and brazil in biofuel race reviving a nearly 20yearold plan to reduce petrol imports": {
@@ -36560,7 +35944,7 @@
   "data": "Mon, 07 Dec 2026 18:04:30 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "",
+  "resumo": "Um grande produtor de petróleo da África uniu-se a Estados Unidos, Índia e Brasil na corrida dos biocombustíveis, ressuscitando um plano de quase 20 anos para reduzir as importações de gasolina.",
   "visto_em": "2026-12-07"
  },
  "green sky capital selects axens vegan hefa technology for saf plant in morocco": {
@@ -36571,7 +35955,7 @@
   "data": "Mon, 07 Dec 2026 17:54:05 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "A Green Sky Capital selecionou a tecnologia Vegan HEFA da Axens para ser utilizada em sua planta de combustível sustentável de aviação (SAF) em Marrocos.",
   "visto_em": "2026-12-07"
  },
  "fg begins e10 petrol blend trial in abuja lagos targets cleaner fuel ": {
@@ -36582,7 +35966,7 @@
   "data": "Mon, 07 Dec 2026 16:20:00 GMT",
   "flag": "🇳🇬",
   "pais": "Nigeria",
-  "resumo": "",
+  "resumo": "O governo federal iniciou os testes da mistura de gasolina E10 nas localidades de Abuja e Lagos com o objetivo de promover um combustível mais limpo.",
   "visto_em": "2026-12-07"
  },
  "nmdpra kicks off e10 trial amid 185bnlitre ethanol supply gap": {
@@ -36593,7 +35977,7 @@
   "data": "Mon, 07 Dec 2026 16:13:51 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "A NMDPRA deu início aos testes da mistura E10 em meio a um cenário de déficit de oferta de etanol estimado em 1,85 bilhão de litros.",
   "visto_em": "2026-12-07"
  },
  "ucl imo netzero framework delay risks fragmented shipping decarbonization": {
@@ -36604,7 +35988,7 @@
   "data": "Mon, 07 Dec 2026 16:11:10 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "A UCL alertou que o atraso na adoção do Net-Zero Framework pela IMO pode gerar uma descarbonização fragmentada no setor de transporte marítimo.",
   "visto_em": "2026-12-07"
  },
  "usgbc leadership us ethanol partners advance e10 cooperation in vietnam": {
@@ -36612,10 +35996,10 @@
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTC1vamVvbG4yWUdfdHIya3VmMnlYMUVOeTkzdEMwZFNzSVFrQm9nYXN1UVAtM1dwa192M1RqLWNWcEtyVm1hVUk5WmVLbTBUcVFfMUx1RlZiX0Zsd0xqUjgyN1RTWmdLU29keFU0aWdud0pBTFVpanB2Qm1wcExoMW1BRjNQYi0xcHl4VWlXU2xJUl9STDNXVHNSTmhzZ3FEeWZQNUhzc24zWFRZ?oc=5",
   "fonte": "Ethanol Producer Magazine",
   "cat": "blend",
-  "data": "Mon, 07 Dec 2026 15:46:46 GMT",
+  "data": "Mon, 07 Dec 2026 17:46:20 GMT",
   "flag": "🇻🇳",
   "pais": "Vietna",
-  "resumo": "",
+  "resumo": "Lideranças do USGBC e parceiros do setor de etanol dos Estados Unidos avançaram na cooperação voltada para a implementação da mistura E10 no Vietnã.",
   "visto_em": "2026-12-07"
  },
  "jiaze new energy and axens sign agreement for 100000metricton atj saf project in china": {
@@ -36623,21 +36007,21 @@
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0xGQ1hUR1ZpQWVUUkpCVHRHbjJ6ZnpLU1JZQVg3dWVqTjRfbFh3a2V1OS1HZ01ON3RKVDJsdkE2MG9MWmxlaWFBN3dlUmlrR2NBekxHSFZBMzFPZnFvcXJRcGEtTEtjR2lIMlZ1Sk5veGZWRkFZN005OTdwMndHdjMxWm9QaU1Sd3BoeFlJU05udG82LUhqRTFlR2xMeVVNQlBpWTdWdlhNVGRYNUxJUklsa0xPbkNWcEtBRVFxUWgxbVk?oc=5",
   "fonte": "Ethanol Producer Magazine",
   "cat": "saf",
-  "data": "Mon, 07 Dec 2026 15:18:27 GMT",
+  "data": "Mon, 07 Dec 2026 15:19:46 GMT",
   "flag": "🇨🇳",
   "pais": "China",
-  "resumo": "",
+  "resumo": "A Jiaze New Energy e a Axens assinaram um acordo para um projeto de SAF via rota AtJ com capacidade de 100.000 toneladas métricas na China.",
   "visto_em": "2026-12-07"
  },
  "another delay at imo leaves shipping industry without the certainty it needs": {
   "titulo": "Another Delay at IMO Leaves Shipping Industry Without the Certainty It Needs",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYXR4a0hRX2RHdkR5QndxOENnaG8tS0dWWTFTd1J6Zm1MTzliSko3Tm8xRDlPckFRaFRLWnhuTHgwdDA4WVdiQjVyck5jckY0SmdNWFFFZ2d6MWUwMElQQTVOclh5U3Zf?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GZDJuN2VSeXBtWjVzSzIteFAyRmF3ejNOb1RuRkEyTmxRWmdQRkxreTZkTXBnSEhXRmhTU0R0UDNFRklpdXpnUnZldzl0eXowbU5xdlJ2b3MzeFhHSGxIZQ?oc=5",
   "fonte": "WebWire",
   "cat": "bio",
-  "data": "Mon, 07 Dec 2026 15:02:21 GMT",
+  "data": "Mon, 07 Dec 2026 15:04:15 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "",
+  "resumo": "Um novo atraso na IMO deixou a indústria de transporte marítimo sem a certeza necessária.",
   "visto_em": "2026-12-07"
  },
  "usgbc singapore group partner to develop marine ethanol fuel": {
@@ -36648,7 +36032,7 @@
   "data": "Mon, 07 Dec 2026 14:39:23 GMT",
   "flag": "🇸🇬",
   "pais": "Singapura",
-  "resumo": "O USGBC firmou uma parceria com um grupo de Singapura para desenvolver combustível de etanol marinho.",
+  "resumo": "O USGBC e um grupo de Singapura firmaram parceria para desenvolver combustível de etanol marítimo.",
   "visto_em": "2026-12-07"
  },
  "mpa and us grains bioproducts council sign mou to advance development of us ethanol as a marine fuel": {
@@ -36692,7 +36076,7 @@
   "data": "Mon, 07 Dec 2026 13:20:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou para 2027 a decisão sobre o acordo de navegação com emissão líquida zero.",
+  "resumo": "A IMO adiou para 2027 a decisão sobre o acordo de navegação com emissões líquidas zero.",
   "visto_em": "2026-12-07"
  },
  "nigeria launches ethanolblended petrol announces price filling station": {
@@ -36703,7 +36087,7 @@
   "data": "Mon, 07 Dec 2026 12:58:24 GMT",
   "flag": "🇳🇬",
   "pais": "Nigeria",
-  "resumo": "A Nigéria lançou gasolina misturada com etanol, anunciando preço e posto de abastecimento.",
+  "resumo": "A Nigéria lançou gasolina misturada com etanol e anunciou preço e posto de abastecimento.",
   "visto_em": "2026-12-07"
  },
  "abf sugar joins tongaat hulett in urging south africa to create domestic market for canebased ethanol": {
@@ -36725,7 +36109,7 @@
   "data": "Mon, 07 Dec 2026 12:48:40 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A NMDPRA iniciou um teste de gasolina misturada com etanol com o objetivo de reduzir a dependência da importação de combustíveis.",
+  "resumo": "A NMDPRA iniciou um teste com gasolina misturada com etanol, com o objetivo de reduzir a dependência da importação de combustíveis.",
   "visto_em": "2026-12-07"
  },
  "mpa and usgbc sign mou to explore us ethanol as marine fuel": {
@@ -36736,7 +36120,7 @@
   "data": "Mon, 07 Dec 2026 12:48:20 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A MPA e o USGBC assinaram um memorando de entendimento para explorar o etanol dos EUA como combustível marinho.",
+  "resumo": "A MPA e a USGBC assinaram um memorando de entendimento (MOU) para explorar o etanol dos EUA como combustível marítimo.",
   "visto_em": "2026-12-07"
  },
  "nmdpra rolls out 10 ethanol petrol at nnpc stations to boost energy security": {
@@ -36791,7 +36175,7 @@
   "data": "Mon, 07 Dec 2026 10:44:40 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Nitin Gadkari afirmou que o etanol acabará substituindo a gasolina.",
+  "resumo": "Nitin Gadkari afirmou que o etanol acabará por substituir a gasolina.",
   "visto_em": "2026-12-07"
  },
  "imo delays shipping emissions measures decision until 2027": {
@@ -36802,7 +36186,7 @@
   "data": "Mon, 07 Dec 2026 10:35:04 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou a decisão sobre medidas de emissões no transporte marítimo para 2027.",
+  "resumo": "A IMO adiou para 2027 a decisão sobre as medidas de emissões no transporte marítimo.",
   "visto_em": "2026-12-07"
  },
  "imo delays global shipping emissions agreement until 2027 as netzero talks stall": {
@@ -36813,7 +36197,7 @@
   "data": "Mon, 07 Dec 2026 10:00:48 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou o acordo global de emissões do transporte marítimo para 2027 após o impasse nas negociações de emissão líquida zero.",
+  "resumo": "A IMO adiou o acordo global de emissões do transporte marítimo para 2027, em meio à estagnação das negociações sobre zero líquido.",
   "visto_em": "2026-12-07"
  },
  "coalition of the willing needed to advance shipping decarbonisation after talks stall": {
@@ -36824,7 +36208,7 @@
   "data": "Mon, 07 Dec 2026 08:06:48 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Foi apontada a necessidade de uma \"coalizão de voluntários\" para avançar na descarbonização do transporte marítimo após o impasse nas negociações.",
+  "resumo": "Foi apontada a necessidade de uma \"coalizão dos dispostos\" para avançar na descarbonização do transporte marítimo após a estagnação das negociações.",
   "visto_em": "2026-12-07"
  },
  "imo postpones netzero shipping decision to 2027": {
@@ -36835,7 +36219,7 @@
   "data": "Mon, 07 Dec 2026 07:09:42 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO adiou para 2027 a decisão sobre emissão líquida zero no transporte marítimo.",
+  "resumo": "A IMO adiou para 2027 a decisão sobre emissão líquida zero no setor marítimo.",
   "visto_em": "2026-12-07"
  },
  "etanol começa a ganhar força como combustível marítimo": {
@@ -36846,7 +36230,7 @@
   "data": "Mon, 07 Dec 2026 05:54:03 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "O etanol começa a ganhar força como combustível marítimo.",
+  "resumo": "O etanol começou a ganhar força como combustível marítimo.",
   "visto_em": "2026-12-07"
  },
  "copersucar imo approves emission factor for sugarcane bioethanol": {
@@ -36868,7 +36252,7 @@
   "data": "Mon, 07 Dec 2026 05:16:36 GMT",
   "flag": "🇮🇳",
   "pais": "India",
-  "resumo": "A Honda Cars está avaliando a tecnologia híbrida flex para o mercado da Índia.",
+  "resumo": "A Honda Cars está avaliando a tecnologia híbrida flex para a Índia.",
   "visto_em": "2026-12-07"
  },
  "imo approves emission factor for bioethanol produced from sugarcane biomass": {
@@ -36879,7 +36263,7 @@
   "data": "Mon, 07 Dec 2026 04:46:05 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A IMO aprovou o fator de emissão para o bioetanol produzido a partir da biomassa de cana-de-açúcar.",
+  "resumo": "A IMO aprovou o fator de emissão para o bioetanol produzido a partir de biomassa de cana-de-açúcar.",
   "visto_em": "2026-12-07"
  },
  "brazil gains an early edge as imo weighs rules for corn ethanol at sea": {
@@ -36890,7 +36274,7 @@
   "data": "Sun, 06 Dec 2026 20:30:03 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "O Brasil obtém uma vantagem inicial enquanto a IMO pondera regras para o etanol de milho no setor marítimo.",
+  "resumo": "O Brasil obteve vantagem inicial enquanto a IMO avalia regras para o etanol de milho no setor marítimo.",
   "visto_em": "2026-12-07"
  },
  "aviation sector needs broader toolbox to close its emissions gap": {
@@ -36912,7 +36296,7 @@
   "data": "Sat, 05 Dec 2026 08:25:22 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A AirAsia planeja adicionar uma taxa de carbono obrigatória em voos internacionais.",
+  "resumo": "A AirAsia adicionará uma taxa de carbono obrigatória em voos internacionais.",
   "visto_em": "2026-12-07"
  },
  "shipping emissions rules delayed again as imo decision moves to 2027": {
@@ -36945,7 +36329,7 @@
   "data": "Fri, 04 Dec 2026 06:32:20 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "Uma estrutura de metas líquidas zero enfrenta o risco de ser enfraquecida devido ao surgimento de alterações nos níveis de conformidade. Mudanças nas regras debatidas podem afrouxar os requisitos originais.",
+  "resumo": "A estrutura para emissões líquidas zero enfrenta o risco de ser enfraquecida com o surgimento de mudanças nos níveis de conformidade.",
   "visto_em": "2026-12-07"
  },
  "desvendando a energia da palha": {
@@ -36978,7 +36362,7 @@
   "data": "Thu, 03 Dec 2026 15:12:00 GMT",
   "flag": "🌐",
   "pais": "Global",
-  "resumo": "A Deutsche Aircraft tem como alvo o uso de SAF 100% sintético para a aeronave D328eco.",
+  "resumo": "A Deutsche Aircraft tem como alvo o uso de SAF 100% sintético para a aeronave D328eco. Trata-se de uma meta estabelecida pela fabricante para o seu modelo.",
   "visto_em": "2026-12-07"
  },
  "ebrd approves 135 million for morocco sustainable aviation fuel plant targeting european market": {
@@ -37022,7 +36406,7 @@
   "data": "Wed, 25 Nov 2026 21:10:00 GMT",
   "flag": "🇧🇷",
   "pais": "Brasil",
-  "resumo": "Segundo fontes, a Petrobras buscará outras empresas de etanol de milho após a compra de fatia na Neomille.",
+  "resumo": "Fontes indicam que a Petrobras buscará outras empresas de etanol de milho após realizar a compra de fatia na Neomille.",
   "visto_em": "2026-12-07"
  },
  "singapore shipping corp orders two lng dualfuel car carriers from chinas gsi": {
@@ -37035,5 +36419,654 @@
   "pais": "Singapura",
   "resumo": "A Singapore Shipping Corp encomendou dois navios transportadores de carros bicombustíveis a gás natural liquefeito (LNG) do estaleiro chinês GSI.",
   "visto_em": "2026-12-07"
+ },
+ "refiners push back on e15 as legislation hits pivotal moment": {
+  "titulo": "Refiners Push Back on E15 as Legislation Hits Pivotal Moment",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXNCZ0pQaS1tS3ZKV2RvVjBSb0RZb3NMUnl2am1TcWYyUUt5VU15YzhYYjB4S0JwLWZsRXhCcTdRbEFfdDFqN1dicm9iZ2pOXzB6LUEyTEdYSm5ZZFljV3dNaHJmWlhsek9LUm1aajdLZ08ycjRsXzRHRUlUamxSU0NaM052ZjEzMUYtNWdYSHlYUTFqemNNdWxTNXJ3aENDeFllRkgwOEUxNjBrcVprRQ?oc=5",
+  "fonte": "Bloomberg",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 16:53:48 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "ethanol industry calls yearend push its one and only chance for yearround e15": {
+  "titulo": "Ethanol Industry Calls Year-End Push Its ‘One and Only Chance’ for Year-Round E15",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hWkxQWkp4ZnI0bnJPQ0pUSmtXQ2pDWUhIZGdERE0xT3djeGsyNkYxZUVERVRPUXA5a0pQc2w1NFVlQW1WYVhnbU5Gam85QzZOSGFfZ0RvMkw0WklGZkhlWlZR?oc=5",
+  "fonte": "The Well News",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 16:47:06 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "sustainable aviation fuel production expected to increase to 32 mln tonnes in 2027": {
+  "titulo": "Sustainable aviation fuel production expected to increase to 3.2 mln tonnes in 2027",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QeGFNTkJDTWxIMU05OWhnbElkREJJVUpjaFVhUlJGWUdnQk9PN0g5akt2UXE1czFyRDVEd3pWZURNSlNqcV9YZmlpNGhHc1JlZ25waF93?oc=5",
+  "fonte": "Media Selangor",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 16:10:39 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "iata projects 32 million tonnes of saf in 2027 just 1 of global aviation fuel": {
+  "titulo": "IATA projects 3.2 million tonnes of SAF in 2027, just 1% of global aviation fuel",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSDJXRkZ5Tnl4RGticlpMWV9hM28zSjlzX29KZkcwNXJfMkpaWmF1cUlwQlNURGZWbDExMVR2M0ZWMkQ3YWVZVXpuQnY0VWF1RVhpN2Fjc1N2UHlGUGluN3VNNlRzZlRGMGYzN1Jta1VNQkRmTmNnVE5vMmI2RWZlLUVCLUN2bWRJSVNWNEE4cDRweGczRUVLM1dMWUZ3SEd4Q1Jrd010amNqaHRyV05MRTc0RzRPWEpwTGJjblZTT053RGw0bXo4WVN1bGI0VkF1dTktQTg0NEx4aTB5eHZKekh2Z3ZyTHNFUTFmODJOdFNzLUJL?oc=5",
+  "fonte": "Aviacionline",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 15:24:56 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "dsv enters into longterm agreement with cathay cargo as their first partner in asia to scale saf": {
+  "titulo": "DSV enters into long-term agreement with Cathay Cargo as their first partner in Asia to scale SAF",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONlJwLVhkQlVreVhETTlVR29xejNSV3RTVUoyblpfME9qN1VWN1NIT0Jaa2VlMWEwZGFNZVNtNU92M3ZldGsxVFhUTWV2bXhDZ2t1dHQwQUFva3VRMm81dDRtMlZJeGxWRHV4ZnhGejJZQWtnd0xDQ2JkOHMzMktQWVd1UmJ6QndVczE5MlRnWFlkMWVQSnMzQVNuejhBZkZEbDgxRjhuM0Zpa0RZTlJlMU1ONWNOOWRMdHpQREN0VERnanpCVmt4dy1ncTNxLXc?oc=5",
+  "fonte": "Biomass Magazine",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 15:17:13 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "artigo a volta da petrobras ao etanol": {
+  "titulo": "ARTIGO - A volta da Petrobras ao etanol",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdxdkZlUWF1eUJ4Q0lqVFJsaU4wWDh6VExka2RhdDl6V25aTzJoeDNjV3R2Z21Hc0R2ak83X1E5QnJYSVU4WTVrSGdlaFY5Tld1NkktUFVhakdVZHFYaXNtT1VYVVI3eVh0Sm1OcEozYzZIQVVTMVhrUzRfSFFaMWNnbw?oc=5",
+  "fonte": "AgFeed",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 15:13:00 GMT",
+  "flag": "🇧🇷",
+  "pais": "Brasil",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "porto de santos apresenta agenda de descarbonização e abastecimento com etanol na noruega": {
+  "titulo": "Porto de Santos apresenta agenda de descarbonização e abastecimento com etanol na Noruega",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRkczM0xuV1VVblVQekx0T21iX3JnYmZYcGxQT3Q0LWhLczZfLVEzZTRTTFh5TXh2Y3FMbE9WMUFHa0RfVXNMTnc5R29lbHUzTlNXTzduTkk0NnMzUHF5N095Wml4N09obEtyeHJ0Y3d2Ti1sVjRyeVlDa2t2Q2N6QWowRGhDYjN3ZWswazREZ3FzRVNuQUVKQ0pzRHlNOE9TQVdkYm9GanY1TG1aYjlsclppRUwtZ05XUEd6UGhGdFFQbEd1bFgySmVCQ0VOUlU?oc=5",
+  "fonte": "Porto de Santos",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 15:07:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "nd corn checkoff celebrates 35 years": {
+  "titulo": "ND Corn Checkoff Celebrates 35 Years",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JZjNZYmx6aTZsSE80MDZWQ3BVMGpNM1BIT1huOW45eHB1T1dKOXJ5YkVCZlRiNnY3Y2RCYWN5NXZQc3RBekdyR2FKclFDem42QWhWdkJxbU03NzFjTU9KWk55WTBVeVdzeEJUemN0Z0VoblVBRzZFZg?oc=5",
+  "fonte": "Red River Farm Network",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 15:01:53 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "iata puts cost of proposed eu carbon market expansion at 24bn a year": {
+  "titulo": "IATA puts cost of proposed EU carbon market expansion at €2.4bn a year",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSldSMU1UcHo1c2E0ZDdUUU1GWGJISFJsdXNubjgxUjNqYTBJS3FoVFg1LTl1WXV0Y3JuWTFmbzJiazB1QkhWeGZrUnN5ZFVuTVV6dWNIY3RJY2NvUXJZMEFhR3dEbTJ6S25TVXJhbUNyQVp0dUh4YmkwbTF3aTZPaHdWcmFEa3c?oc=5",
+  "fonte": "Aerospace Global News",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 14:39:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "e15 should be just the beginning": {
+  "titulo": "E15 Should Be Just the Beginning",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3WGJWdmVjcUJjVHBSMF9TNlJ0SjNoSTNXbUk0VXprWjhCa2g4UVJIUW10NjNGZEpmeVFTZEQwcmlOWDdWQTh5RmRxTWxTZ1lOUjh2cU5fVC1tQnM1VzBYa1JPZE9lbEd1TU1oNVVHbFV4Mnc?oc=5",
+  "fonte": "Red River Farm Network",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 14:32:09 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "sustainable aviation fuel production is expected to increase to 32 million tonnes in 2027": {
+  "titulo": "Sustainable Aviation Fuel production is expected to increase to 3.2 million tonnes in 2027",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXNHeEVNRmdoRnRkLXRObm8zRHBQcU1VVXFlVkp1aDlEcnpYTUt5Y3hGMllLZGtxTU1EQzBzOEhrQUo0NEZvQUh5ZS1HYWRrZk1ZcTZxQ0dmWUdTMzN3WHNNeVdtWnhDR05ZLUZuN19VQmJHcDljdm4zamJkeG5MMDdOOXVsZElYNkhtRGJzMlZBcUs3UnlEa0hqNFFqemZkQ2d2T0RpYjdKb3FUWW1BZjE0NGVRU0VzQlBiWUJ6akRhSDR3ZXRGX090OF9teS1iSllZSWZRaw?oc=5",
+  "fonte": "finchannel",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 14:12:55 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "biocombustível de aviação custará mais que o dobro do comum em 2027": {
+  "titulo": "Biocombustível de aviação custará mais que o dobro do comum em 2027",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2xtdDFPR1ZicnNOQzMyMkZmdm5sRGRramlxWXZDamRkcFV4WVFGeVRscXRiNGl4am56Rzk2eWpFSkRJQUE1UmJXZl9HTzBwZ0xzT3dQRzRFT3hFRFlLQjZ4NXUzR3Q2R3VaWTVBdlBjVlRLbG4wSWZTZlpEUFByYkVIc25lRUlaY1BBQVhIZ2VnN1p3eUM5MUFvTy1SdzZWdWpzSWQ1aGNwRHNK?oc=5",
+  "fonte": "Poder360",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 14:08:10 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "iata teams with industry partners on saf purchasing pilot": {
+  "titulo": "IATA teams with industry partners on SAF purchasing pilot",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTJENHB1RVIwZjJmM21WVE1yYWlfWkxSS2gyRHhMeF9RTHBoRGVBWHBZb19xMEd4RG5NQmV2QUFfNjJBZWU4aFBfNWZhY1FTZTJTY01vUm9XRUo3SGZjdG92MzRjOUsxM3NJM3FwRnNzTTdTaXg3bTc4YmhueHZ5YUlCMWpfWERaQy12TkhORlAtZTdlVGM2b0pfb2cxd0RiNjNMWkdBQQ?oc=5",
+  "fonte": "FlightGlobal",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 13:36:27 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "imo fails to adopt netzero framework for second time as talks move to 2027": {
+  "titulo": "IMO Fails To Adopt Net-Zero Framework For Second Time As Talks Move To 2027",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVTzB3ZFBnVm80RHkyMmkxTnk2THFLSVlVZmJWdkVVSU5UMG00NmNkZXYzdnJ3Q2xaT1QzV0thRk1pS1gzWUtPLU1EWFVUazZDTTVxQmo5TkNZQUszZV9KMWRMRHJpdVRLdFNkcER2MUYyYTV3?oc=5",
+  "fonte": "Marine Insight",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 12:59:10 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "biofuels market to reach us26830 billion by 2033 as": {
+  "titulo": "Biofuels Market to Reach US$268.30 Billion by 2033 as",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0VWUXJoVFF4d0wxYnUzb3ZVYXpJYTF2WHcwUTI2WTcyT2ZKRGoxdGZWS0lsRmJOUlFvMHVfVEc1dlB2R1VJamF3UjgwaEoxQ1E3cjY3OGlscXF4Znl6akdEclByQmZLZUxDM2owQ25VSDhYOGdaNW5MdkpUVDNqblNfdFhTM0l6dTdzVUhWWWF3bFU?oc=5",
+  "fonte": "openPR.com",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 12:32:20 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "quem faz o enem vai disputar 80 vagas anuais em nova engenharia da ufpb de biocombustíveis hidrogênio e veículo elétrico": {
+  "titulo": "Quem faz o Enem vai disputar 80 vagas anuais em nova engenharia da UFPB de biocombustíveis, hidrogênio e veículo elétrico",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOblItMXNqMVBRN0pWZndfTjgxRXZDOTU2WUJPeGZ3RUVQendPTDBqRDc5bVVhZExSTmxRM0RqSkZFaXlOd2pVc3RMaWVqUHBlSmxjcXJWT0xUMnlMX1hZOG40clNNOV9TUXpmdnZPQ2VvbFpGMFVTdnlkdWdlY1U5VEpvRTRnYmw5UkJEVFNNRl9BOUUyZDI2VkxBRTY0WFFzQS10Tlh0THFPMjdXQkJka1pfNzF6MXJkNkpVS0tSaHV6RFMxWks0MHFKZ2NwNy1UYUZJMjhySmhYczNFX3d6OGpFVVUxX2k2MEZBbnlRdllmZw?oc=5",
+  "fonte": "CPG Click Petróleo e Gás",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 12:30:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "imo aprova referência de emissões do etanol de cana e abre mercado no transporte marítimo": {
+  "titulo": "IMO aprova referência de emissões do etanol de cana e abre mercado no transporte marítimo",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXJfSjRvX0F0YjZ4cDNYcWRXOWJsaHlaNWt5VXJGaHI4eno5LVV6eXZjZFpxYjBObmliWjVFVERjQWl4S3ZoVGYybWgxTEs5RTE5cHJ2TUxITW1aNmxJc1JsVVNJS0ptaHAyVVpXXzBkeERwcldtdk1NM2ZPVEdQdnZIMlNHSnNSODlCVldSV0FxVjZxTVNOTGdWTnp4VEZpWDV0UmJ4MkRRUzBsdDNRbmJIWQ?oc=5",
+  "fonte": "JornalCana",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 11:50:42 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "saf production to grow below potential in 2027": {
+  "titulo": "SAF Production To Grow Below Potential In 2027",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHlIMHV4WWhIaHRpTjQ5eVY4MjdpZE53R3pnUzVIekRrbk1tczVjYTM1MHRIMjdZazUtMTJZbXBNMlVYNUliM09RZFJlbGcyejhrbTc1SHlYVUVvbHhoeWdGNFhtWlJvQXJuSW1nMHF6QkNWc2twX1U1Ul9yWjRPRzV1WGFzUG11RHc?oc=5",
+  "fonte": "Mirage News",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 11:02:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "farm bill deal backs yearround e15 and opens new opportunities for us farmers": {
+  "titulo": "Farm Bill Deal Backs Year-Round E15 and Opens New Opportunities for U.S. Farmers",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkc0elN0YnRZTFlwUVl5SHV2Q3RWbVVYWXRwWTBBSWFHUHA4SG5WT1JiVzVJV2RwUWpiRi0waV9EcmRjY19rcXMyYklYcDVFcjZRZXNkWWk5cWM3N2V1NmVrTEZMZy1lRUh1anA1aUZ0RTVMR0lCQXdxX01rZG9XbjFuNVlPYkM3SnNjTG1TbzA2ZkM2Q0hVUTg3emlURDlSR0RmSTNTQkQyNHRpbW1mV3VQcW5CQQ?oc=5",
+  "fonte": "AgroLatam",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 11:00:48 GMT",
+  "flag": "🇺🇸",
+  "pais": "EUA",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "new saf pilot aims to unlock investment and expand access to sustainable aviation fuel": {
+  "titulo": "New SAF Pilot Aims to Unlock Investment and Expand Access to Sustainable Aviation Fuel",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUi1EaVFETzVJUmhoOVBPNFB4N19xWkxjeTdoVFh6RXJ5V2RvdWxvVzc2VF9KS3VGcmwyZnc4U2YyNFBwLWFWT1RIWWZvdU40elFOYmhxM3NRTm5iTHB0T0RXMzBmRVNKNGJkaFJWWEdwRWZHUUdxUGpjTmpkY2FtemdzMjBQRG05OFZSYURaZGtDZnJPVzkycHBCVEx6QzUxWkJHaFVtbkJZcnl6eW42dkQyQmlrTHN3aUZfbzdaRDEwNkR1?oc=5",
+  "fonte": "IATA",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 10:25:39 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "mpa usgbc sign mou on ethanol as marine fuel": {
+  "titulo": "MPA, USGBC sign MoU on ethanol as marine fuel",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDIxd3NQQ21tUDFDaF9MZENMaG12TUl4eHFsQU9mOVpXWENrdHNzc1RKUkhJQ2dGcmF6cFhLNjQtenBHNVdiY2ZxUXd0WVRwNlJKRzJFZmlrazdIVjc4VGQyLWZjb01Sb3hUaTZzZ3FxemtjZ01KcnltNGVkRk5PTEJB?oc=5",
+  "fonte": "Port Technology",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 09:55:59 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "nmdpra launches 10 ethanolblended petrol trial": {
+  "titulo": "NMDPRA launches 10% ethanol-blended petrol trial",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4bmNNaklCTlNDazNZWGF0ajBhNXlnMDhzdXMwcXV5QzUwMnV5R2ZxQnI1WWpPNFdZYkgzZDdQalJJY2luS2k4dzNJcU5jWkFOckwtMDFZRlY5dGExU1pkVXlUU0ZhUzYyQW1OLV9LWC05VTdtajFSdXdZa0I?oc=5",
+  "fonte": "TheCable",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 09:10:09 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "sugar refined brazil price 8 dec 2026 eur 0511kg fob": {
+  "titulo": "Sugar Refined Brazil Price, 8 Dec 2026: EUR 0.511/kg FOB",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1JvdG9VTFVPa1UxeVZQWlo5V3A1MEE4OTd2MUtNRl96NWtFaVZWSVp4MU12SUp3ajh4akphdHE0bFlJUEdSNm85ZnRfV1liWlFJZWdMRDRzdWE0Q2tFczFSMTlnLXN0a2hFUFFkLTFMM3FEQjFYdWlDVWF4WlNwUGtZNGFLcUVySDUwa1JpYjU1X2c4WWkwcFFhRQ?oc=5",
+  "fonte": "CMB News",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 08:06:50 GMT",
+  "flag": "🇧🇷",
+  "pais": "Brasil",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "nigeria unveils e10 biofuel pilot to boost access to clean energy": {
+  "titulo": "Nigeria unveils E10 biofuel pilot to boost access to clean energy",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlRfQjllcGsxWk1naEttVEJ3VDVlalNBLTNseHZXaGhnczBtNHNxbTNUU3hZcVROcHc2OUlFVXl2ZjVIbWlTSUxsTkluVlRSaVZ1VnZ2ODFyQVZEXzF2X3g4MVpPd2RKcmRTVjVsSFNONkkxYkJmZmRSZTFMNzJvNjNZV0xWazc2eHNVbExrYU5rdG90STJXSDI3RWtkUENhVGRJSnlRRTdLZVRyWTdkNjJOVmF1VzdSU3c?oc=5",
+  "fonte": "Business News Nigeria",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 07:54:56 GMT",
+  "flag": "🇳🇬",
+  "pais": "Nigeria",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "avanço do etanol de milho e clima desafiam liderança da cana brasileira": {
+  "titulo": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGhfNTF2b0s5VDBOeFFLUV9rc25vU21qRGlSdXdOLWdPZ0JBd1UtOUwxd3Q3Q0JScjhXZWtkQkhlV3JJVmh3SEUzT0h6cFQwRV9PR3ZjblNDNVRlbnB1ZENDckNFWnpEUWladXEyTGZwX2xUS1NlNUF3aENULS1tbTl5LTVYRUUxLVQ1NFF0aGx0T3lkRnd1UWZrTHhOZC1XX0RWZU9YM2JqUQ?oc=5",
+  "fonte": "CNN Brasil",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 07:30:04 GMT",
+  "flag": "🇧🇷",
+  "pais": "Brasil",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "nigeria launches e10 petrol pilot to cut emissions reduce reliance on fossil fuels": {
+  "titulo": "Nigeria Launches E10 Petrol Pilot To Cut Emissions, Reduce Reliance On Fossil Fuels",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXdaS05nZlp3d3ZVWGp3WU9pMmE2cDE5MFdQeW1GOHpTOFItclMzNWh0dkdLMmRVZFBDQXlpcEl0QzJCVjF1aFlWbDVEYUhTX3FYMm0xbm5WS0hscm1TbjdnZjlHbTVNQ1JkTjN5ZXFaZmE3Q0dLTEQ2T1FKeGdqZ2g4cFBSRl93aDlfQUtQVkozTEpzMFJITU1lZklUZDF3SU5Zc0xNaw?oc=5",
+  "fonte": "Arise News",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 07:25:44 GMT",
+  "flag": "🇳🇬",
+  "pais": "Nigeria",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "singapore and us ethanol council to explore ethanol bunker trials": {
+  "titulo": "Singapore and US ethanol council to explore ethanol bunker trials",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFIxNHVLSWhYczlDZ0hNSFV0cGFJTDN0QnZIcldOeVl5cVFTRk1uSTRUQU82cXA1T2JPQWZWOXVXU1RTSnFsMUNub0ZXOG1Nbkd3cm9sR3BFM0xabHJiNFV3blJSWDRCLWYtTk4zYkFqdVplUnpqMlZ1ZmpHajBNY2I1ZzJBcUZLSGpCMU84bHNuXy1jRjJVMGJManh3Wm5sUmdz?oc=5",
+  "fonte": "https://www.engine.online/",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 06:45:55 GMT",
+  "flag": "🇸🇬",
+  "pais": "Singapura",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "interview with sanjeev kumar aircraft fuelling is a critical part of the turnaround cycle": {
+  "titulo": "Interview with Sanjeev Kumar: “Aircraft fuelling is a critical part of the turnaround cycle”",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3NvS2U2T1c1WDNnM3hUMDliLWpXNTJ0RDRxQVlJQ3BhU01jWGZRaWxtbXVKel9ub1l6U1ptRGFDNHpoVl9adXhGcUhCN3J2dWVhY0F2X2pDZFdqR2tKMmFRV0N5RUJ2NlQzb0diUnhYVEQ3OVgtZFNWd0dRb1hlVElIRk9HT0dZSGJxU2E3Ty14UC1yckUwUnBRRHU0aGRLT0oyZUxqbzllTDRUY3dCTTYxRkpRdjdmUTRsTmwzUTBtSHU2TEE0cXlpYXlZbmJBOEpJMS13?oc=5",
+  "fonte": "Indian Infrastructure Magazine",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 05:26:26 GMT",
+  "flag": "🇮🇳",
+  "pais": "India",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "imo talks make progress towards global shipping emissions deal industry groups say": {
+  "titulo": "IMO talks make progress towards global shipping emissions deal, industry groups say",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNkgwWFUxdzZPRFNBd0FnNWNDQTdvd2ZZU1NWMFJpMWRUOUJrVUVKZWR2RVlNQkZveDEtMm1SMGxGekdYanp0alFGd3ZHVmswLXVWV21qMnVmSGVIZ2lHOFY3d0ZwWXpHS0FXRFY3d0EwWWlzSTBVWXdTYlR4bG9FVlI2aVkzMm0xSk5rTWZmZ05wNE1KYlpHal9SZDlSbnlIbUgzN2o0aWNWRE1FOVhJbDh2dDl4N3hyVnc?oc=5",
+  "fonte": "Manifold Times",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 05:20:44 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "valero completes acquisition of lyb houston hub facility from lyondellbasell": {
+  "titulo": "Valero Completes Acquisition of LYB Houston Hub Facility from LyondellBasell",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWJNenFnY1lBbFpPZnY0MjN3ME5lQTFiUV9wNXZObjNCVDVoR1dFbTRxRGpqWkNiMnRzMS1KYjY3RmdvWnNsT0dzZXhWNkhXVFBLdExjTXNSWF9xYVZ4RmRrVmVJa05sYnktTE1uTXh6Q3pna25KYjFSSUpRWFpVZk4zQ3B5aGItcmFzcVZKSjlZQlFNRHUxclFiU0ppdnhfeWVlNXJNTGQxV21IeUgw?oc=5",
+  "fonte": "Machine Maker",
+  "cat": "blend",
+  "data": "Tue, 08 Dec 2026 04:33:42 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "mpa and usgbc explore development of ethanol as marine fuel": {
+  "titulo": "MPA and USGBC Explore Development of Ethanol as Marine Fuel",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbnpQSWxjYmVXbnZqVVdFYVRMdVF6dVlNcWtzMHA4U2NkSkpMYXM5WC0wemcxMHUxMnNpTlJMUDNQVXJUcjk0bXNPelpBNll5TTdBMUFOT3VGRmZEQVlvRHBXNG4zVW0tRUxGNFFxQUNySnJ6NzZPbDV3TUtLSXhaQ2pQTmRlM25DYk9Tc2dUbnBORjNGdklGWGVPX2V4VVlQMm1uQw?oc=5",
+  "fonte": "Ship & Bunker",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 03:51:27 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A MPA e a USGBC estão explorando o desenvolvimento do etanol como combustível marítimo.",
+  "visto_em": "2026-12-08"
+ },
+ "shipping carbon rule delay leaves asias yards and owners waiting until 2027 ecobusiness": {
+  "titulo": "Shipping carbon rule delay leaves Asia’s yards and owners waiting until 2027 - Eco-Business",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1R4a2dOTEowQXU5aW8zT2F2ay1qa2dlLVVsMnc5U0NTcEtrMXpObDFqT29ka2ZsUEdNMEhxMFI4Sl9qTWdCWllWZjJwbE9PV0VWTWdxMUs5dGxPd3VmbnktMU9nVU5jVzk5UDMzeUdPNk5zX25PYTZacXVPQVJnYUJVQlAwbVNQTjg0UVBsNE9scE9MTnlDa0hOS2g1cXEzc09Wd2lBOWhFSUd3bEhn?oc=5",
+  "fonte": "Eco-Business",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 02:30:50 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O atraso na regra de carbono para o setor de transporte marítimo deixa estaleiros e armadores da Ásia aguardando até 2027.",
+  "visto_em": "2026-12-08"
+ },
+ "imo delays vote on netzero framework approves emission factor for sugarcane ethanol": {
+  "titulo": "IMO delays vote on Net-Zero Framework, approves emission factor for sugarcane ethanol",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1dfWWN5QlRNcDJkbDhnRGZtMnB4VzNsbC05SGZGdm9HQmdEYjNucVk0SklNc1cwdlpGNWRzTGpHNjdiMHJwbWg2ZzU2UERsMlFLRnlPQTBWc09ORkgtVVFXQ3BrdGdaRHhkTmxXNUpleXhpMXd1SFVBXzdjbm41ZzNFaFpUbUFBVElfNGk3OXNibjVxbGhfVGZiakJEZ282eEZFcnVaUm9LRGxKN2p6NWRMclFBSlQxeFQzZWJB?oc=5",
+  "fonte": "Ethanol Producer Magazine",
+  "cat": "bio",
+  "data": "Tue, 08 Dec 2026 01:56:05 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A IMO adiou a votação sobre o Marco Líquido Zero, mas aprovou o fator de emissão para o etanol de cana-de-açúcar.",
+  "visto_em": "2026-12-08"
+ },
+ "air asia group to introduce carbon surcharge from 15th january 2027 economy class beyond ": {
+  "titulo": "Air Asia Group to introduce “Carbon Surcharge” from 15th January 2027 - Economy Class & Beyond -",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFJOZ1hiMG5jUXB6cjJsbGJ5aGx4eFpfOXFxSkN0Q1l1eXJCdGJqOUxVbTZQS3V3Q1VHY1NJVnFNakN1Mm1HZC05VGFoX2tscWt2amFCTkxHOXpveVU3Mm5aWUM5U1l4SW5zZmJtZzJrdGJTTVZHRDIzWWtwZWJwVE5VV1o4eHR5VDVublhqdVhhaFY4YnY0Zi1kbnVqVzZjQkU3d3czOFdoXy1WVGpaamZ2QTRoNVpmcGNSdy10V2RyTHU1?oc=5",
+  "fonte": "Economy Class & Beyond -",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 01:38:17 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O Grupo Air Asia planeja introduzir uma taxa de carbono a partir de 15 de janeiro de 2027.",
+  "visto_em": "2026-12-08"
+ },
+ "senate releases farm bill draft with e15 reap saf and biochar provisions": {
+  "titulo": "Senate releases Farm Bill draft with E15, REAP, SAF and biochar provisions",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1hMWFFlYklLQ0VMSkJHcG8yenE2LW9HRTVXVDZvOGJBekVOLWNDZHZYUkZLTE1rOXFndFBCdzBTSmM5YVVHa0FCUDMxRHR3Q1hNdWlPTjg2Y05RRzhwYjEwNHhvc1NGMW9jV3Z6ZTRzM3BWSFJEZzFvbFNGZW15QVBqblpwMzE3NEZFTjkwd0VFTDRjSkUwbmZXTzJmd3VMQXNWaC1kWWFobGQ0VkE?oc=5",
+  "fonte": "Biomass Magazine",
+  "cat": "saf",
+  "data": "Tue, 08 Dec 2026 01:05:23 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O Senado divulgou um rascunho do Farm Bill contendo provisões para E15, REAP, SAF e biocarvão.",
+  "visto_em": "2026-12-08"
+ },
+ "us biofuel credit prices fall after farm bill backs yearround e15 gasoline sales": {
+  "titulo": "US biofuel credit prices fall after farm bill backs year-round E15 gasoline sales",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTUY0a2padWdDSEVPWVdlTnN2dUJUQnJqSUY1QjZXckVXUEtlOUlhdXdsYnB3QUhoQ3hkdE5DOUdpR0h2SEJZZGp6Q0NPTkI1cjNoUF9NczgyWEJkMU80SWthWVVRbEU3QXNEZjFveG56WWY1ZzdZYlVXRUY5eURGOS1reWp2OGF3VGt3MDZ3Z0kyTDFEWXhkVHNkS1R5djIzVXR0Y0V2bjAwbTFQVlo4RzJRSjV2UGI2ZnNNLWFRaC1MVE1sa3c?oc=5",
+  "fonte": "Reuters",
+  "cat": "blend",
+  "data": "Mon, 07 Dec 2026 23:25:43 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "Os preços dos créditos de biocombustíveis nos Estados Unidos caíram após o Farm Bill apoiar as vendas de E15 durante o ano todo.",
+  "visto_em": "2026-12-08"
+ },
+ "gevo gevo stock still looks pricey despite its 68 slide": {
+  "titulo": "Gevo (GEVO) Stock Still Looks Pricey Despite Its 68% Slide",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXpPNU1jNXdEa2FNZXAxVHNhdXRnTGFsVHdnTE9WUDZLVldwdVpPSS1obmoxbDJTZnJER2duaWp5X1NxOTJaZlUtVG0yek0zNDI2MHlOTUZCNDNKMEFkczRySTk1UTdydHphNXRuU014TWNmLXRxdGxoaVJjNUxYNWlKX0FVTGY2VEd6NmRac21FSnYxZGRtVmZCU3B4WDFLZFlXejRJemhCbjloS09MZll3djdybzTSAbwBQVVfeXFMUDJrTm84a1dMNy0yU3lXMkZaN2FkRF9oTzdjMHY5TXc3dXhXOW5PY3o1NVdjX2pRTlM0Z2x0c3A5UEQzTTM3a3NFNUhOdU1QWThqWmNyczh5N3lvNk16RXRaRVBxcHJLX3EyME5wOEEyQ00zS3doVmhnTU96Si1Zc2ZyNE5EYVE3emRNVnB5d3pTOGdncXpNMDBkYzVjbTk5bFFKczBIWEc4SmtsQ1VoSEEtLVhjR1J5YWlySDk?oc=5",
+  "fonte": "Simply Wall St",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 23:16:12 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "As ações da Gevo continuam parecendo caras apesar de uma queda de 68%.",
+  "visto_em": "2026-12-08"
+ },
+ "oceanpact cbo ready to convert offshore vessel to operate on ethanol": {
+  "titulo": "OceanPact CBO ready to convert offshore vessel to operate on ethanol",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURvOHhxYzhoZzNLUWFtNlpTSmxTZ090emRKcFpldk9SODI4ajV5SDhmWlh0YlZpVVVucmJhby0yUTBZSzdsV0dVMDA0bEtLUjVIUFNzblltdmVVNG0ySVZwVklwT2FDaWlMdEZ1UEVXYjUyX0tFbnkxQl85d0VqUzdsZEFQYnJ4UnYzTW1jeTl4QmQxbzZVclVPSnNqaXQ0eDI0Ums2WkkyS0ZNR2c?oc=5",
+  "fonte": "www.rivieramm.com",
+  "cat": "bio",
+  "data": "Mon, 07 Dec 2026 23:11:59 GMT",
+  "flag": "🇧🇷",
+  "pais": "Brasil",
+  "resumo": "A OceanPact CBO está pronta para converter uma embarcação offshore para operar com etanol.",
+  "visto_em": "2026-12-08"
+ },
+ "washington to launch rulemaking to incorporate saf provisions into cfs regulations": {
+  "titulo": "Washington to launch rulemaking to incorporate SAF provisions into CFS regulations",
+  "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPdWZUM25HRnB4NzhjVzlpZ1p0UFhEWUtCNWJsSXhCNW1ZVDloWGw2WjA5NUZIbm1BN3JUdkRtNV9NU3hzMWtXTUlTNExNSW5Vdmp2dUx1cmJhdkNzR3Nia0lUd0EySW9IV18wb3NkVzdudTRFNVVuMnA4dGVCazY1ZjV4blE0RGc1YlFIQm9xWkE3aDZPdjZ4blhobFBqT2NiVGJuaXdKejc5Wjk3eGx5VlFSYjg4OF80QldXTnNjM0t1X2N6TU9feGlVREhPZVUzbFRra3otUlh4MnVHeWp1Z2lWRzVVck5hRnpGdi1XWGZNcDFRbzVJbDg2ckdjdXUyU1lQNGFwWVpuRFBZX2NPTUFkcWJJMk5YWVN6VGViLUdHRGNSZFB1ckRhT1p3QQ?oc=5",
+  "fonte": "Biomass Magazine",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 20:52:17 GMT",
+  "flag": "🇺🇸",
+  "pais": "EUA",
+  "resumo": "Washington vai lançar um processo de regulamentação para incorporar provisões de SAF nas regulamentações do CFS.",
+  "visto_em": "2026-12-08"
+ },
+ "us grains bioproducts council signs mou with singapore officials to advance us ethanol as marine fuel": {
+  "titulo": "U.S. Grains & BioProducts Council signs MOU with Singapore officials to advance U.S. ethanol as marine fuel",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMFU5RzJWanc0Y1d6VE5mLVdVTy1VWDU4Y3ZmQ1FDdmNSeTRaUlRtTlczbTdIc1RsREQ1R2lQRmZtaFMyZ25kRkNYa0ZwOURicS1ZNEtMNDVvS3NjTFdHUkZKWUJJZVRqczcwajA5emlOMHIzQV9UdnNOcXBlX0tHVWVsV0RJWU5jVkxsM3NtVjZIbGZFWDhRSkJISTZJUXdBRm1fOTgwZ29uVm5GSUdhMkR1a05lVGNqc29lMWpkbVFnOUN1N0hvS2RaV2U?oc=5",
+  "fonte": "The Mighty 790 KFGO",
+  "cat": "bio",
+  "data": "Mon, 07 Dec 2026 20:30:40 GMT",
+  "flag": "🇺🇸",
+  "pais": "EUA",
+  "resumo": "O U.S. Grains & BioProducts Council assinou um memorando de entendimento com autoridades de Singapura para promover o etanol dos Estados Unidos como combustível marítimo. A iniciativa busca avançar no uso do etanol no setor de transporte marítimo.",
+  "visto_em": "2026-12-08"
+ },
+ "gevo nasdaqgevo benefits from updated clean fuel credit recognition": {
+  "titulo": "Gevo (NASDAQ:GEVO) Benefits From Updated Clean Fuel Credit Recognition",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHJtT2ZtcUhKYW1ETmZuT1M4bmxPcGJOYkctemp3RzZzWjFVeDllMFM3WmVMOVBqQXNSeTZnc0VVUHlFNXE5WnRSdlBEalZWQWpiQ0IzeklULWhEdEFqc2tyV3lJeFBtQUZmRXRqZ2d0TVp3MDIyV0JfZXhWTnh5aV82bUswUTN1UVhwSDRyMDV0WjNpZlZrVFU4UGhDaWVWcXRRZm9HVHVvRjFv?oc=5",
+  "fonte": "Kalkine Media",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 19:27:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A empresa Gevo (NASDAQ:GEVO) obteve benefícios decorrentes de um reconhecimento atualizado de crédito de combustível limpo.",
+  "visto_em": "2026-12-08"
+ },
+ "e10 petrol at 1080 4 things nigerias ethanol pilot means for you brand spur": {
+  "titulo": "E10 Petrol at ₦1,080: 4 Things Nigeria's Ethanol Pilot Means for You - Brand Spur",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuSDVONEpmeWhUM0V0LWVneVhTSnZpYzAyZHlFZFZNdVdkc3pVZUM4aWFvVnN6M3c5ZjV2SXV1em1pTnRtX2xweVRYNHVJcVF4VWRJSk9Nanhld3pScy1PV1lNNlduS25ITnoxUdIBckFVX3lxTE8yLThOSUtNOTEzTlU1bmxIRkdmWFdIcmNhQUs5dkE5T0pVXy1COWc2cWt3Q3NNZVYwN0V1OFk5LWNiS1c3MWt5VHFqZ0ctaEQ0eTFRMTNIcHJWSk1BaXdjSDVxUXFZaDlNdHM2aEZMZGJWUQ?oc=5",
+  "fonte": "Brand Spur",
+  "cat": "blend",
+  "data": "Mon, 07 Dec 2026 18:03:34 GMT",
+  "flag": "🇳🇬",
+  "pais": "Nigeria",
+  "resumo": "O projeto-piloto de E10 introduziu gasolina misturada com etanol a ₦1,080, gerando implicações práticas para o mercado e para os consumidores.",
+  "visto_em": "2026-12-08"
+ },
+ "moeve and world2fly demonstrate renewable synthetic fuel for flight": {
+  "titulo": "Moeve and World2Fly Demonstrate Renewable Synthetic Fuel for Flight",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRjIzODVmSXZEUTM2anZTZFByYVpoMFZhMGZ4Q2Npd1hlUjY5MWctSjBkbkZaTUtYcDJ4MFYzNWlJSnJiS2lQRmdvLWdnQWROUUl6b1FoY2JGSnlHZ1pZMUE2QzFGWjRwUnVGeTlRQ3lEUFdKWDY5cE5GODJYcXdhX0tiSXBRV29sOTlzNVFnYm9PaW5ZR1otUHI1eHpYYTdzb0czWmRYVUNnWlQ2WXpqRDVGSjU?oc=5",
+  "fonte": "Renewable Energy Magazine",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 16:10:31 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "Moeve e World2Fly realizaram uma demonstração de combustível sintético renovável para voos.",
+  "visto_em": "2026-12-08"
+ },
+ "airasia adds carbon surcharge to international flights": {
+  "titulo": "AirAsia adds carbon surcharge to international flights",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkU1b3FaZDN3LWtTUG9RYmdwNUZiLWtzUXFid1p2eFVYd3VvZDhyU1p4UGZMZjdoXzAzbEdOVFRaZ21TWUduc2FjZElYcWNlang2NURGeklUMmxMM0ZFb2ZqcXJsbGk2YnE3ZURFcmpNVTNhdHhNekdnbnlJdDVaLTdhS1RESTljSWc?oc=5",
+  "fonte": "TravelMole",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 15:30:40 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A AirAsia adicionou uma taxa de carbono aos voos internacionais.",
+  "visto_em": "2026-12-08"
+ },
+ "airasia sets carbon fee on intl tickets ahead of corsias mandatory phase": {
+  "titulo": "AirAsia Sets Carbon Fee On Intl Tickets Ahead Of CORSIA’s Mandatory Phase",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXlnVTEzYTRYQzNsOEE5aF9ublhUdTdLSWJUdUpIczY5MjIxSTA3c1lvVVh0QTRBMTBlYXdJSWtiUkpPLVBjRWl6eHlYYmpaYjJYZU5BVWJwLVVnRUxTVWxWTFF6T2pZRDFnUWFvSlBZT2RtY2ozUnIwVFBIRmNtbkh1SWRkamp3ZXNwdmZmOWVTeVloa2pxdEtrZjNaVDg?oc=5",
+  "fonte": "Carbon Herald",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 13:03:20 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A AirAsia definiu uma taxa de carbono em passagens internacionais antes da fase obrigatória do CORSIA.",
+  "visto_em": "2026-12-08"
+ },
+ "e85 fuel launched at 8212 per litre price benefits and vehicle compatibility explained": {
+  "titulo": "E85 Fuel Launched at ₹82.12 Per Litre: Price, Benefits and Vehicle Compatibility Explained",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWgyVS1ndXkxN1QyWVdaWkJSSVhiUXU4d0xvYkF0U0Q1ZzN6NkdSMWIxTkVTX2kxYlAxVjFxa0Jrbi1EMV9hNG1PVmlNWk45NzZHWUJtemNqeXN3TmxPOGZZR0NkaFQxS0pneEM1czNmeS1PRHU4aE1PVlA0cG5mVzJ6MEx4aUFkRzFJMW0yTGI4V0xyR1pyU2JueDVSaTIydU51dXJtdjdUNWhWZVUtTFpFQjYxSjYtSldrTXlR?oc=5",
+  "fonte": "PUNE PULSE",
+  "cat": "blend",
+  "data": "Mon, 07 Dec 2026 09:36:14 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O combustível E85 foi lançado a ₹82,12 por litro, com preço, benefícios e compatibilidade de veículos explicados.",
+  "visto_em": "2026-12-08"
+ },
+ "10 clean fuel organisations ask eu ministers to use the ets revision to boost europes efuel market": {
+  "titulo": "10+ clean fuel organisations ask EU ministers to use the ETS revision to boost Europe's e-fuel market",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc3pGOWR2VkxVcGhISUhpWHB4Wll2ZjMweGFkRkUxZlJ1Zm5fUTl5TFBvWFhjMVIxRU83SGpYcFJRNVJIaUI4SEw0M3RKZUsxeGFyeWNZRG4wWmpRWTNld04zcUZydVBrRVBuY29iQ3JpdUhoTkFsSVV0WU9HaWc2dTE1aWh5V0VVZ2pMc3ZhY0lBLVJfcmotV1hNZW40MUhkVFFXRjJodi16SmY0bVFLcnJaUnpDY29TQkNORjFHM1dISHh1dm41WC1wWmp5QWg5V1ZoMWxrdGxFZGtTNFE?oc=5",
+  "fonte": "Transport & Environment",
+  "cat": "saf",
+  "data": "Mon, 07 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "Mais de 10 organizações de combustíveis limpos solicitaram aos ministros da União Europeia que utilizem a revisão do ETS para impulsionar o mercado europeu de e-combustíveis.",
+  "visto_em": "2026-12-08"
+ },
+ "indias e20 journey why flexfuel vehicles are the next step": {
+  "titulo": "India’s E20 Journey: Why Flex-Fuel Vehicles Are the Next Step",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMEcwRENOLVprZVpkSGdNclg1aHNxbTZOV1lCNkxqSU9DX3pqcmpuY2NUS0tKMjE2NmFRYzNyVWVWRlhnaUdOajRtcEVySG5mbmhjTnU1RzRqYXZVeXVidWtVSXBoTjdRcU9aT2wybjY1QmZaTlUwYWJ6bjd6aWVOeWd1UGE1eUt1aGkwWVo2Wm9qQzdsdGFabVZ5NVA4MHpRdUdfNDFNNkNjTnhiclpzRG51MGVTeWNKajUxZGZ0NmhiODlHcWpVQlJCcDNUTlIyWlFR?oc=5",
+  "fonte": "Autocar Professional",
+  "cat": "blend",
+  "data": "Sun, 06 Dec 2026 12:49:09 GMT",
+  "flag": "🇮🇳",
+  "pais": "India",
+  "resumo": "A jornada E20 da Índia aponta os veículos flex como o próximo passo.",
+  "visto_em": "2026-12-08"
+ },
+ "india doesnt need americas corn": {
+  "titulo": "India Doesn’t Need America’s Corn",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ084cFBxYlh3dGRvblF5V2E2TlJfUTUzcXVaS09qdFFyenROcUFEQWs5b0xlcGpNUm9lZ2VWY2xKLVRmbDh4V0pWdUthdVhmV1M2R093R1h4V0VtdVB5RE5Pa1JXUzhpN3pkQXZYcjFvX2hKMkJ4aloteXpYNGgteWxzWFdUX3PSAYwBQVVfeXFMTUxjc2Y1TVlaekthaDdqLUt0eGRSVjJWWkxyVm1KT3dBZ280ZU5OTUUyQnZsVEZFOHdhYUJxdml0UjJWTWhKUVY4QTcyY0tBSUlPZ3FUV3hTZ25LRmV1MFM0WXZrRFFQNVJ5MmVBcC1NTC1ZV1ZncDZUXzMtSnJUb2Z3M0RHZGxnYnNYcXY?oc=5",
+  "fonte": "TheWire.in",
+  "cat": "saf",
+  "data": "Sat, 05 Dec 2026 08:00:13 GMT",
+  "flag": "🇮🇳",
+  "pais": "India",
+  "resumo": "A Índia afirmou que não precisa do milho americano.",
+  "visto_em": "2026-12-08"
+ },
+ "imo net zero plans delayed compliance debates reopened": {
+  "titulo": "IMO net zero plans delayed, compliance debates reopened",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDlDME4yTktkbHBRUXpZdWFNajRPcWxVdkdUcTBHNXVCUUZlRjJ5M19OeGVoNkRWZXZSVnpSNUppbndDQXNJRDhTQmhpd3JlSlBwTXR1XzM1ZklLMW5jTGZZbWNUQWZ6TFFndmphdFJTMmRqNU5LS0ZPRENFSlVzcWZuVkFhWWFHTnBMMXJzWXNvRkhYVFhaQkI2SldSb3BfRC1vVmg5anEzU0JQX0ZUU2xEVkU3V3hiV3Q1a3pvalcwZW4tcG8xMQ?oc=5",
+  "fonte": "Argus Media",
+  "cat": "bio",
+  "data": "Fri, 04 Dec 2026 17:35:03 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "",
+  "visto_em": "2026-12-08"
+ },
+ "european ethanol t2 moves up with paper": {
+  "titulo": "European ethanol: T2 moves up with paper",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDgzT1pDUXRYekloUnlYdGNEd2JkRlZxYkJIMzAxTEN3MWJvS2FHMVUtcFBMbDVjQk9ZX1kzbklIRzJjMEdEMk5iMmVLSC0wVlQtYVEzeXFvXzBKSk1abHppX2JmbUJCUWdFRWtTaDZtWHlKUW40U2tpbWdMX1Jobmp3YU5iTlFYYmZXZGRicGhSY0FITkE?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "bio",
+  "data": "Fri, 04 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O etanol europeu registrou alta no mercado físico T2 em conjunto com o mercado de papel.",
+  "visto_em": "2026-12-08"
+ },
+ "eneos awards epc contract to jgc for japans largest saf refinery": {
+  "titulo": "Eneos awards EPC contract to JGC for Japan's largest SAF refinery",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTBCY0lqUkM5Y2ZLRnN6VWJZX2pmUVdkZnhYZnRPeGdrSWUyNmJkcDN1ZURqVF9mNm1fT0l0QzRjSW5GVTZ4bGVoVlh3djAzbjNHVWE3TGF5c2IxYldlWU40b2RGR0tCT2ZqUTB6NTJjc2JYTXRReVFqV00tR3gwSmkwWE1qQ3FQQXduU2t1SUtGZjNiaXk4cEU3ZlhoVW1QVDJ1eFJHNjlVTEd0Tm5kVkxyank4NUg5?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "saf",
+  "data": "Fri, 04 Dec 2026 08:00:00 GMT",
+  "flag": "🇯🇵",
+  "pais": "Japao",
+  "resumo": "A Eneos concedeu um contrato de engenharia, aquisição e construção (EPC) à JGC para a construção da maior refinaria de SAF do Japão.",
+  "visto_em": "2026-12-08"
+ },
+ "verbio urges eu to recognise biocng and biolng in truck co2 standards": {
+  "titulo": "Verbio urges EU to recognise bio-CNG and bio-LNG in truck CO2 standards",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXhpNlVobnUtMHR0WkthUVhwS1g0eEprUUd5SHJfN1pYUWVNQjhfZlRtRWlxNTJiVFNBWDFYWGVqRVNyUUV1blJYa3VFRW1GSXo4Z0pVaXdiSWp4V3cyZHllSU1SbFBrZFRQeXM5UXBGd1dieV9wREVWa1JOcWJia1MydzFrUm1COGJpbkJHeVpWYWF2YkczS1dlYkNtazRla1JTaVhuVjg4Y3JIUk1iMmRtUm5SbTVUMUFLY2swNW0?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "saf",
+  "data": "Fri, 04 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A Verbio instou a União Europeia a reconhecer o bio-GNV e o bio-GNL nos padrões de CO2 para caminhões.",
+  "visto_em": "2026-12-08"
+ },
+ "european ethanol cash price down with paper amid thin liquidity": {
+  "titulo": "European ethanol: Cash price down with paper amid thin liquidity",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGp5RU54eF9jZGg0UFE3MkJIN1Q2XzNUZjRiX1lnbUYwTE56OER0RTd4dlBHS3I5U0dzdWxpWnQ5cDVZdE1XeTZMY3dleDNBemotM0o0cG8tSG1IVndCUmJNeTI3Z0xPdDgxU1hMN2dSZjhzbGQxQ2xlbXpxOFdvNzNkbWRZWlAyX01DQ3JWUnV3d0lwR0pJVnBmczVadThCYjEtX0tGeFJFa2lCdm1YZkFxRDVSQQ?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "bio",
+  "data": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "O preço à vista (cash) do etanol europeu registrou queda junto com o mercado de papel, em um cenário de baixa liquidez.",
+  "visto_em": "2026-12-08"
+ },
+ "3tentos pushes back construction of corn ethanol plant to 2028": {
+  "titulo": "3Tentos pushes back construction of corn ethanol plant to 2028",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGpjbjRHaGxUTmRZT0k3MjBTWl9UOThwbng4WHdXUXQ3bXRwYTJ6aGd3Yl9KNmZlNEZDdkRSWnYzaWNvUk5mZ3M4MC12X0xkQTVfdlhHdmZRLWc5LU5ySnJpVVdob1dFRDBFdzgza1ZWX3BiX1Jtc1JVNEY3UlN4eWVxbXNzZ0tpMDZxSWJLUm1yZW9wVXk2VWdzQzMwT0VRbnd1blVSVDNUU1dvRUhxaVd0SU4?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "bio",
+  "data": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A 3Tentos adiou a construção de sua planta de etanol de milho para o ano de 2028.",
+  "visto_em": "2026-12-08"
+ },
+ "raizen to consolidate 2g ethanol production at single plant": {
+  "titulo": "Raizen to consolidate 2G ethanol production at single plant",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTZKdml3N05PbmZZY3Z2SGlsM3I4UFpQZXl5SUd4WE5IamZGVmM1LWtrM2VxNjMtbm1UX0U0OEhwcFR1ZGJiRDhsRkloWnBaanI2ajRKMFZPalg0WC1DdFdaRHk3cFYxUUhMbnJ1ZzJhOWpKZ0JQWDJtVVZBemRZMjlaVy1wNm5oVWZvWE5RblpVd2liUEk1MkwwRTZvYk8ybXFFRUlvOW5vOUF2ZXJlTQ?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "bio",
+  "data": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "flag": "🇧🇷",
+  "pais": "Brasil",
+  "resumo": "A Raízen decidiu consolidar a sua produção de etanol de segunda geração (2G) em uma única planta.",
+  "visto_em": "2026-12-08"
+ },
+ "argentine biofuel bill advances through committee reports": {
+  "titulo": "Argentine biofuel bill advances through committee: reports",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXdzY05waC1QdmwzbEZGVDZkV19sWnExMHNERmlDVDNXOW8tQmlJNF9hbTlTVFNtQkdZMVo2WkY1UXdkQWtKVXp6ZUFWUGp6eXdsSTNQdE9ibVU4Rm0tOXVUeUx1bVhHMGR4cmRLazlFeXlEV3BDUHJmRUs3cklhYkNYcWNvSmlUX3VYOVR5TTlpMkNuaG9hSk52ZFg2RGREbTNxanBPQ2dEVUVUV0E?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "blend",
+  "data": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "Um projeto de lei sobre biocombustíveis na Argentina avançou através de comissão, de acordo com relatos.",
+  "visto_em": "2026-12-08"
+ },
+ "eu approves 21bn esaf support scheme": {
+  "titulo": "EU approves €2.1bn e-SAF support scheme",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzBmREhObFRXWDhuUTdoRnktWTNGUGpMN3R3a1RZR1I2NmxFTnYySkZvQjdYZXhjY1NjcDZlWTItRXRPaTZGVDktaWJUQTQ0RzVEZDN4Y0x6MU5nSl96Yi1paFhRX2o2RnFMOVJuOFgwYzRLTEl4QzFHX3c2SEo1QTZKWV9FT2J6SENzX2lfNmlfN25E?oc=5",
+  "fonte": "Quantum Commodity Intelligence",
+  "cat": "saf",
+  "data": "Thu, 03 Dec 2026 08:00:00 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A União Europeia aprovou um esquema de apoio de 2,1 bilhões de euros voltado para o e-SAF.",
+  "visto_em": "2026-12-08"
+ },
+ "com plano de us 3 bilhões acelen ampliará produção de diesel em 150 na bahia": {
+  "titulo": "Com plano de US$ 3 bilhões, Acelen ampliará produção de diesel em 150% na Bahia",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTRZV3BjN2hFWFUySnV3N09OdjZ0SVl1UUcwX0pQRUZkTllhNW9Yb0xsSHJGVVM0b2ZZYkhBVnEtOHQzRTJtd1U3cW9rMm1fcXczREVPaEdicFFmMDRTaVVsMUstQzREY1NkX2FDLWhSQUdKSS1CSEQtTnB4azc4Q2RpWG53Q3dOd0wyVHJYN2QzanhaUWRZWTc1Uy05Mk5FODFQOXJ1b3M?oc=5",
+  "fonte": "NovaCana",
+  "cat": "saf",
+  "data": "Wed, 02 Dec 2026 14:21:25 GMT",
+  "flag": "🌐",
+  "pais": "Global",
+  "resumo": "A Acelen anunciou um plano de US$ 3 bilhões para ampliar em 150% a produção de diesel na Bahia.",
+  "visto_em": "2026-12-08"
  }
 }
