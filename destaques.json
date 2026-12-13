@@ -2,18 +2,18 @@
  "semana": "2026-S50",
  "temas": {
   "saf": {
-   "texto": "A Petrobras desenvolveu um processo para converter resíduos de etanol de milho em combustível de aviação, conquistando um prêmio da ANP e planejando a expansão da tecnologia para mais três refinarias. Enquanto isso, o estado de Washington implementou oficialmente seu crédito tributário para o SAF, e a IATA projeta que a produção do setor crescerá em 2027, embora permaneça abaixo de seu potencial devido aos custos elevados e à restrição de suporte global. Para quem vende etanol, o avanço tecnológico na rota AtJ reforça as perspectivas de demanda futura para o biocombustível na aviação.",
-   "atualizado": "12/12",
+   "texto": "O estado de Washington implementou oficialmente o seu crédito tributário para combustível sustentável de aviação (SAF), enquanto a Petrobras realizou a venda do seu primeiro lote de SAF produzido com óleo de soja da Bunge certificado pelo CORSIA. Em paralelo, dados da EIA revelaram que um quinto da produção estadunidense de diesel renovável e SAF foi destinado à exportação no segundo semestre de 2025, e a IATA apontou que as plantas do setor operam abaixo de um terço da capacidade. Para quem vende etanol, o avanço nas rotas produtivas e nos marcos regulatórios fortalece o horizonte de demanda para os biocombustíveis na aviação.",
+   "atualizado": "13/12",
    "desde": "07/12"
   },
   "bio": {
-   "texto": "O Porto de Santos oficializou as regras para o abastecimento marítimo (bunkering) de navios com etanol, impulsionando iniciativas para ofertar o biocombustível brasileiro ao mercado europeu. Para viabilizar a operação com menor pegada ambiental, a Copersucar passou a utilizar caminhões movidos a biometano no transporte do produto até o porto, alcançando uma redução expressiva nas emissões da atividade. Para os produtores de etanol, o movimento consolida infraestruturas portuárias estratégicas para o atendimento à frota naval internacional.",
-   "atualizado": "12/12",
+   "texto": "O Porto de Santos oficializou as regras regulatórias para as operações de abastecimento marítimo de navios (bunkering) com etanol, viabilizando o biocombustível para centenas de embarcações porta-contêineres equipadas para operar com metanol. Para apoiar essa nova rota logística com menor pegada ambiental, a Copersucar iniciou o transporte terrestre do produto utilizando caminhões movidos a biometano, alcançando uma redução expressiva nas emissões da operação. Para quem vende etanol, a estruturação de hubs portuários consolida canais diretos para o atendimento à frota naval internacional.",
+   "atualizado": "13/12",
    "desde": "07/12"
   },
   "blend": {
-   "texto": "A Câmara dos Deputados norte-americana avançou com uma proposta no Farm Bill para autorizar a venda da mistura E15 de etanol na gasolina durante todo o ano, apesar da resistência de refinarias e de grupos conservadores. Na Indonésia, o país manteve a meta de adotar a mistura E10 a partir de 2027, enquanto a Nigéria deu andamento ao seu projeto-piloto de E10 comercializado a N1.080 por litro. Para quem vende etanol, a expansão e o debate em torno de mandatos de mistura em diferentes geografias fortalecem importantes canais de escoamento para o biocombustível.",
-   "atualizado": "12/12",
+   "texto": "A Câmara dos Estados Unidos aprovou o projeto de lei agrícola (Farm Bill) contendo a proposta para autorizar a comercialização da mistura E15 de etanol na gasolina durante todo o ano, apesar da resistência de grupos conservadores. No Brasil, o governo oficializou a prorrogação da desoneração de impostos federais sobre a gasolina e o etanol até dezembro de 2026. Na Europa, embaixadores da União Europeia ainda divergem sobre a inclusão de biocombustíveis como tecnologias de emissão zero nas metas de CO2 para veículos. Para quem vende etanol, a consolidação de mandatos e a desoneração fiscal ajudam a preservar importantes patamares de consumo no mercado interno e externo.",
+   "atualizado": "13/12",
    "desde": "07/12"
   }
  }
