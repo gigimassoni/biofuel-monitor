@@ -1,20 +1,8 @@
 {
- "semana": "2026-S51",
+ "semana": "2026-S52",
  "temas": {
-  "saf": {
-   "texto": "A Comissão Europeia abriu consulta sobre a revisão direcionada do ReFuelEU Aviation e avalia estudos de book-and-claim, enquanto o Reino Unido reduziu em 75% as metas de SAF avançado. Na Índia, a Air India realizou seu primeiro voo comercial internacional utilizando SAF produzido domesticamente pela Indian Oil, e o país planeja lançar uma nova proposta de política de SAF para consulta pública até 15 de fevereiro. Para quem vende etanol, a expansão de rotas produtivas na Ásia reforça a demanda global, embora haja ajustes regulatórios divergentes entre mercados maduros.",
-   "atualizado": "20/12",
-   "desde": "15/12"
-  },
-  "bio": {
-   "texto": "A Alfa Laval passou a oferecer soluções preparadas para etanol visando maior flexibilidade de combustíveis a bordo, enquanto em Singapura as vendas de biobunker saltaram 55% em novembro. Na frente regulatória, 87% dos navios utilizaram o sistema de pooling do regulamento FuelEU Maritime no primeiro ano de conformidade, e a Organização Marítima Internacional (IMO) manteve discussões divididas em torno de seu Net-Zero Framework. Para quem vende etanol, a consolidação de soluções técnicas e a forte demanda asiática consolidam a competitividade do produto no setor marítimo.",
-   "atualizado": "20/12",
-   "desde": "15/12"
-  },
-  "blend": {
-   "texto": "O Senado dos Estados Unidos aprovou o Farm Bill de cinco anos, que autoriza permanentemente as vendas da mistura E15 durante todo o ano. Na Índia, o governo manteve por ora o mandato de mistura de 20% de etanol na gasolina, ao mesmo tempo em que o país introduziu normas CAFE mais rigorosas para veículos de passageiros com vigência prevista a partir de abril de 2027. Para quem vende etanol, a consolidação regulatória nos EUA e a manutenção dos mandatos na Índia garantem a sustentabilidade da demanda por biocombustíveis.",
-   "atualizado": "20/12",
-   "desde": "15/12"
-  }
+  "saf": {},
+  "bio": {},
+  "blend": {}
  }
 }
