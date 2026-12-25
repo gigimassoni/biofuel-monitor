@@ -1,8 +1,20 @@
 {
  "semana": "2026-S52",
  "temas": {
-  "saf": {},
-  "bio": {},
-  "blend": {}
+  "saf": {
+   "texto": "O cenário para o SAF no Brasil permanece desafiador, com menos de 40% da capacidade anunciada para 2037 respaldada por decisões de investimento e mais de 60% do pipeline sob incerteza. Globalmente, a DHL expandiu acordos para garantir 500.000 toneladas métricas de SAF da Índia, enquanto a União Europeia iniciou a revisão de suas regras para o setor. Para quem vende etanol, a EPE projeta uma demanda de até 4,2 bilhões de litros do biocombustível para produção de SAF até 2036, sinalizando um mercado de longo prazo em estruturação.",
+   "atualizado": "25/12",
+   "desde": "25/12"
+  },
+  "bio": {
+   "texto": "O desenvolvimento do biobunker enfrenta incertezas regulatórias após a IMO adiar a conclusão de seu arcabouço Net-Zero para 2027, mantendo investimentos verdes em compasso de espera. Apesar disso, o uso de amônia e metanol verde avança com novos projetos na Índia e na China. A volatilidade nos custos de matérias-primas, como observado na queda dos preços do B30-VLSFO em Roterdã, reforça a necessidade de monitoramento constante dos insumos para a competitividade do etanol como combustível marítimo.",
+   "atualizado": "25/12",
+   "desde": "25/12"
+  },
+  "blend": {
+   "texto": "Os Estados Unidos sancionaram uma lei agrícola de 1,4 trilhão de dólares que codifica a venda de E15 durante todo o ano, fortalecendo a demanda pelo biocombustível. Na Índia, o governo viabilizou regulamentações para veículos E85 e E100, enquanto a Maruti Suzuki apresentou o primeiro modelo flex-fuel capaz de rodar com 100% de etanol. Para o produtor, o aumento da mistura e a expansão de veículos flex representam um crescimento estrutural no consumo, apesar de debates técnicos sobre a eficiência energética em misturas elevadas.",
+   "atualizado": "25/12",
+   "desde": "25/12"
+  }
  }
 }
