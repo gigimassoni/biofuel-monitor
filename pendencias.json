@@ -97,6 +97,62 @@
    "noticia_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd21Nb2ZvWGl0RGdrcnRvWmN2QVBGcTdfQzVXRTFSY2M5MGViUVRJQ0JMYmdBNFlJNlc5YjZIWWFxeUFhLUJXcVlJTlFNTWhIQm1xODFIblFPLVpJTWVVV1RTWDhNWnF0X3hfb3FncXVpRXlUVDJ6cG9TVnpRdEtEcGY4b05BbjZhZGlQSWdzUGdtM1hCME9IU2pCLUVKQm9udEdHZEJ1RHVPWTZtZ1Jta01QWXRCWEhfZXdzN1Q0YUpuZUkzM1VJddIBzwFBVV95cUxPVWJ4RzJDZUNuVEc4S1Z4ckZSWFBjbEVTSVQ4NUIySEp4SzZXWUxkekxCN3gzbzR2bE13VTFOckk4N0VkM2F5QVlzS1MyQmRRclA2SkllZ1lDMUdiZGVNV1lJdWpOM29jWWtPcDRDTlZtbU9YcWthYjJVSlhtTFZuOFlfTU1zbmdjbXNqSklMZ0J1bzZLOS05bDVmUEVVYkgwdzRZU3hwN0l0YzRXXzdFMWpka2dFRHI4eWc3bEE5eFJZbmh2R0NQNFZSeV9DUEk?oc=5",
    "noticia_fonte": "The Hindu",
    "detectado_em": "27/10/2026"
+  },
+  {
+   "mapa": "blend",
+   "campo": "blend",
+   "id": "ARG",
+   "pais": "Argentina",
+   "pais_novo": false,
+   "atual": "E12",
+   "novo": "E15",
+   "justificativa": "A Argentina aprovou o aumento da mistura de etanol, superando o valor anterior de E12.",
+   "noticia_titulo": "Argentina aprova aumento da mistura de etanol e biodiesel e abre novas oportunidades para produtores de milho e cana",
+   "noticia_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd2Jxc2J4X2daMWl0UU9IZlpNUUdsWV9JUDBjZHZDaE44Zml0UU5faDl5VVUwbFpmZi1XQ1pBRG1faHRfdXFnUzVWekdqeHZ6Q0FGUXc0dDdwM3ZoSWFTUkxkaGcyNDRReGJkRjJtYzZzcm9sZThnQmozRVNNQWRSVGZpMklaSTQ5V3hXOEdEaEJGbjRGRUhZdFN3MHVCcnJWRXJMYUlOTjdmc0YzT3BmY1dFQXRiZUdDaWFZZHZMTk5QdjJtZkxlTmxCbDlicjkwQjQ5M2l6YTU4QjE2UkE?oc=5",
+   "noticia_fonte": "CompreRural",
+   "detectado_em": "28/12/2026"
+  },
+  {
+   "mapa": "blend",
+   "campo": "blend",
+   "id": "USA",
+   "pais": "EUA",
+   "pais_novo": false,
+   "atual": "E10 (E15 em expansão)",
+   "novo": "E15",
+   "justificativa": "A legislação federal tornou permanente a venda de E15 durante todo o ano, consolidando a transição do E10.",
+   "noticia_titulo": "Year-round E15 becomes federal law with Trump’s signature",
+   "noticia_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnY5UzkzWTlNdTAwYWJyZFBzX3dIQmduT3dINWZIMW9KU0EwM3lPeG14Zml0RFBuOUNLOXhDNXNDZmhDUTZZRFJBemE0RzF5MUlnSEVNWjJmUEttbXZBRm1ZYWZjSVg3TUlOVFFYVmhLcFAzRlVGZEptQk00V25NWC12NUhvUjFLV3BrVUlHaHFIaHFtWUNJRg?oc=5",
+   "noticia_fonte": "Ethanol Producer Magazine",
+   "detectado_em": "28/12/2026"
+  },
+  {
+   "mapa": "saf",
+   "campo": "meta2025",
+   "id": "KOR",
+   "pais": "Coreia do Sul",
+   "pais_novo": false,
+   "atual": "—",
+   "novo": "1%",
+   "justificativa": "O governo da Coreia do Sul estabeleceu mandato obrigatório de 1% de mistura de SAF para voos internacionais a partir do próximo ano (2026, considerando o contexto da notícia de 2025).",
+   "noticia_titulo": "South Korea to Mandate 1% SAF Blending in International Flight Fuel Starting Next Year, Rising to 3% by 2030",
+   "noticia_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xTDFPZnZMX1dabHdTS000Y0J0U0ZSckFLY011UXdPUEt0SDRUSEVMdFJQczEwWEtSMjVZakp1T3ZjV1psZU1Ca0kzUHlUSVlLcHQtUUlyYkQzZXhNVzFvY3BhSmZDcmZrY2lHQXc1SE5jSmk0c2c?oc=5",
+   "noticia_fonte": "BigGo Finance",
+   "detectado_em": "28/12/2026"
+  },
+  {
+   "mapa": "saf",
+   "campo": "meta2030",
+   "id": "KOR",
+   "pais": "Coreia do Sul",
+   "pais_novo": false,
+   "atual": "3-5%",
+   "novo": "3%",
+   "justificativa": "Notícias confirmam a definição do mandato de 3% de SAF para 2030 na Coreia do Sul.",
+   "noticia_titulo": "S. Korea sets 3% sustainable aviation fuel mandate for 2030",
+   "noticia_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tWFBUWXFfQlhXcHJLM2hPc001TTlFSzFBRUxsMXctZ0QyQzV4WFdac2x2SjVKMWNhdHpvUldKQklUdjlFLXU3bERMN29yNFRMMlcyR0I1elEwY2c?oc=5",
+   "noticia_fonte": "Aju Press",
+   "detectado_em": "28/12/2026"
   }
  ],
  "recusados": []
