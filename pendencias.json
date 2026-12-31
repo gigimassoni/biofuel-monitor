@@ -153,6 +153,20 @@
    "noticia_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tWFBUWXFfQlhXcHJLM2hPc001TTlFSzFBRUxsMXctZ0QyQzV4WFdac2x2SjVKMWNhdHpvUldKQklUdjlFLXU3bERMN29yNFRMMlcyR0I1elEwY2c?oc=5",
    "noticia_fonte": "Aju Press",
    "detectado_em": "28/12/2026"
+  },
+  {
+   "mapa": "saf",
+   "campo": "meta2040",
+   "id": "IND",
+   "pais": "India",
+   "pais_novo": false,
+   "atual": "—",
+   "novo": "20%",
+   "justificativa": "Proposta oficial de mandato de 20% para voos internacionais até 2040.",
+   "noticia_titulo": "India proposes phased SAF blending targets, aims for 20% in international aviation by 2040",
+   "noticia_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbDM1dkRCa0JqWHZZMUlqOWZxc250cDJ0Z2NZOFRHcVVGUDk2RlNJRk4xT3Q0R1hQVUJyWFM0NFdSWE4wWGRicjFtd0RNTDFaV2M3VVpoU0RjVkRCX0dLZlc5ZXRob3dYZnRQdFd3cTZ4Sm1kTmxIVnVzbXhrWFRncDZQYlpGVEtsWGZYQ2xpakZ1OVV2Vk0xZWZpVXVyZGlDX2FyaVFTckUxN2phRlYwXzl4Si1kQ28?oc=5",
+   "noticia_fonte": "BioEnergy Times",
+   "detectado_em": "31/12/2026"
   }
  ],
  "recusados": []
