@@ -167,6 +167,20 @@
    "noticia_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbDM1dkRCa0JqWHZZMUlqOWZxc250cDJ0Z2NZOFRHcVVGUDk2RlNJRk4xT3Q0R1hQVUJyWFM0NFdSWE4wWGRicjFtd0RNTDFaV2M3VVpoU0RjVkRCX0dLZlc5ZXRob3dYZnRQdFd3cTZ4Sm1kTmxIVnVzbXhrWFRncDZQYlpGVEtsWGZYQ2xpakZ1OVV2Vk0xZWZpVXVyZGlDX2FyaVFTckUxN2phRlYwXzl4Si1kQ28?oc=5",
    "noticia_fonte": "BioEnergy Times",
    "detectado_em": "31/12/2026"
+  },
+  {
+   "mapa": "saf",
+   "campo": "meta2030",
+   "id": "IND",
+   "pais": "India",
+   "pais_novo": false,
+   "atual": "5%",
+   "novo": "1%",
+   "justificativa": "A India propôs projeto de mandato de SAF iniciando com 1% em 2027 e subindo para 20% em 2040, o que altera as projeções anteriores para a década.",
+   "noticia_titulo": "Govt Unveils Draft SAF Framework, Proposes 1% Blending In 2027, 20% By 2040",
+   "noticia_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjFpTmIwVlNaZ3U2XzgzcV9hVzJ5U1JKUzV6T2l3UV9Kel9XM3liUGVHOE11TVV6VlNDYnBfZnItMTBpdXRLSjRIVXFkMFVPVjc1T2I2R2UxVUFyblVPQkVmT3RyMHdHWkZSZ1lGdXFFR2ZFM090VktHWE42UHdKd192S0E5a0hJai1Gc0JEOVdLczhUMnNxMjFvWDZRcl83RFcycFQzNWFTVWd2a21uYmVDbTBYUQ?oc=5",
+   "noticia_fonte": "BW Businessworld",
+   "detectado_em": "01/01/2027"
   }
  ],
  "recusados": []
